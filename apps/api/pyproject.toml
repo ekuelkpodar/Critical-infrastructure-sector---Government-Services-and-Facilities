@@ -1,0 +1,34 @@
+[project]
+name = "atlas-api"
+version = "0.1.0"
+description = "Chemical Intelligence Atlas API"
+requires-python = ">=3.11"
+dependencies = [
+    "sector-core",
+    "atlas-ingestion",
+    "atlas-analytics",
+    "atlas-kg",
+    "atlas-simulation",
+    "atlas-research",
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "typer>=0.13",
+    "pydantic[email]>=2.14.4",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["atlas_api"]
+[project.scripts]
+atlas = "atlas_api.cli:app"
+
+[tool.uv.sources]
+sector-core = { workspace = true }
+atlas-ingestion = { workspace = true }
+atlas-analytics = { workspace = true }
+atlas-kg = { workspace = true }
+atlas-simulation = { workspace = true }
+atlas-research = { workspace = true }

@@ -1,0 +1,2112 @@
+table: archetypes
+items:
+  - slug: civic-center
+    name: Civic center
+    category: Civic and administrative
+    summary: A cluster or large building that brings public offices, meeting space and community events to one location.
+    topics:
+      - ownership
+      - operations
+      - physical-safety
+    details:
+      definition: A place type combining several civic functions. In some communities the same name means an arena
+        or convention hall, so check actual use. Programs may share a lobby while keeping separate budgets, hours
+        and customer files.
+      responsible_roles:
+        - Property manager
+        - Event scheduler
+        - Tenant office leads
+        - Custodial supervisor
+      served_population: Residents doing business, event guests, employees and nearby organizations using shared
+        rooms.
+      lifecycle:
+        - Plan the mix of uses
+        - Build or adapt
+        - Open and schedule
+        - Maintain
+        - Renovate or repurpose
+      inputs:
+        - Space requirements
+        - Occupancy agreements
+        - Event calendar
+      outputs:
+        - Public space
+        - Hosted meetings
+        - Colocated service visits
+      funding:
+        - Local capital bonds
+        - General funds
+        - Rental income
+      ownership_and_operation: A city or county may own the site while an authority, nonprofit or contractor operates
+        the event areas.
+      channels:
+        - Lobby directory
+        - Event calendar
+        - Room booking desk
+      accommodations:
+        - Continuous step-free route from transit and parking
+        - Hearing assistance in large rooms
+      privacy_responsibilities: Room rentals and visitor sign-ins collect contact data that needs a short retention
+        period.
+      common_measures:
+        - Hours each room is used
+        - Operating cost per area
+        - Unplanned closures
+      continuity_options:
+        - Move offices separately from events
+        - Virtual meetings
+        - Reciprocal use of another public hall
+      limitations: Colocation is convenient but concentrates disruption. The building itself delivers nothing without
+        the offices and staff inside.
+    layers:
+      people:
+        - Tenants, guests, custodians
+        - Event scheduler
+      process:
+        - Book, host, clean, reset
+        - Tenant coordination
+      information:
+        - Occupancy agreements
+        - Event calendar
+      technology:
+        - Shared network
+        - Heating and lighting controls
+      building:
+        - Plaza, halls, offices
+        - Loading area
+      governance:
+        - Each tenant keeps its own mandate
+        - Booking rules apply sitewide
+    sources:
+      - applied-insight-editorial
+    related:
+      - SUPPORTS service:public-meeting-notice
+      - MITIGATED_BY control:dependency-mapping
+      - MITIGATED_BY control:visitor-management
+      - RELATED_TO archetype:city-hall-meeting-chamber
+      - SUBJECT_TO regulation:ada-title-ii
+    last_verified: null
+  - slug: public-service-counter
+    name: Public service counter
+    category: Civic and administrative
+    summary: A staffed point where people apply, pay, ask questions or collect documents in person.
+    topics:
+      - service-performance
+      - accessibility
+      - roles
+    details:
+      definition: A customer-facing area rather than a whole building. Several programs can share one counter while
+        keeping separate decision authority. Setting clear limits on what staff can settle on the spot prevents
+        wasted return trips.
+      responsible_roles:
+        - Counter supervisor
+        - Service representative
+        - Cash custodian
+        - Queue greeter
+      served_population: Walk-in customers, people with appointments and those who cannot or prefer not to use a
+        website.
+      lifecycle:
+        - Define transactions
+        - Lay out queue and privacy space
+        - Train staff
+        - Operate
+        - Review waits
+        - Adjust
+      inputs:
+        - Forms and identification
+        - Staff schedule
+        - Case-system access
+      outputs:
+        - Accepted application
+        - Receipt
+        - Referral to the correct office
+      funding:
+        - Program operating budgets
+        - Transaction fees where permitted
+      ownership_and_operation: The host agency manages the space. Partner programs supply staff or authorize cross-trained
+        employees.
+      channels:
+        - Walk-in queue
+        - Appointment
+        - Self-service kiosk
+      accommodations:
+        - Lowered counter section
+        - Visual and spoken queue calls
+        - Seating for people who cannot stand
+      privacy_responsibilities: Conversations carry. Use a private room for sensitive facts and angle screens away
+        from the queue.
+      common_measures:
+        - Median wait by hour
+        - Visits completed in one trip
+        - Customers leaving before service
+      continuity_options:
+        - Numbered paper forms
+        - Phone appointments
+        - Counter at a partner building
+      limitations: Short waits may hide repeat visits. A counter closure need not close the service when other channels
+        exist.
+    layers:
+      people:
+        - Customers and counter staff
+        - Greeter and supervisor
+      process:
+        - Queue, assist, complete, refer
+        - Cash balancing
+      information:
+        - Forms and receipts
+        - Queue data
+      technology:
+        - Case-system terminal
+        - Payment device and kiosk
+      building:
+        - Counter, seating, private room
+        - Staff-only area
+      governance:
+        - Program authority remains behind the counter
+        - Cash rules travel with staff
+    sources:
+      - applied-insight-editorial
+      - ada-gov
+    related:
+      - SUPPORTS service:business-license
+      - SUPPORTS service:benefits-intake
+      - MITIGATED_BY control:alternate-channel-activation
+      - USES_CHANNEL channel:in-person-counter
+      - SUBJECT_TO regulation:ada-title-ii
+    last_verified: null
+  - slug: government-office-building
+    name: Government office building
+    category: Civic and administrative
+    summary: A building mainly used by public employees for administrative work, with varying amounts of public
+      access.
+    topics:
+      - ownership
+      - energy
+      - workforce
+    details:
+      definition: Workspace for policy, casework and support functions. It may be publicly owned, leased or shared,
+        and may hold no public counter at all. Its design life may outlast several agencies, so flexible floors
+        and accessible routes matter.
+      responsible_roles:
+        - Building manager
+        - Tenant agency representative
+        - Facility security committee where federal rules provide for one
+        - Records liaison
+      served_population: Employees and contractors directly; members of the public mainly through programs run inside.
+      lifecycle:
+        - Estimate need
+        - Acquire or assign
+        - Occupy
+        - Operate and reinvest
+        - Consolidate or dispose
+      inputs:
+        - Headcount and work patterns
+        - Space standards
+        - Utilities
+      outputs:
+        - Usable workspace
+        - Hosted services
+        - Building performance records
+      funding:
+        - Agency rent or appropriation
+        - Capital fund
+        - Bond proceeds
+      ownership_and_operation: For many federal offices GSA is landlord or lessee, while the occupying agency remains
+        responsible for its mission.
+      channels:
+        - Reception
+        - Staffed switchboard
+        - Scheduled visits
+      accommodations:
+        - Accessible workstation and entrance
+        - Clear directions
+        - Emergency plans covering people who need help
+      privacy_responsibilities: Workspace sensors and badge records can expose employee patterns, so state the purpose
+        and limit access.
+      common_measures:
+        - Occupied area per regular user
+        - Energy use intensity
+        - Deferred repair value
+      continuity_options:
+        - Approved telework
+        - Swing space
+        - Relocate one essential unit at a time
+      limitations: Assigned headcount is not daily attendance. A federal building may house agencies with no shared
+        authority.
+    layers:
+      people:
+        - Employees and contractors
+        - Building manager and tenants
+      process:
+        - Assign, operate, maintain, consolidate
+        - Move planning
+      information:
+        - Space assignments
+        - Files kept on site
+      technology:
+        - Office network
+        - Building automation
+      building:
+        - Workspaces and meeting rooms
+        - Mechanical and storage areas
+      governance:
+        - Agency mission moves with the agency
+        - Records duties persist in any office
+    sources:
+      - gsa-frpp
+      - isc
+    related:
+      - SUBJECT_TO regulation:isc-risk-management
+      - SUBJECT_TO regulation:federal-property-act
+      - MITIGATED_BY control:facility-condition-assessment
+      - SUPPORTS service:grant-application-administration
+      - RELATED_TO archetype:leased-office-space
+    last_verified: null
+  - slug: leased-office-space
+    name: Leased office space
+    category: Civic and administrative
+    summary: Space a government uses under a lease while another party owns the building.
+    topics:
+      - ownership
+      - procurement
+      - continuity
+    details:
+      definition: An occupancy arrangement, not a building design. The lease divides repair, utility, alteration
+        and access responsibilities. The space may look identical to an owned office, yet expiration dates shape
+        every long-term investment.
+      responsible_roles:
+        - Leasing officer
+        - Tenant agency
+        - Property owner or manager
+        - Technology lead for fit-out
+      served_population: The occupying program and its visitors, alongside unrelated tenants elsewhere in the building.
+      lifecycle:
+        - Set requirements
+        - Compare the market
+        - Negotiate
+        - Fit out
+        - Occupy
+        - Renew, exit or restore
+      inputs:
+        - Space program
+        - Budget approval
+        - Accessibility and security requirements
+      outputs:
+        - Signed lease
+        - Improved premises
+        - Payment and expiration schedule
+      funding:
+        - Operating appropriation for rent
+        - One-time move and improvement funds
+      ownership_and_operation: The landlord owns the asset; government controls only its premises and rights stated
+        in the lease.
+      channels:
+        - Suite reception
+        - Landlord service desk
+        - Agency website for location changes
+      accommodations:
+        - Accessible route through common areas
+        - Lease terms assigning barrier removal
+        - Signs that remain usable after hours
+      privacy_responsibilities: Cleaning crews and landlord technicians may enter, so lock papers and control network
+        closets.
+      common_measures:
+        - Total cost per usable area
+        - Months until expiration
+        - Landlord response to urgent faults
+      continuity_options:
+        - Expansion rights at another site
+        - Remote work
+        - Early planning before the lease ends
+      limitations: Rent alone understates cost because moves, utilities and restoration also matter. Leasing does
+        not transfer legal service duties to a landlord.
+    layers:
+      people:
+        - Tenant staff
+        - Landlord and leasing officer
+      process:
+        - Negotiate, occupy, renew, exit
+        - Fault escalation
+      information:
+        - Lease and amendments
+        - Floor-area records
+      technology:
+        - Tenant network
+        - Landlord building controls
+      building:
+        - Private suite
+        - Common lobby and utilities
+      governance:
+        - Agency duties survive lease expiration
+        - Lease divides building responsibility
+    sources:
+      - gsa-frpp
+    related:
+      - MITIGATED_BY control:third-party-assurance
+      - MITIGATED_BY control:visitor-management
+      - SUPPORTS service:facility-maintenance-request
+      - RELATED_TO award:contract
+      - RELATED_TO archetype:government-office-building
+    last_verified: null
+  - slug: shared-use-facility
+    name: Shared-use facility
+    category: Civic and administrative
+    summary: One property serves two or more programs or organizations through an agreement about space, cost and
+      time.
+    topics:
+      - ownership
+      - institutions
+      - operations
+    details:
+      definition: A joint arrangement such as a library within a school or several agencies in one hub. Sharing
+        can occur by room, day or whole building. Partners need to settle cleaning, supervision and damage before
+        the first shared day.
+      responsible_roles:
+        - Host property manager
+        - Partner program leads
+        - Joint operating committee
+        - Scheduler
+      served_population: Different user groups whose hours, safeguards and expectations may conflict.
+      lifecycle:
+        - Agree on purpose
+        - Divide costs and duties
+        - Prepare the space
+        - Coordinate daily use
+        - Review
+        - Renew or separate
+      inputs:
+        - Joint-use agreement
+        - Schedule
+        - Insurance and maintenance terms
+      outputs:
+        - Shared access
+        - Cost statement
+        - Joint incident log
+      funding:
+        - Partner contributions
+        - Host budget
+        - Joint capital project
+      ownership_and_operation: One party often owns the building, but every partner retains control over its own
+        program decisions.
+      channels:
+        - Common entrance
+        - Separate program desks
+        - Joint calendar
+      accommodations:
+        - Access maintained during every partner's hours
+        - One clear contact for barriers in common space
+      privacy_responsibilities: Separate files, logins and conversations. Sharing a room does not authorize sharing
+        personal data.
+      common_measures:
+        - Schedule conflicts
+        - Cost variance by partner
+        - Use across the full day
+      continuity_options:
+        - Fallback space for each partner
+        - Mutual closure notice
+        - Agreement on who reopens first
+      limitations: Expected savings may not appear if roles are vague. Combined visitor totals can count the same
+        person for several programs.
+    layers:
+      people:
+        - Partner staff
+        - Host manager and joint committee
+      process:
+        - Schedule, share costs, settle conflicts
+        - Joint review
+      information:
+        - Agreement and calendar
+        - Separate program files
+      technology:
+        - Segmented networks
+        - Shared booking tool
+      building:
+        - Common entry and rooms
+        - Program-only storage
+      governance:
+        - Each partner retains legal duties
+        - Agreement survives staff turnover
+    sources:
+      - applied-insight-editorial
+    related:
+      - MITIGATED_BY control:governance-roles
+      - MITIGATED_BY control:building-network-separation
+      - SUPPORTS service:library-lending
+      - RELATED_TO unit:interstate-compact
+      - RELATED_TO program:shared-services-program
+    last_verified: null
+  - slug: courthouse-administration
+    name: Courthouse administration area
+    category: Courts
+    summary: Clerk, jury and support spaces that keep court operations moving outside the courtroom.
+    topics:
+      - institutions
+      - records
+      - physical-safety
+    details:
+      definition: Administrative functions inside a courthouse, including filing and jury assembly. Courtroom decisions
+        remain a separate judicial function. Work here follows court deadlines, so a brief file outage can affect
+        several scheduled hearings.
+      responsible_roles:
+        - Court administrator
+        - Clerk of court
+        - Judges setting court policy
+        - Building owner or manager
+      served_population: Parties, lawyers, jurors, witnesses, interpreters and record searchers.
+      lifecycle:
+        - Assign space
+        - Open daily intake
+        - Support hearings
+        - Preserve files
+        - Upgrade
+        - Relocate as caseload changes
+      inputs:
+        - Court calendar
+        - Case filings
+        - Juror attendance
+      outputs:
+        - Docketed documents
+        - Assembled jury pool
+        - Public case access
+      funding:
+        - Court appropriation
+        - County facility support
+        - Dedicated court fees where authorized
+      ownership_and_operation: The judicial branch runs the work, while a county, state agency or GSA may manage
+        the property.
+      channels:
+        - Clerk window
+        - Public terminal
+        - Juror line
+      accommodations:
+        - Accessible witness and juror routes
+        - Interpreter workspace
+        - Quiet waiting area
+      privacy_responsibilities: Keep sealed records and juror details away from public counters and shared printers.
+      common_measures:
+        - Counter waits
+        - Delayed hearings caused by facility faults
+        - Files located when requested
+      continuity_options:
+        - Remote hearings if the court permits
+        - Another courthouse in the circuit or county
+        - Paper docket sheets
+      limitations: Court structure varies by state. This profile omits security layouts and does not describe a
+        particular courthouse.
+    layers:
+      people:
+        - Jurors, parties, clerks
+        - Judges and interpreters
+      process:
+        - File, schedule, assemble, preserve
+        - Calendar changes
+      information:
+        - Docket and court calendar
+        - Sealed material
+      technology:
+        - Case management system
+        - Hearing audio and video
+      building:
+        - Clerk windows and assembly room
+        - Courtrooms and file storage
+      governance:
+        - Judicial authority follows the court
+        - Court records keep their custodian
+    sources:
+      - uscourts
+    related:
+      - SUPPORTS service:court-filing-administration
+      - SUPPORTS service:jury-service-administration
+      - MITIGATED_BY control:visitor-management
+      - MITIGATED_BY control:essential-records-identification
+      - RELATED_TO regulation:state-public-records-laws
+    last_verified: null
+  - slug: city-hall-meeting-chamber
+    name: City hall meeting chamber
+    category: Civic and administrative
+    summary: A room where an elected or appointed body meets, hears comment and votes in public.
+    topics:
+      - accessibility
+      - institutions
+      - records
+    details:
+      definition: Formal meeting space with public seating, dais and recording equipment. Boards from outside city
+        government may borrow it. Sound quality matters as much as seating because the recording may support the
+        official minutes.
+      responsible_roles:
+        - Municipal clerk
+        - Presiding officer
+        - Audiovisual operator
+        - Custodian or attendant
+      served_population: Officials, speakers, observers, remote viewers and local media.
+      lifecycle:
+        - Reserve
+        - Prepare agenda and equipment
+        - Open
+        - Conduct and record
+        - Reset
+        - Archive the meeting file
+      inputs:
+        - Posted agenda
+        - Speaker list
+        - Interpreter or captioning requests
+      outputs:
+        - Public deliberation
+        - Recorded vote
+        - Audio, video and minutes
+      funding:
+        - Municipal operating budget
+        - Cable or communications funds in some places
+      ownership_and_operation: Usually city property managed by the clerk or facilities office, though the governing
+        body controls its proceedings.
+      channels:
+        - Public seating
+        - Broadcast or stream
+        - Telephone comment where offered
+      accommodations:
+        - Wheelchair spaces throughout
+        - Accessible speaker podium and dais
+        - Assistive listening and live captions
+      privacy_responsibilities: Tell speakers what will be broadcast, and avoid displaying home addresses on comment
+        cards.
+      common_measures:
+        - Meetings with usable recording
+        - Audio failures
+        - People unable to enter because seating was full
+      continuity_options:
+        - Overflow room
+        - Reconvene elsewhere with lawful notice
+        - Audio-only recording
+      limitations: Broadcast viewers are not attendance, and a room meeting code does not by itself satisfy notice
+        or participation rules.
+    layers:
+      people:
+        - Officials, speakers, clerk
+        - Audiovisual operator
+      process:
+        - Open, hear comment, vote, record
+        - Reset after use
+      information:
+        - Agenda and speaker list
+        - Minutes and recording
+      technology:
+        - Microphones and captions
+        - Streaming encoder
+      building:
+        - Dais, podium, public seats
+        - Overflow room
+      governance:
+        - Meeting law follows the body
+        - Clerk remains record custodian
+    sources:
+      - ada-gov
+      - applied-insight-editorial
+    related:
+      - SUPPORTS service:public-meeting-notice
+      - MITIGATED_BY control:accessibility-conformance-review
+      - MITIGATED_BY control:alternate-channel-activation
+      - SUBJECT_TO regulation:ada-title-ii
+      - RECORDS recordclass:permanent-record
+    last_verified: null
+  - slug: elementary-secondary-school
+    name: Elementary or secondary school
+    category: Education
+    summary: A place where children receive prekindergarten through grade 12 instruction and related support.
+    topics:
+      - education
+      - maintenance
+      - continuity
+    details:
+      definition: A school is an instructional organization that usually occupies one site. Two schools can share
+        a building, and one school can use several buildings. The day also depends on meals, buses, health support
+        and safe indoor conditions.
+      responsible_roles:
+        - Principal
+        - Teachers
+        - Facilities technician
+        - District operations office
+      served_population: Students, families and staff, with community groups using rooms after hours in some places.
+      lifecycle:
+        - Forecast enrollment
+        - Open and staff
+        - Teach
+        - Maintain during breaks
+        - Modernize
+        - Reassign or close
+      inputs:
+        - Enrollment and course schedule
+        - Staff
+        - Supplies and transport timing
+      outputs:
+        - Instruction
+        - Student support
+        - Education records
+      funding:
+        - Local taxes
+        - State education aid
+        - Targeted federal grants
+        - Capital bonds
+      ownership_and_operation: The property may belong to a district, city, charter operator, private organization,
+        Tribal nation or federal agency.
+      channels:
+        - Front office
+        - Family portal
+        - Phone and paper notices
+      accommodations:
+        - Accessible classrooms and playground
+        - Classroom assistive technology
+        - Evacuation support plans
+      privacy_responsibilities: Student files, health information and family contacts should be visible only to
+        staff with a school purpose.
+      common_measures:
+        - Attendance rate
+        - Lost instructional hours
+        - Open health and safety work orders
+      continuity_options:
+        - Relocated classrooms
+        - Remote learning where feasible
+        - Meal pickup during closure
+      limitations: Schools, districts and buildings must be counted separately. No locations, layouts or protective
+        measures are given here.
+    layers:
+      people:
+        - Students, educators, families
+        - Office and facilities staff
+      process:
+        - Teach, support, feed, transport
+        - Family contact
+      information:
+        - Rosters and support plans
+        - Emergency contacts
+      technology:
+        - Classroom devices
+        - Student information system
+      building:
+        - Classrooms, gym, cafeteria
+        - Accessible play space
+      governance:
+        - Education duties continue at temporary sites
+        - District or operator remains accountable
+    sources:
+      - nces-ccd
+      - cisa-gsf-sector
+    related:
+      - SUPPORTS service:student-support-services
+      - SUPPORTS service:school-meals
+      - SUBJECT_TO regulation:ferpa
+      - MITIGATED_BY control:life-safety-maintenance
+      - PART_OF unit:independent-school-district
+    last_verified: null
+  - slug: district-office
+    name: School district office
+    category: Education
+    summary: The central office that supports schools with enrollment, finance, staffing, transport and technology.
+    topics:
+      - education
+      - finance
+      - jurisdictions
+    details:
+      definition: The administrative base of a local education agency. It is neither a school nor necessarily part
+        of city hall. Trouble with payroll, rosters or transport here can reach every school at the same time.
+      responsible_roles:
+        - Superintendent
+        - Business official
+        - Student services director
+        - Technology lead
+        - School board clerk
+      served_population: School staff, families with districtwide needs, vendors and state agencies.
+      lifecycle:
+        - Set annual priorities
+        - Allocate staff and money
+        - Support schools
+        - Report
+        - Audit
+        - Adjust boundaries or space
+      inputs:
+        - School forecasts
+        - State aid notices
+        - Board policies
+        - Grant awards
+      outputs:
+        - Budget
+        - Payroll
+        - Enrollment assignments
+        - State and federal reports
+      funding:
+        - Local levy or city appropriation
+        - State formula aid
+        - Federal awards
+      ownership_and_operation: Independent districts can own offices and levy funds; dependent systems rely on a
+        parent city, county or state.
+      channels:
+        - Enrollment desk
+        - Board meeting
+        - District website
+        - Phone help
+      accommodations:
+        - Interpreted family meetings
+        - Accessible enrollment space
+        - Paper alternative to the portal
+      privacy_responsibilities: The office holds combined student and employee files, so separate roles and avoid
+        emailed rosters.
+      common_measures:
+        - On-time state reports
+        - Payroll corrections
+        - School help tickets resolved
+      continuity_options:
+        - Run payroll at a backup location
+        - Protected export of rosters
+        - Temporary enrollment desk at a school
+      limitations: District size does not indicate quality. One district may span several municipalities, and governance
+        differs by state.
+    layers:
+      people:
+        - District staff
+        - Board, principals, families
+      process:
+        - Budget, enroll, staff, report
+        - Grant accounting
+      information:
+        - Rosters and payroll
+        - State reporting files
+      technology:
+        - Student and finance systems
+        - Help desk
+      building:
+        - Offices and board room
+        - Enrollment desk
+      governance:
+        - Board authority is not the building
+        - Grant conditions follow the district
+    sources:
+      - nces-ccd
+      - census-cog
+    related:
+      - SUPPORTS service:student-enrollment
+      - SUPPORTS program:school-support-program
+      - RELATED_TO unit:independent-school-district
+      - MITIGATED_BY control:offline-backups
+      - RECORDS recordclass:education-record
+    last_verified: null
+  - slug: higher-education-campus-building
+    name: Higher education campus building
+    category: Education
+    summary: A college or university building used for teaching, study, research, administration or student life.
+    topics:
+      - education
+      - ownership
+      - energy
+    details:
+      definition: One facility within a campus. An institution may have several campuses, and a campus may contain
+        dozens of buildings with separate managers. A laboratory, dormitory and lecture hall have sharply different
+        hours, utilities and safety needs.
+      responsible_roles:
+        - Campus facilities director
+        - Academic department
+        - Registrar or room scheduler
+        - Research safety officer when relevant
+      served_population: Students, faculty, staff, visiting researchers and members of the public at open events.
+      lifecycle:
+        - Match program to space
+        - Design or renovate
+        - Schedule by term
+        - Operate
+        - Reassign
+        - Retire
+      inputs:
+        - Course timetable
+        - Research requirements
+        - Occupancy and utility data
+      outputs:
+        - Class hours
+        - Study space
+        - Research activity
+        - Hosted events
+      funding:
+        - Tuition
+        - State appropriation for public institutions
+        - Gifts, grants and bonds
+      ownership_and_operation: Public universities, private institutions, foundations or developers may own space,
+        and the owner may not operate the classes.
+      channels:
+        - Building office
+        - Room-booking system
+        - Campus website
+      accommodations:
+        - Adjustable lab benches
+        - Captioning in lecture rooms
+        - Accessible path between buildings
+      privacy_responsibilities: Badge, Wi-Fi and course data can trace movement. Use them for defined needs and
+        aggregate space studies.
+      common_measures:
+        - Scheduled seat use
+        - Energy per floor area
+        - Classes displaced by faults
+      continuity_options:
+        - Swap rooms with another department
+        - Online class sessions
+        - Protected power for critical research as planned
+      limitations: Institution, campus and building counts are not interchangeable. Private campuses are not government
+        property merely because the subsector includes them.
+    layers:
+      people:
+        - Students and faculty
+        - Facilities and department staff
+      process:
+        - Schedule, teach, study, maintain
+        - Term changeover
+      information:
+        - Timetable and room data
+        - Research records
+      technology:
+        - Classroom audiovisual systems
+        - Building controls
+      building:
+        - Lecture rooms and laboratories
+        - Study and support space
+      governance:
+        - Institutional duties outlast the room
+        - Research terms follow the project
+    sources:
+      - nces-ipeds
+      - cisa-gsf-sector
+    related:
+      - SUBJECT_TO regulation:ferpa
+      - MITIGATED_BY control:facility-condition-assessment
+      - MITIGATED_BY control:building-network-separation
+      - RELATED_TO workforce:educator
+      - RELATED_TO archetype:elementary-secondary-school
+    last_verified: null
+  - slug: school-support-kitchen
+    name: School support kitchen
+    category: Education
+    summary: A central or school-based kitchen where staff prepare, hold and dispatch student meals.
+    topics:
+      - education
+      - maintenance
+      - operations
+    details:
+      definition: Food production space supporting one or more schools. The kitchen is a facility; the meal program
+        includes eligibility, menus and claims. A single refrigeration fault can affect several schools before any
+        cafeteria sees a problem.
+      responsible_roles:
+        - Kitchen manager
+        - Food service workers
+        - Delivery driver
+        - Equipment technician
+        - Nutrition director
+      served_population: Students at served sites and the cafeteria teams waiting for deliveries.
+      lifecycle:
+        - Receive ingredients
+        - Store
+        - Prepare
+        - Hold at safe temperature
+        - Dispatch
+        - Clean and maintain
+      inputs:
+        - Menu and headcount forecast
+        - Ingredients
+        - Water, power and refrigeration
+      outputs:
+        - Meals ready to serve
+        - Temperature records
+        - Waste totals
+      funding:
+        - School food service account
+        - Equipment grants
+        - District capital funds
+      ownership_and_operation: A district may own the kitchen while a management company supplies labor or food
+        under contract.
+      channels:
+        - Internal order sheet
+        - Delivery schedule
+        - Phone line to school sites
+      accommodations:
+        - Allergen separation
+        - Texture-modified meal process
+        - Safe workstation adjustments for employees
+      privacy_responsibilities: Label special meals with the least information needed, and store dietary notes out
+        of public view.
+      common_measures:
+        - Deliveries within the serving window
+        - Discarded food
+        - Equipment downtime
+      continuity_options:
+        - Neighboring kitchen agreement
+        - Cold menu
+        - Refrigerated truck arranged before failure
+      limitations: Meals produced can exceed meals served or reimbursed. Local health rules govern food safety details.
+    layers:
+      people:
+        - Cooks and drivers
+        - Kitchen manager
+      process:
+        - Receive, cook, hold, dispatch
+        - Temperature checks
+      information:
+        - Menu forecast
+        - Dietary labels
+      technology:
+        - Refrigeration alarms
+        - Production planning tool
+      building:
+        - Cooking and cold storage
+        - Loading dock
+      governance:
+        - Food safety duty covers alternate kitchens
+        - Program sponsor keeps responsibility
+    sources:
+      - fna-nslp
+      - applied-insight-editorial
+    related:
+      - SUPPORTS service:school-meals
+      - MITIGATED_BY control:building-technology-maintenance
+      - MITIGATED_BY control:dependency-mapping
+      - RELATED_TO workforce:facilities-technician
+      - PART_OF program:school-support-program
+    last_verified: null
+  - slug: branch-library
+    name: Branch library
+    category: Libraries
+    summary: A neighborhood library outlet offering collections, computers, programs and staff help.
+    topics:
+      - operations
+      - accessibility
+      - digital-services
+    details:
+      definition: One service point within a larger library system. It depends on shared cataloging, delivery and
+        administration elsewhere. Many people come for meeting rooms, homework help or a dependable connection rather
+        than books.
+      responsible_roles:
+        - Branch manager
+        - Children's or adult librarian
+        - Circulation staff
+        - System facilities team
+      served_population: Nearby residents, school groups, remote workers and people needing a computer or quiet
+        place.
+      lifecycle:
+        - Choose an area to serve
+        - Open
+        - Refresh collections
+        - Run programs
+        - Renovate
+        - Merge or relocate
+      inputs:
+        - Rotating collection
+        - Program calendar
+        - Network connection
+      outputs:
+        - Loans
+        - Classes and story times
+        - Computer sessions
+      funding:
+        - Library levy or city budget
+        - Friends group support
+        - Building bond
+      ownership_and_operation: The library system operates it, perhaps in a leased storefront, school or city-owned
+        community building.
+      channels:
+        - Service desk
+        - Outdoor book return
+        - Local phone line
+      accommodations:
+        - Accessible restroom and shelving aisles
+        - Hearing assistance at programs
+        - Large-print shelf
+      privacy_responsibilities: Place holds without exposing full names, and prevent one computer user from seeing
+        another's session.
+      common_measures:
+        - Visits per open hour
+        - Program attendance
+        - Days closed unexpectedly
+      continuity_options:
+        - Send holds to another branch
+        - Bookmobile stop
+        - Wi-Fi reachable outside where permitted
+      limitations: A visit is an entry, not a person. Low circulation can coincide with heavy use of rooms or computers.
+    layers:
+      people:
+        - Neighborhood users
+        - Branch manager and librarians
+      process:
+        - Lend, teach, host, refer
+        - Delivery from system
+      information:
+        - Local collection
+        - Program calendar
+      technology:
+        - Public computers and Wi-Fi
+        - Shared catalog
+      building:
+        - Reading area and program room
+        - Book return
+      governance:
+        - System policies apply at every branch
+        - Borrower confidentiality is unchanged
+    sources:
+      - imls
+    related:
+      - SUPPORTS service:library-lending
+      - SUPPORTS service:library-digital-access
+      - RELATED_TO archetype:central-library
+      - MITIGATED_BY control:safe-reopening
+      - USES_CHANNEL channel:in-person-counter
+    last_verified: null
+  - slug: central-library
+    name: Central library
+    category: Libraries
+    summary: A library system's main building, often holding specialized collections and services used by every
+      branch.
+    topics:
+      - digital-services
+      - heritage
+      - maintenance
+    details:
+      definition: A large public library and operational hub. Not every system has one, and administrative offices
+        may be elsewhere. Specialized collections may stay in this building while popular materials circulate among
+        all branches.
+      responsible_roles:
+        - Library director
+        - Collections and cataloging staff
+        - Technology manager
+        - Special collections librarian
+      served_population: Citywide or regional users, researchers, branch staff and event audiences.
+      lifecycle:
+        - Acquire
+        - Catalog
+        - Serve and distribute
+        - Preserve local collections
+        - Reconfigure space
+        - Renew systems
+      inputs:
+        - New materials
+        - Branch transfer requests
+        - Research questions
+      outputs:
+        - Systemwide catalog
+        - Sorted deliveries
+        - Reference answers
+        - Exhibitions
+      funding:
+        - Dedicated tax or municipal funds
+        - Endowment or gifts
+        - Preservation grants
+      ownership_and_operation: A library board, city department or nonprofit may operate the institution, while
+        the city holds title to the property.
+      channels:
+        - Reference desk
+        - Phone or chat
+        - Reading room appointment
+      accommodations:
+        - Several assistive workstations
+        - Wayfinding by sound and touch
+        - Seating near elevators
+      privacy_responsibilities: Research requests, special collection registrations and computer logs need different
+        retention periods.
+      common_measures:
+        - Transfer time to branches
+        - Catalog availability
+        - Specialized questions resolved
+      continuity_options:
+        - Sort materials at a branch
+        - Host the catalog away from the building
+        - Rotate reference staff
+      limitations: Loss of this hub can affect branches that remain open. Collection size alone does not measure
+        public value.
+    layers:
+      people:
+        - Researchers and branch staff
+        - Catalogers and technologists
+      process:
+        - Acquire, catalog, distribute, preserve
+        - Reference service
+      information:
+        - System catalog
+        - Special collection guides
+      technology:
+        - Sorting equipment
+        - Core library network
+      building:
+        - Stacks and reading rooms
+        - Sorting area and auditorium
+      governance:
+        - Board policy covers the whole system
+        - Donor terms protect collections
+    sources:
+      - imls
+    related:
+      - SUPPORTS service:library-digital-access
+      - SUPPORTS service:library-lending
+      - MITIGATED_BY control:business-impact-analysis
+      - MITIGATED_BY control:essential-records-identification
+      - RELATED_TO archetype:archives-repository
+    last_verified: null
+  - slug: archives-repository
+    name: Archives repository
+    category: Records and collections
+    summary: A controlled facility that preserves and provides access to records selected for permanent value.
+    topics:
+      - records
+      - heritage
+      - energy
+    details:
+      definition: Long-term storage plus archival work such as description and conservation. It differs from a records
+        center, which usually stores files awaiting disposal or transfer. Slow changes in humidity can cause as
+        much loss as a sudden leak, so routine monitoring matters.
+      responsible_roles:
+        - Archivist
+        - Conservator
+        - Digital preservation specialist
+        - Environmental systems technician
+      served_population: Researchers now and later, record-creating agencies and people proving rights or history.
+      lifecycle:
+        - Appraise and accept
+        - Arrange and describe
+        - Stabilize
+        - Store
+        - Provide access
+        - Monitor condition
+      inputs:
+        - Transferred records
+        - Transfer paperwork
+        - Stable temperature and humidity
+      outputs:
+        - Preserved holdings
+        - Finding aids
+        - Supervised research access
+      funding:
+        - Government appropriation
+        - Reproduction fees
+        - Preservation gifts and grants
+      ownership_and_operation: A national, state, local, Tribal or university archives may have custody in an owned
+        or contracted building.
+      channels:
+        - Research room
+        - Mail and email reference
+        - Online catalog
+      accommodations:
+        - Magnifiers and adjustable tables
+        - Alternative copy of fragile material
+        - Clear registration steps
+      privacy_responsibilities: Restrict files that still contain protected personal facts, and document who approved
+        access.
+      common_measures:
+        - Hours outside climate limits
+        - Unprocessed volume
+        - Integrity checks on digital files
+      continuity_options:
+        - Geographically separate digital copy
+        - Conservation vendor on call
+        - Relocate highest-value damaged items
+      limitations: Digital copies need continuing care and may not replace originals. Storage volume says little
+        about how usable holdings are.
+    layers:
+      people:
+        - Archivists and researchers
+        - Conservators
+      process:
+        - Accept, describe, preserve, serve
+        - Condition checks
+      information:
+        - Permanent records
+        - Finding aids and restrictions
+      technology:
+        - Climate monitoring
+        - Digital preservation storage
+      building:
+        - Secure stacks
+        - Research and treatment rooms
+      governance:
+        - Custody continues through any move
+        - Access restrictions stay attached
+    sources:
+      - nara-records
+      - nara-research
+    related:
+      - SUPPORTS service:archives-research-request
+      - RECORDS recordclass:permanent-record
+      - MITIGATED_BY control:records-integrity-checks
+      - RELATED_TO regulation:federal-records-act
+      - SUPPORTS program:preservation-program
+    last_verified: null
+  - slug: records-center
+    name: Records center
+    category: Records and collections
+    summary: A storage and retrieval facility for inactive files that still have a required retention period.
+    topics:
+      - records
+      - operations
+      - procurement
+    details:
+      definition: Economical storage between active office use and final disposition. The creating agency often
+        keeps legal responsibility while the center handles boxes. Shelving is efficient only when labels, owners
+        and disposal dates remain accurate.
+      responsible_roles:
+        - Records center manager
+        - Agency records officer
+        - Retrieval technician
+        - Disposal witness or approver
+      served_population: Government offices retrieving old case files, auditors and requesters served through those
+        offices.
+      lifecycle:
+        - Transfer
+        - Index
+        - Store
+        - Retrieve and refile
+        - Review the retention date
+        - Destroy or move to archives
+      inputs:
+        - Boxed files and inventory
+        - Approved schedule
+        - Legal hold notices
+      outputs:
+        - Retrieved file
+        - Disposal certificate
+        - Transfer list
+      funding:
+        - Storage fees charged to agencies
+        - Records program budget
+      ownership_and_operation: Public agencies, a central records authority or a commercial company may run the
+        center under service terms.
+      channels:
+        - Internal retrieval request
+        - Scheduled courier
+        - Secure scan delivery
+      accommodations:
+        - Scan to a readable format on request
+        - Lift equipment for staff
+        - Accessible viewing space if researchers visit
+      privacy_responsibilities: Boxes can hold tax, health or personnel data. Seal shipments and track custody at
+        every handoff.
+      common_measures:
+        - Correct box retrieved first time
+        - Overdue disposition
+        - Inventory differences
+      continuity_options:
+        - Duplicate index stored elsewhere
+        - Salvage contractor
+        - Priority list for active legal files
+      limitations: Boxes are not a count of records. Destruction must stop for a valid hold even after the scheduled
+        date.
+    layers:
+      people:
+        - Records officers
+        - Retrieval technicians
+      process:
+        - Transfer, retrieve, review, dispose
+        - Legal hold check
+      information:
+        - Box inventory
+        - Retention schedule
+      technology:
+        - Barcode tracking
+        - Scanning station
+      building:
+        - Warehouse shelving
+        - Loading and viewing areas
+      governance:
+        - Retention law governs stored files
+        - Creating agency keeps disposition authority
+    sources:
+      - nara-records
+    related:
+      - SUPPORTS service:public-records-request
+      - RECORDS recordclass:temporary-record
+      - MITIGATED_BY control:records-retention-scheduling
+      - MITIGATED_BY control:secure-disposal
+      - RELATED_TO archetype:archives-repository
+    last_verified: null
+  - slug: museum
+    name: Museum
+    category: Heritage and visits
+    summary: A public-facing institution or building that cares for collections and interprets them through exhibitions
+      and programs.
+    topics:
+      - heritage
+      - accessibility
+      - energy
+    details:
+      definition: A collecting or interpretive organization with a place for visitors. Some museums have no collection,
+        and many are not government entities. Objects on display are often a small part of the material that staff
+        must preserve.
+      responsible_roles:
+        - Museum director
+        - Collections manager
+        - Curator
+        - Educator
+        - Exhibits technician
+      served_population: Visitors, school groups, researchers and communities connected to the collections.
+      lifecycle:
+        - Research
+        - Acquire or borrow
+        - Preserve
+        - Exhibit and teach
+        - Rotate
+        - Return, retain or remove from collection
+      inputs:
+        - Objects and provenance files
+        - Loan agreements
+        - Climate and light controls
+      outputs:
+        - Exhibitions
+        - Educational programs
+        - Collection records
+      funding:
+        - Appropriations for public museums
+        - Admissions
+        - Donations
+        - Project grants
+      ownership_and_operation: Building, land, collection and operating organization can each have a different owner.
+      channels:
+        - Gallery visit
+        - School outreach
+        - Digital collection
+      accommodations:
+        - Tactile models
+        - Audio description
+        - Seating and quiet hours
+      privacy_responsibilities: Protect donor contacts and culturally sensitive information, and avoid unexplained
+        tracking of gallery movement.
+      common_measures:
+        - Collection items inventoried
+        - Climate excursions
+        - Learning feedback from programs
+      continuity_options:
+        - Digital exhibition
+        - Temporary object storage by agreement
+        - Move school sessions off site
+      limitations: Admissions may include repeat visits. Ownership and return questions need specialist, legal and
+        community review.
+    layers:
+      people:
+        - Visitors and educators
+        - Curators and collections staff
+      process:
+        - Collect, preserve, exhibit, teach
+        - Loan tracking
+      information:
+        - Object and provenance files
+        - Exhibit interpretation
+      technology:
+        - Climate sensors
+        - Audio guide
+      building:
+        - Galleries and collection storage
+        - Classroom
+      governance:
+        - Collection stewardship outlasts an exhibit
+        - Loan terms follow objects
+    sources:
+      - applied-insight-editorial
+    related:
+      - SUPPORTS service:visitor-information
+      - SUPPORTS program:preservation-program
+      - MITIGATED_BY control:building-technology-maintenance
+      - MITIGATED_BY control:asset-inventory
+      - RELATED_TO archetype:historic-monument-site
+    last_verified: null
+  - slug: visitor-center
+    name: Visitor center
+    category: Heritage and visits
+    summary: An orientation building or area where visitors get maps, explanations, conditions and staff assistance.
+    topics:
+      - heritage
+      - operations
+      - accessibility
+    details:
+      definition: A support facility for a larger destination. Entering the center is optional, so its door count
+        differs from total visits to the site. Its most useful message may be a simple notice about weather, access
+        or a closed trail.
+      responsible_roles:
+        - Site manager
+        - Information staff or volunteers
+        - Exhibit technician
+        - Partner store manager
+      served_population: First-time and returning visitors, educators and people planning from home.
+      lifecycle:
+        - Plan the welcome
+        - Install exhibits
+        - Open seasonally or daily
+        - Update conditions
+        - Evaluate
+        - Refresh
+      inputs:
+        - Site conditions
+        - Publications and exhibits
+        - Staff and volunteer schedule
+      outputs:
+        - Orientation
+        - Program schedule
+        - Accessibility guidance
+      funding:
+        - Site budget
+        - Authorized fee revenue
+        - Cooperating association support
+      ownership_and_operation: The land manager may own the center while a partner operates its store, desk or programs.
+      channels:
+        - Information desk
+        - Exhibit
+        - Recorded phone message
+      accommodations:
+        - Tactile site model
+        - Open-captioned film
+        - Step-free path to restrooms
+      privacy_responsibilities: Guest books and program lists should not collect more than they need or be left
+        open to browsing.
+      common_measures:
+        - Desk contacts
+        - Days exhibits are out of service
+        - Accuracy of posted conditions
+      continuity_options:
+        - Tent or kiosk
+        - Printed map supply
+        - Staff roving outdoors
+      limitations: A closed center does not always mean a closed site. Door counters register movement, not identity
+        or satisfaction.
+    layers:
+      people:
+        - Visitors and volunteers
+        - Information staff
+      process:
+        - Welcome, orient, update, evaluate
+        - Seasonal opening
+      information:
+        - Maps and conditions
+        - Interpretive text
+      technology:
+        - Exhibit audiovisuals
+        - Door counter
+      building:
+        - Desk, theater, exhibits
+        - Accessible restrooms
+      governance:
+        - Land manager sets site conditions
+        - Partner agreement defines store duties
+    sources:
+      - nps-visits
+    related:
+      - SUPPORTS service:visitor-information
+      - SUPPORTS archetype:historic-monument-site
+      - MITIGATED_BY control:public-communications-plan
+      - USES_CHANNEL channel:partner-site
+      - RELATED_TO archetype:museum
+    last_verified: 2026-12-23
+  - slug: historic-monument-site
+    name: Historic monument site
+    category: Heritage and visits
+    summary: A place protected or interpreted because it represents significant history, culture or public memory.
+    topics:
+      - heritage
+      - jurisdictions
+      - maintenance
+    details:
+      definition: A broad category that can include a structure, landscape or memorial. A federally proclaimed national
+        monument has a more specific legal meaning. Meaning can be contested or change over time, so interpretation
+        benefits from several well-sourced perspectives.
+      responsible_roles:
+        - Site superintendent or manager
+        - Preservation specialist
+        - Interpreter
+        - Tribal or community liaison
+      served_population: Visitors, descendant communities, students and people whose traditions connect to the place.
+      lifecycle:
+        - Identify significance
+        - Protect or designate
+        - Document condition
+        - Preserve
+        - Interpret
+        - Monitor
+      inputs:
+        - Historic documentation
+        - Condition survey
+        - Consultation with affected communities
+      outputs:
+        - Preserved features
+        - Visitor programs
+        - Treatment records
+      funding:
+        - Site appropriations
+        - Preservation grants
+        - Donations
+        - Permitted fees
+      ownership_and_operation: Federal, state, Tribal, local or private parties may own or jointly manage it. Listing
+        alone does not make government the owner.
+      channels:
+        - On-site signs
+        - Guided visit
+        - Web history
+      accommodations:
+        - Alternative viewing of unreachable features
+        - Tactile interpretation
+        - Truthful trail information
+      privacy_responsibilities: Withhold sensitive archaeological or cultural locations, even when a public map
+        seems useful.
+      common_measures:
+        - Condition of character-defining features
+        - Deferred maintenance
+        - Consultation commitments completed
+      continuity_options:
+        - Limit access to a damaged area
+        - Digital interpretation
+        - Stabilize before full repair
+      limitations: Visits are not distinct visitors. National Register listing, monument status and local landmark
+        protection have different effects.
+    layers:
+      people:
+        - Visitors and descendant communities
+        - Preservation staff
+      process:
+        - Document, consult, preserve, interpret
+        - Condition monitoring
+      information:
+        - Significance records
+        - Sensitive location data
+      technology:
+        - Survey equipment
+        - Interpretive media
+      building:
+        - Monument, landscape, path
+        - Support buildings nearby
+      governance:
+        - Protection attaches to the place
+        - Consultation duties outlast projects
+    sources:
+      - nps-antiquities
+      - cisa-gsf-sector
+    related:
+      - SUBJECT_TO regulation:nhpa
+      - SUBJECT_TO regulation:antiquities-act
+      - SUPPORTS service:visitor-information
+      - MITIGATED_BY control:facility-condition-assessment
+      - SUPPORTS program:preservation-program
+    last_verified: null
+  - slug: election-office
+    name: Election office
+    category: Elections
+    summary: Administrative workspace where officials prepare elections, maintain voter services and assemble official
+      results.
+    topics:
+      - elections
+      - records
+      - continuity
+    details:
+      definition: The year-round administrative home of election work. It is different from a temporary voting location
+        and may share space with a county clerk. Workload rises sharply near statutory dates, although list maintenance
+        and planning continue between elections.
+      responsible_roles:
+        - Local election administrator
+        - Voter services staff
+        - Ballot and logistics staff
+        - Canvass or certification board
+      served_population: Voters, candidates, poll workers and other offices supplying election support.
+      lifecycle:
+        - Set calendar
+        - Maintain rolls under law
+        - Prepare materials and workers
+        - Conduct the election
+        - Canvass and certify
+        - Audit and retain
+      inputs:
+        - Statutory calendar
+        - Registration updates
+        - Ballot content
+        - Worker availability
+      outputs:
+        - Public guidance
+        - Election materials
+        - Aggregate certified results
+      funding:
+        - Local budget
+        - State support
+        - Federal election grants for permitted uses
+      ownership_and_operation: State or local officials administer elections, often in county or municipal property
+        under separate election authority.
+      channels:
+        - Office counter
+        - Phone
+        - Mail
+        - Website
+      accommodations:
+        - Accessible registration help
+        - Alternative language materials where required
+        - Accessible phone and web information
+      privacy_responsibilities: Separate voter registration access from general office systems and publish participation
+        only in safe aggregates.
+      common_measures:
+        - Calls answered before deadlines
+        - Worker training completion
+        - Reconciliation completed on time
+      continuity_options:
+        - Alternate administrative office
+        - Printed procedures
+        - Mutual support from a neighboring office under law
+      limitations: Registrants, voters, ballots and contest votes are different units. This profile excludes security
+        arrangements and equipment detail.
+    layers:
+      people:
+        - Voters and administrators
+        - Trained workers and canvassers
+      process:
+        - Prepare, conduct, canvass, retain
+        - Public explanation
+      information:
+        - Official calendar
+        - Aggregate results and audit records
+      technology:
+        - Public website
+        - Registration service
+      building:
+        - Service counter
+        - Restricted work and storage rooms
+      governance:
+        - Election law sets authority and dates
+        - Certification role is not relocated
+    sources:
+      - eac-home
+      - cisa-election-security
+    related:
+      - SUPPORTS service:voter-information-publication
+      - SUBJECT_TO regulation:hava
+      - SUBJECT_TO regulation:nvra
+      - MITIGATED_BY control:approval-separation
+      - MITIGATED_BY control:essential-records-identification
+      - RELATED_TO archetype:temporary-voting-location-generic
+    last_verified: null
+  - slug: temporary-voting-location-generic
+    name: Temporary voting location (generic)
+    category: Elections
+    summary: A borrowed or public space arranged for in-person voting during a limited period.
+    topics:
+      - elections
+      - accessibility
+      - operations
+    details:
+      definition: A generic place type, not an address. A school, library or community room keeps its ordinary purpose
+        before and after voting. Because setup time is short, access checks and host agreements need attention well
+        beforehand.
+      responsible_roles:
+        - Election administrator
+        - Location host
+        - Trained poll workers
+        - Accessibility reviewer
+      served_population: Eligible voters assigned to or allowed to use the location under state law.
+      lifecycle:
+        - Find suitable space
+        - Review access
+        - Agree with the host
+        - Set up
+        - Serve voters
+        - Return materials and space
+      inputs:
+        - Host agreement
+        - Trained workers
+        - Official supplies and instructions
+      outputs:
+        - Completed voting period
+        - Reconciled materials
+        - Space returned to the host
+      funding:
+        - Local election budget
+        - Reimbursed host costs where agreed
+      ownership_and_operation: The host controls the property and the election office controls voting activity for
+        the agreed time.
+      channels:
+        - In-person service
+        - Curbside option where law provides it
+        - Official location lookup
+      accommodations:
+        - Accessible parking and route
+        - Accessible voting system in federal elections
+        - Seating while waiting
+      privacy_responsibilities: Preserve ballot secrecy, and never publish information that links an individual
+        to a time or choice.
+      common_measures:
+        - Access problems fixed before opening
+        - Aggregate waiting time
+        - Opening on schedule
+      continuity_options:
+        - Lawful alternate location
+        - Spare printed supplies
+        - Announced emergency procedure
+      limitations: A check-in total is not necessarily a ballot or contest-vote total. Voters should obtain locations
+        only from their responsible election office.
+    layers:
+      people:
+        - Voters and poll workers
+        - Host contact
+      process:
+        - Set up, serve, reconcile, return
+        - Accessibility review
+      information:
+        - Official instructions
+        - Aggregate check-in totals
+      technology:
+        - Accessible voting equipment
+        - Phone contact to office
+      building:
+        - Borrowed public room
+        - Accessible entrance
+      governance:
+        - Election office controls voting activity
+        - Ballot secrecy applies everywhere
+    sources:
+      - eac-home
+      - ada-gov
+    related:
+      - SUBJECT_TO regulation:hava
+      - SUBJECT_TO regulation:help-america-vote-access
+      - MITIGATED_BY control:accessibility-conformance-review
+      - MITIGATED_BY control:alternate-channel-activation
+      - RELATED_TO role:election-administrator
+    last_verified: null
+  - slug: call-center
+    name: Public call center
+    category: Support facilities
+    summary: A team and workspace that answers calls and often handles chat, email or callbacks for public programs.
+    topics:
+      - service-performance
+      - continuity
+      - workforce
+    details:
+      definition: Organized remote customer service. The contact center may answer questions for many agencies without
+        holding power to decide a case. Reliable answers depend on program offices updating guidance before a rule
+        or deadline changes.
+      responsible_roles:
+        - Contact center manager
+        - Customer service representatives
+        - Workforce scheduler
+        - Knowledge manager
+      served_population: People seeking status, explanations or transfers, including those without internet access.
+      lifecycle:
+        - Forecast volume
+        - Schedule and train
+        - Answer
+        - Resolve or escalate
+        - Review quality
+        - Update knowledge
+      inputs:
+        - Call forecast
+        - Approved answers
+        - Limited case access
+      outputs:
+        - Answered inquiry
+        - Escalated case
+        - Topic trend report
+      funding:
+        - Program charges
+        - Operating appropriation
+        - Per-call or staffing contract
+      ownership_and_operation: Government may own the telephone service while a contractor employs agents, or a
+        shared center serves several bodies.
+      channels:
+        - Voice call
+        - Callback
+        - Web chat
+        - Relay service
+      accommodations:
+        - Interpreter connection
+        - Speech-friendly menus with a human option
+        - Extra time without automatic disconnect
+      privacy_responsibilities: Verify a caller before discussing a case, and disclose and protect call recordings.
+      common_measures:
+        - Average speed of answer
+        - Calls abandoned
+        - Problems solved without a repeat call
+      continuity_options:
+        - Agents working from home
+        - Overflow center
+        - Short recorded updates
+      limitations: Fast calls can be poor calls. Call counts include repeats and should not be read as people served.
+    layers:
+      people:
+        - Callers and representatives
+        - Schedulers and coaches
+      process:
+        - Forecast, answer, resolve, escalate
+        - Quality review
+      information:
+        - Knowledge articles
+        - Call notes and trends
+      technology:
+        - Call routing platform
+        - Case lookup
+      building:
+        - Agent workspace
+        - Quiet coaching room
+      governance:
+        - Program office retains decision authority
+        - Recording rules cover remote agents
+    sources:
+      - digital-gov
+      - applied-insight-editorial
+    related:
+      - SUPPORTS service:nonemergency-311
+      - USES_CHANNEL channel:telephone
+      - MITIGATED_BY control:service-desk-continuity
+      - MITIGATED_BY control:third-party-assurance
+      - RELATED_TO workforce:frontline-service-staff
+    last_verified: null
+  - slug: data-processing-room
+    name: Data processing room
+    category: Support facilities
+    summary: A controlled room housing computing, network or storage equipment that supports government operations.
+    topics:
+      - building-technology
+      - cloud
+      - continuity
+    details:
+      definition: Local technical space ranging from a network closet to a small server room. A cloud region or
+        full commercial data center is a different facility type. Even a small room can support payroll, telephones
+        and public transactions at the same time.
+      responsible_roles:
+        - Infrastructure manager
+        - System owner
+        - Facilities engineer
+        - Authorized service vendor
+      served_population: Agency staff directly and residents indirectly through the applications supported.
+      lifecycle:
+        - Set requirements
+        - Install
+        - Operate and monitor
+        - Test recovery
+        - Replace equipment
+        - Decommission
+      inputs:
+        - Power and cooling
+        - Network service
+        - Maintenance windows
+        - Asset records
+      outputs:
+        - Available computing service
+        - System logs
+        - Capacity report
+      funding:
+        - Technology capital funds
+        - Shared-service charge
+        - Building maintenance budget
+      ownership_and_operation: The building owner may run power and cooling while an information technology office
+        owns the equipment.
+      channels:
+        - Internal service desk
+        - System status page for users
+      accommodations:
+        - Alerts usable by staff with disabilities
+        - Reachable workstation outside the restricted room
+      privacy_responsibilities: Physical access can expose data. Encrypt storage, supervise vendors and sanitize
+        equipment before removal.
+      common_measures:
+        - Unplanned downtime by service
+        - Environmental alerts
+        - Successful restore tests
+      continuity_options:
+        - Fail over to a separate site
+        - Temporary cloud capacity
+        - Restore services in an approved order
+      limitations: Local equipment is not inherently safer than cloud service. General descriptions here omit layouts,
+        versions and inventories.
+    layers:
+      people:
+        - Infrastructure staff
+        - Service owners and technicians
+      process:
+        - Install, monitor, restore, retire
+        - Change approval
+      information:
+        - Asset and change records
+        - System logs
+      technology:
+        - Servers, storage, networks
+        - Environmental alarms
+      building:
+        - Restricted technical room
+        - Power and cooling support
+      governance:
+        - System owner answers for hosted data
+        - Security requirements follow workloads
+    sources:
+      - nist-800-34
+      - nist-800-53
+    related:
+      - MITIGATED_BY control:recovery-testing
+      - MITIGATED_BY control:offline-backups
+      - SUBJECT_TO regulation:nist-sp-800-34
+      - RELATED_TO tech:cloud-hosting
+      - SUPPORTS service:payment-processing-refunds
+    last_verified: null
+  - slug: maintenance-depot
+    name: Maintenance depot
+    category: Support facilities
+    summary: A work base where crews store tools, prepare parts, maintain vehicles and dispatch repair work.
+    topics:
+      - maintenance
+      - energy
+      - operations
+    details:
+      definition: Support property for public works or building maintenance. It enables field service and may have
+        little or no routine public access. Storm supplies, seasonal equipment and everyday spare parts compete
+        for the same yard and shelf space.
+      responsible_roles:
+        - Depot supervisor
+        - Trades and fleet technicians
+        - Parts clerk
+        - Environmental and worker-safety lead
+      served_population: Crews and departments that rely on repairs; residents benefit through working streets and
+        buildings.
+      lifecycle:
+        - Plan inventory
+        - Receive work
+        - Equip crews
+        - Dispatch
+        - Restock and service equipment
+        - Dispose of waste
+      inputs:
+        - Work orders
+        - Parts and fuel
+        - Tools and vehicle condition
+      outputs:
+        - Completed field work
+        - Ready equipment
+        - Parts usage record
+      funding:
+        - Public works operating budget
+        - Fleet charge to departments
+        - Capital equipment fund
+      ownership_and_operation: A municipality may own the depot and share bays or fuel with a school district or
+        special district by agreement.
+      channels:
+        - Work-order dispatch
+        - Radio or phone
+        - Supplier delivery point
+      accommodations:
+        - Adaptable workbenches
+        - Visual and audible worker alerts
+        - Accessible office for visitors and employees
+      privacy_responsibilities: Vehicle location data can reveal employee movement, so limit its use to safety,
+        dispatch and documented management needs.
+      common_measures:
+        - Vehicles available at shift start
+        - Work delayed by missing parts
+        - Safety incidents reported
+      continuity_options:
+        - Preposition basic supplies
+        - Mutual aid garage
+        - Fuel purchase card
+      limitations: More dispatched jobs do not prove better assets. This generic profile gives no storage locations
+        or access details.
+    layers:
+      people:
+        - Crews and parts clerk
+        - Fleet technicians
+      process:
+        - Dispatch, repair, restock, inspect
+        - Waste handling
+      information:
+        - Work orders and parts
+        - Vehicle service history
+      technology:
+        - Diagnostic tools
+        - Fuel management system
+      building:
+        - Garage bays and workshop
+        - Yard and stores
+      governance:
+        - Asset owners set repair priorities
+        - Worker-safety duties remain
+    sources:
+      - applied-insight-editorial
+    related:
+      - SUPPORTS service:facility-maintenance-request
+      - MITIGATED_BY control:asset-inventory
+      - MITIGATED_BY control:manual-workaround-procedures
+      - RELATED_TO workforce:facilities-technician
+      - SUPPORTS service:nonemergency-311
+    last_verified: null
+  - slug: mobile-service-unit
+    name: Mobile service unit
+    category: Support facilities
+    summary: A vehicle or portable setup that brings selected public services to scheduled places.
+    topics:
+      - service-performance
+      - accessibility
+      - continuity
+    details:
+      definition: A moving delivery point such as a bookmobile, licensing van or outreach desk. It offers a defined
+        subset of what a fixed office can do. Regular stops build familiarity, while an unannounced schedule change
+        can undo a long trip for a resident.
+      responsible_roles:
+        - Outreach manager
+        - Driver or operator
+        - Program representative
+        - Host-site contact
+      served_population: Rural residents, people with limited transport and communities with temporary office closures.
+      lifecycle:
+        - Choose stops from need data
+        - Confirm hosts
+        - Load and test
+        - Serve
+        - Return records and cash
+        - Evaluate the route
+      inputs:
+        - Route calendar
+        - Charged equipment
+        - Supplies
+        - Weather and road information
+      outputs:
+        - Completed transactions
+        - Referrals
+        - Stop-level totals
+      funding:
+        - Program outreach budget
+        - Vehicle grant
+        - Partner contribution
+      ownership_and_operation: A program may own the vehicle and use a library, school or Tribal facility as host
+        with permission.
+      channels:
+        - Scheduled stop
+        - Phone booking
+        - Home delivery where offered
+      accommodations:
+        - Working lift or ground-level service
+        - Shelter and seating
+        - Posted route in several formats
+      privacy_responsibilities: Use encrypted devices, private conversation space and same-day transfer of paper
+        files.
+      common_measures:
+        - Completed service per stop hour
+        - Canceled stops
+        - Users unable to complete a task on board
+      continuity_options:
+        - Substitute vehicle
+        - Tabletop service indoors
+        - Offline forms with later entry
+      limitations: One person may visit several stops. Poor connectivity limits transactions, and mobile service
+        may supplement rather than replace an office.
+    layers:
+      people:
+        - Outreach staff and driver
+        - Residents and hosts
+      process:
+        - Schedule, travel, serve, reconcile
+        - Route review
+      information:
+        - Route and appointment list
+        - Offline forms
+      technology:
+        - Mobile connection
+        - Encrypted laptop and printer
+      building:
+        - Vehicle interior
+        - Host parking and shelter
+      governance:
+        - Service rules match the fixed office
+        - Host does not gain case access
+    sources:
+      - applied-insight-editorial
+      - imls
+    related:
+      - USES_CHANNEL channel:mobile-outreach
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:library-lending
+      - MITIGATED_BY control:encryption-in-transit-and-rest
+      - MITIGATED_BY control:alternate-channel-activation
+    last_verified: null

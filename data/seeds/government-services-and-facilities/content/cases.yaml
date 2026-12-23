@@ -1,0 +1,923 @@
+table: incidents
+sources:
+  - slug: gao-24-106535
+    name: GAO-24-106535, Freedom of Information Act backlog report
+    publisher: U.S. Government Accountability Office
+    url: https://www.gao.gov/products/gao-24-106535
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Report product page opened on 2026-12-23, including the recommendation status shown there.
+  - slug: gao-25-107795
+    name: GAO-25-107795, legacy information technology report
+    publisher: U.S. Government Accountability Office
+    url: https://www.gao.gov/products/gao-25-107795
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Report product page opened on 2026-12-23, including the recommendation status shown there.
+  - slug: gao-24-106591
+    name: GAO-24-106591, FedRAMP authorization report
+    publisher: U.S. Government Accountability Office
+    url: https://www.gao.gov/products/gao-24-106591
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Report product page opened on 2026-12-23, including the recommendation status shown there.
+  - slug: gao-24-107006
+    name: GAO-24-107006, federal headquarters building utilization report
+    publisher: U.S. Government Accountability Office
+    url: https://www.gao.gov/products/gao-24-107006
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Report product page opened on 2026-12-23, including the recommendation status shown there.
+  - slug: gao-24-106173
+    name: GAO-24-106173, single audits and the Federal Audit Clearinghouse
+    publisher: U.S. Government Accountability Office
+    url: https://www.gao.gov/products/gao-24-106173
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Report product page opened on 2026-12-23, including the recommendation status shown there.
+  - slug: case-plaw-118-207
+    name: Public Law 118-207, Financial Management Risk Reduction Act
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/PLAW-118publ207/html/PLAW-118publ207.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: gao-22-104731-pdf
+    name: GAO-22-104731, State and Local Perspectives on Election Administration during the COVID-19 Pandemic
+    publisher: U.S. Government Accountability Office
+    url: https://files.gao.gov/assets/gao-22-104731.pdf
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: gao-18-4
+    name: GAO-18-4, voters with disabilities and polling place access
+    publisher: U.S. Government Accountability Office
+    url: https://www.gao.gov/products/gao-18-4
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Report product page opened on 2026-12-23, including the recommendation status shown there.
+  - slug: gao-23-105480
+    name: GAO-23-105480, K-12 school cybersecurity coordination report
+    publisher: U.S. Government Accountability Office
+    url: https://www.gao.gov/products/gao-23-105480
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Report product page opened on 2026-12-23, including the recommendation status shown there.
+  - slug: gao-27-107934
+    name: GAO-27-107934, accessibility of federal information and communication technology
+    publisher: U.S. Government Accountability Office
+    url: https://www.gao.gov/products/gao-27-107934
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Report product page opened on 2026-12-23, including the recommendation status shown there.
+  - slug: gsa-508-assessment-2026
+    name: FY 2026 Governmentwide Section 508 Assessment, executive summary
+    publisher: U.S. General Services Administration
+    url: https://www.section508.gov/manage/section-508-assessment/2026/executive-summary/
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: md-oige-21-0001
+    name: Investigative report, OIGE Case 21-0001-I
+    publisher: Maryland Office of the Inspector General for Education
+    url: https://oige.maryland.gov/wp-content/uploads/sites/18/2023/01/OIGE-Case-21-0001-I-BCPS-FINAL-01232023.pdf
+    license: State government publication; check reuse terms
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: dallas-aar-2023
+    name: 'Ransomware Incident May 2023: Incident Remediation Efforts and Resolution'
+    publisher: City of Dallas
+    url: https://dallascityhall.com/DCH%20Documents/dallas-ransomware-incident-may-2023-incident-remediation-efforts-and-resolution.pdf
+    license: Local government publication; check reuse terms
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: ks-judicial-annual-report-2024
+    name: 2024 Kansas Judicial Branch Annual Report
+    publisher: Kansas Judicial Branch
+    url: https://kscourts.gov/KSCourts/media/KsCourts/Publications/2024-Kansas-Judicial-Branch-Annual-Report.pdf
+    license: State government publication; check reuse terms
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: ks-courts-backlog-release-2024
+    name: Kansas district courts finish working through backlog of paper filings
+    publisher: Kansas Judicial Branch
+    url: https://kscourts.gov/Newsroom/News-Releases/News/2024-News-Releases/May-2024/Kansas-district-courts-finish-working-through-back
+    license: State government publication; check reuse terms
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: ca-auditor-2020-128
+    name: Report 2020-128/628.1, Employment Development Department
+    publisher: California State Auditor
+    url: https://information.auditor.ca.gov/reports/2020-128and628.1/summary.html
+    license: State government publication; check reuse terms
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: ca-auditor-2020-128-responses
+    name: Report 2020-128/628.1, recommendation responses
+    publisher: California State Auditor
+    url: https://information.auditor.ca.gov/reports/responses/2020-128and628.1/all
+    license: State government publication; check reuse terms
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: nara-oig-nprc-2023
+    name: Evaluation of the records request backlog at the National Personnel Records Center
+    publisher: National Archives and Records Administration, Office of Inspector General
+    url: https://naraoig.oversight.gov/sites/default/files/reports/2023-08/Final-Report-OIG-Evaluation-Records-Request-Backlog-NPRCRedacted1.pdf
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: ssa-oig-mail-2022
+    name: SSA's Processing of Mail During the COVID-19 Pandemic, A-08-21-51115
+    publisher: Social Security Administration, Office of the Inspector General
+    url: https://www.oversight.gov/sites/default/files/oig-reports/SSA/08-21-51115.pdf
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: chrg-118hhrg54552
+    name: House Natural Resources subcommittee hearing on National Park Service deferred maintenance, including
+      inspector general testimony
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/CHRG-118hhrg54552/html/CHRG-118hhrg54552.htm
+    license: Congressional hearing record; federal testimony is U.S. Government work, other material may be copyrighted
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+items:
+  - slug: federal-foia-backlogs-2013-2022
+    name: Growing FOIA backlogs across federal agencies, fiscal years 2013 to 2022
+    category: Records and transparency
+    summary: GAO found that unanswered federal records requests kept growing over a decade, and that the plans meant
+      to shrink them often lacked goals and dates.
+    topics:
+      - records
+      - service-performance
+    date: '2024-03-01'
+    incident_category: Service backlog
+    investigation_status: Audit report issued March 2024. GAO lists all four recommendations as closed and implemented.
+    official_url: https://www.gao.gov/products/gao-24-106535
+    lessons:
+      - lesson: A backlog plan needs a target number, a date and a named owner. A description of effort is not enough.
+        kind: lesson
+        evidence_status: verified
+      - lesson: Check that reported processing times match the underlying request log before using them to manage.
+        kind: defensive_recommendation
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - The government-wide backlog rose over the decade reviewed and passed 200,000 requests by fiscal year 2022.
+      findings:
+        - Agencies pointed to more complex requests, staffing challenges and litigation as contributing factors.
+        - Of 14 agencies directed to prepare 2023 backlog plans, two included goals and none included timelines.
+        - Some reported processing time data were inaccurate.
+      proposed_remedies:
+        - GAO made four recommendations to the Department of Justice on guidance for backlog plans and data quality.
+      verified_corrective_actions:
+        - GAO lists all four recommendations as implemented, based on Justice Department actions through 2025.
+      unknowns:
+        - Whether the improved plans have reduced the backlog; this entry does not include later annual figures.
+        - How results differ among agencies after 2022.
+      control: service-health-monitoring
+    sources:
+      - gao-24-106535
+    related:
+      - MITIGATED_BY control:service-health-monitoring
+      - EVIDENCED_BY regulation:foia
+      - RELATED_TO service:public-records-request
+    last_verified: '2026-12-23'
+  - slug: federal-legacy-it-modernization
+    name: Critical federal legacy IT systems awaiting modernization
+    category: IT modernization
+    summary: GAO reviewed 69 older federal systems, identified 11 most in need of replacement, and found slow progress
+      on systems it had flagged in 2019.
+    topics:
+      - digital-services
+      - spending
+    date: '2025-07-01'
+    incident_category: Technology obsolescence
+    investigation_status: Report issued July 2025. When the page was checked, GAO still listed a matter for Congress
+      as open.
+    official_url: https://www.gao.gov/products/gao-25-107795
+    lessons:
+      - lesson: Keep one inventory that shows each system's age, support status, owner and replacement plan, so
+          that funding goes to the riskiest systems first.
+        kind: defensive_recommendation
+        evidence_status: verified
+      - lesson: A modernization plan without milestones and a retirement date for the old system is likely to drift.
+        kind: lesson
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - Agencies continue to rely on aging systems for important missions. The federal government spends over
+          $100 billion a year on IT, and about 80 percent goes to operating and maintaining existing systems.
+      findings:
+        - Eleven systems at 10 agencies were most in need of modernization.
+        - Of those 11, eight used outdated programming languages, four had unsupported hardware or software, and
+          seven had known security weaknesses.
+        - Of 10 critical systems GAO highlighted in 2019, three had been modernized by February 2025.
+      proposed_remedies:
+        - GAO raised a matter for Congress on modernization plans. Eight recommendations to agencies appear in a
+          separate report that is not public.
+      verified_corrective_actions:
+        - Three of the 10 systems from the 2019 review were modernized, according to GAO.
+      unknowns:
+        - The status of the nonpublic recommendations.
+        - Progress on the 11 systems after the report. GAO's page noted no congressional action as of February 2026.
+        - GAO does not publicly name some details for security reasons, and this entry does not try to infer them.
+      control: asset-inventory
+    sources:
+      - gao-25-107795
+    related:
+      - MITIGATED_BY control:asset-inventory
+      - RELATED_TO topic:digital-services
+    last_verified: '2026-12-23'
+  - slug: fedramp-program-challenges-2024
+    name: Cost and guidance problems in federal cloud authorization
+    category: Cloud and FedRAMP
+    summary: Use of the federal cloud authorization program grew quickly, but some agencies still used services
+      outside it and participants reported unclear costs and guidance.
+    topics:
+      - cloud
+      - procurement
+    date: '2024-01-01'
+    incident_category: Program oversight
+    investigation_status: Report issued January 2024. GAO lists all three recommendations as closed and implemented.
+    official_url: https://www.gao.gov/products/gao-24-106591
+    lessons:
+      - lesson: Know every cloud service in use, including small ones bought outside central IT, and record who
+          accepted the risk.
+        kind: defensive_recommendation
+        evidence_status: verified
+      - lesson: Shared assessments save effort only when costs, roles and acceptance rules are clear to both agencies
+          and vendors.
+        kind: lesson
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - Program use at 24 large agencies rose by about 60 percent between July 2019 and April 2023.
+        - Nine agencies reported using cloud services that lacked FedRAMP authorization.
+      findings:
+        - Cost estimates from agencies and providers varied widely, from tens of thousands to millions of dollars.
+        - GAO grouped participants' concerns into six challenges and found guidance was not finished.
+      proposed_remedies:
+        - GAO made three recommendations to OMB and the General Services Administration on cost data and guidance.
+      verified_corrective_actions:
+        - GAO lists all three as implemented. OMB issued a new FedRAMP memo, M-24-15, in July 2024, and GSA issued
+          a policy on cryptographic modules in January 2025.
+      unknowns:
+        - Whether agencies have stopped using services without authorization.
+        - How the 2026 program redesign and the December 2027 sunset of the authorizing law will affect costs.
+      control: cloud-governance
+    sources:
+      - gao-24-106591
+    related:
+      - MITIGATED_BY control:cloud-governance
+      - EVIDENCED_BY regulation:fedramp-authorization-act
+      - RELATED_TO tech:cloud-hosting
+    last_verified: '2026-12-23'
+  - slug: federal-headquarters-space-use
+    name: Low use of federal headquarters buildings in early 2023
+    category: Real property
+    summary: GAO estimated that most of 24 large agencies used a quarter or less of their headquarters capacity
+      on average in sampled weeks, at a time when no common measure existed.
+    topics:
+      - ownership
+      - operations
+      - spending
+    date: '2023-10-01'
+    incident_category: Asset underuse
+    investigation_status: Report issued October 2023. GAO lists its recommendation as closed and implemented.
+    official_url: https://www.gao.gov/products/gao-24-107006
+    lessons:
+      - lesson: Agree on one definition of use, such as people per usable square foot, before comparing buildings
+          or deciding to give one up.
+        kind: lesson
+        evidence_status: verified
+      - lesson: Record actual use alongside condition and cost so leaders can see which space no longer supports
+          a service.
+        kind: defensive_recommendation
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - Seventeen of 24 agencies used an estimated average of 25 percent or less of headquarters capacity in sampled
+          weeks from January to March 2023.
+        - Agencies at the upper end of the range used an estimated 40 to 49 percent.
+      findings:
+        - Agencies did not have a consistent benchmark for measuring building use.
+        - Holding unused space has running costs and environmental costs.
+      proposed_remedies:
+        - GAO recommended that OMB lead development of utilization benchmarks that account for greater telework.
+      verified_corrective_actions:
+        - A January 2025 law set a benchmark of 150 usable square feet per person, and OMB issued implementing guidance
+          in April 2025. GAO closed the recommendation as implemented.
+      unknowns:
+        - Current utilization of any individual building. The figures are early 2023 estimates and work patterns
+          have changed since.
+        - How much space has been given up as a result.
+      control: facility-condition-assessment
+    sources:
+      - gao-24-107006
+    related:
+      - MITIGATED_BY control:facility-condition-assessment
+      - EVIDENCED_BY regulation:federal-property-act
+      - OCCUPIES_TYPE archetype:government-office-building
+    last_verified: '2026-12-23'
+  - slug: single-audit-oversight-gaps
+    name: Gaps in using single audits to oversee federal grants
+    category: Grants oversight
+    summary: GAO found that no one could readily tell which grant recipients had failed to file a required audit,
+      and that serious findings sometimes stayed unresolved for years.
+    topics:
+      - grants
+      - finance
+    date: '2024-04-01'
+    incident_category: Oversight weakness
+    investigation_status: Report issued April 2024. When checked, GAO listed two recommendations as closed and several
+      as open.
+    official_url: https://www.gao.gov/products/gao-24-106173
+    lessons:
+      - lesson: Track who was supposed to file, not only what was received. Missing reports are a finding too.
+        kind: lesson
+        evidence_status: verified
+      - lesson: Give repeat audit findings an owner, a due date and an escalation step.
+        kind: defensive_recommendation
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - From 2017 through 2021, $1.17 trillion of $6.97 trillion in direct awards was linked to recipients with
+          severe and persistent findings, according to GAO.
+      findings:
+        - The Federal Audit Clearinghouse could not identify recipients that were required to submit an audit but
+          did not.
+        - There had been no government-wide review of single audit quality since 2007.
+        - In 2021, 213 findings dating from 2015 or earlier remained unresolved.
+      proposed_remedies:
+        - GAO suggested that Congress require audit quality reviews and better analysis, and made recommendations
+          to GSA, OMB and other agencies.
+      verified_corrective_actions:
+        - Congress passed Public Law 118-207 in December 2024, which requires government-wide audit quality analysis
+          and identification of non-filers.
+        - GAO lists two recommendations to GSA as closed.
+      unknowns:
+        - Final outcome of recommendations 3 through 10. GAO's page listed them as open when checked, with comments
+          dated 2026.
+        - A link to findings does not mean that all of the linked money was misspent, and GAO did not say so.
+      control: third-party-assurance
+    sources:
+      - gao-24-106173
+      - case-plaw-118-207
+    related:
+      - MITIGATED_BY control:third-party-assurance
+      - EVIDENCED_BY regulation:single-audit-act
+      - RELATED_TO role:grants-manager
+    last_verified: '2026-12-23'
+  - slug: election-administration-covid-2020
+    name: Running the 2020 elections during the COVID-19 pandemic
+    category: Elections administration
+    summary: GAO surveyed state and local election offices about the steps they took and the challenges they reported
+      while administering elections in a pandemic.
+    topics:
+      - elections
+      - continuity
+      - grants
+    date: '2022-07-01'
+    incident_category: Continuity during a public health emergency
+    investigation_status: Descriptive survey report issued July 2022. The highlights reviewed contain no recommendations.
+    official_url: https://files.gao.gov/assets/gao-22-104731.pdf
+    lessons:
+      - lesson: Working relationships with public health and emergency management offices are easier to use when
+          they exist before the emergency.
+        kind: lesson
+        evidence_status: verified
+      - lesson: Prepare plain, sourced answers about procedures early, and publish them in places people already
+          check.
+        kind: defensive_recommendation
+        evidence_status: verified
+      - lesson: Emergency grants are more useful when reporting deadlines take the recipient's busiest period into
+          account.
+        kind: lesson
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - Offices changed in-person voting, mail voting, supplies, worker recruitment and voter education within
+          a short period.
+        - Congress provided $400 million in CARES Act grants to states for the 2020 federal election cycle.
+      findings:
+        - Nearly all responding states coordinated with public health agencies, and nearly all local jurisdictions
+          took steps to limit the spread of COVID-19.
+        - Most states said grant funding and reporting requirements were challenging, including a progress report
+          due within 20 days of an election.
+        - Nearly all states and most local jurisdictions reported that false or misleading information about absentee
+          or mail voting was a challenge.
+        - Most local jurisdictions did not use Election Assistance Commission information on the topics GAO asked
+          about, often because they did not know of it or did not need it.
+      proposed_remedies:
+        - None stated in the report highlights.
+      verified_corrective_actions:
+        - Not applicable. The report describes what offices said they did and does not track corrective actions.
+      unknowns:
+        - Results rest on 43 responding states and 407 responding local jurisdictions, and are self-reported.
+        - The report describes administration and does not evaluate election results.
+      control: public-communications-plan
+    sources:
+      - gao-22-104731-pdf
+    related:
+      - MITIGATED_BY control:public-communications-plan
+      - RELATED_TO role:election-administrator
+      - RELATED_TO regulation:hava
+    last_verified: '2026-12-23'
+  - slug: polling-place-accessibility-2016
+    name: Accessibility barriers observed at polling places in 2016
+    category: Accessibility
+    summary: GAO visited 178 polling places during the 2016 general election and early voting and recorded features
+      that might get in the way of voters with disabilities.
+    topics:
+      - elections
+      - accessibility
+    date: '2017-10-01'
+    incident_category: Accessibility barrier
+    investigation_status: Report issued October 2017. GAO lists its recommendation as closed and implemented.
+    official_url: https://www.gao.gov/products/gao-18-4
+    lessons:
+      - lesson: Survey the whole route, from parking to the service point, and check it again on the day of use
+          because temporary setups change it.
+        kind: defensive_recommendation
+        evidence_status: verified
+      - lesson: Having an accessible device is not enough if the path to it or the way it is set up blocks private,
+          independent use.
+        kind: lesson
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - Of the 178 polling places examined, 107, or 60 percent, had at least one potential impediment in the areas
+          outside the voting area.
+      findings:
+        - The sample was not nationally representative, and GAO did not judge legal compliance.
+        - Most states reported having accessibility standards and some form of oversight.
+      proposed_remedies:
+        - GAO recommended that the Department of Justice study its guidance on how federal accessibility requirements
+          apply to early in-person voting.
+      verified_corrective_actions:
+        - GAO closed the recommendation in 2021 after the Department reviewed the matter and determined that no
+          change to its guidance was needed.
+      unknowns:
+        - Conditions today. The observations are from 2016.
+        - Whether any observed feature actually prevented someone from voting.
+      control: accessibility-conformance-review
+    sources:
+      - gao-18-4
+    related:
+      - MITIGATED_BY control:accessibility-conformance-review
+      - EVIDENCED_BY regulation:help-america-vote-access
+      - EVIDENCED_BY regulation:ada-title-ii
+    last_verified: '2026-12-23'
+  - slug: k12-cyber-coordination-2022
+    name: Federal coordination on K-12 school cybersecurity
+    category: K-12 education
+    summary: GAO reported how cyberattacks interrupted learning and found that federal agencies had little organized
+      contact with school districts about cybersecurity.
+    topics:
+      - education
+      - continuity
+    date: '2022-10-01'
+    incident_category: Oversight and coordination weakness
+    investigation_status: Report issued October 2022. GAO lists all four recommendations as closed and implemented.
+    official_url: https://www.gao.gov/products/gao-23-105480
+    lessons:
+      - lesson: Plan for recovery that lasts months, not only for the first days of lost instruction.
+        kind: lesson
+        evidence_status: verified
+      - lesson: Know in advance which outside bodies can help, and record the contact points offline.
+        kind: defensive_recommendation
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - State and local officials reported lost learning time ranging from three days to three weeks after an
+          incident, and recovery times from two to nine months.
+      findings:
+        - Federal agencies offered products and services, but had little coordination with each other and with schools.
+        - Agencies did not measure how useful their school cybersecurity support was.
+      proposed_remedies:
+        - GAO made four recommendations to the Departments of Education and Homeland Security, including a coordinating
+          council and performance measures.
+      verified_corrective_actions:
+        - GAO lists all four as implemented. The Department of Education established a government coordinating council
+          for the education facilities subsector, noted by GAO in August 2024.
+      unknowns:
+        - How many districts have benefited, and whether losses have gone down.
+        - The time ranges come from officials' reports and are not a national average.
+      control: business-impact-analysis
+    sources:
+      - gao-23-105480
+    related:
+      - MITIGATED_BY control:business-impact-analysis
+      - RELATED_TO archetype:district-office
+      - RELATED_TO topic:education
+    last_verified: '2026-12-23'
+  - slug: federal-ict-accessibility-2026
+    name: Uneven accessibility testing of federal technology
+    category: Digital accessibility
+    summary: A November 2026 GAO report and the government's own fiscal year 2026 assessment both found that federal
+      accessibility practice under Section 508 is inconsistent.
+    topics:
+      - accessibility
+      - digital-services
+      - procurement
+    date: '2026-11-19'
+    incident_category: Digital accessibility barrier
+    investigation_status: Report issued November 19, 2026. GAO listed both recommendations as open on December 23,
+      2026.
+    official_url: https://www.gao.gov/products/gao-27-107934
+    lessons:
+      - lesson: Test with accessibility criteria before release. Finding barriers afterward leaves users to discover
+          and report them.
+        kind: defensive_recommendation
+        evidence_status: verified
+      - lesson: A contract clause has little effect unless someone verifies the delivered product against it.
+        kind: lesson
+        evidence_status: verified
+      - lesson: Treat an accessibility complaint like any other defect, with a ticket, an owner and a reply.
+        kind: defensive_recommendation
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - GAO reported barriers it found to 23 agencies through ordinary channels between September 2025 and February
+          2026. As of May 2026, 14 had fixed the reported issues and nine had not.
+        - The government-wide conformance index was 1.76 out of 5 in fiscal year 2026, down from 1.96 in fiscal
+          year 2025.
+      findings:
+        - Agencies tested inconsistently before deployment. Of three departments studied in depth, one generally
+          followed the key practices GAO used and two did so in part.
+        - In the government assessment, 43 percent of agencies almost always included accessibility requirements
+          in solicitations, while 26 percent almost always verified them.
+      proposed_remedies:
+        - GAO made one recommendation each to the Department of Agriculture and the Department of Housing and Urban
+          Development.
+      verified_corrective_actions:
+        - Fourteen agencies corrected the specific issues GAO reported.
+      unknowns:
+        - Whether the two departments have since acted. The report was about one month old when checked.
+        - The assessment index relies on agencies' own answers.
+      control: accessible-content-publishing
+    sources:
+      - gao-27-107934
+      - gsa-508-assessment-2026
+    related:
+      - MITIGATED_BY control:accessible-content-publishing
+      - EVIDENCED_BY regulation:section-508
+      - RELATED_TO role:accessibility-coordinator
+    last_verified: '2026-12-23'
+  - slug: baltimore-county-schools-ransomware-2020
+    name: Baltimore County Public Schools ransomware incident
+    category: K-12 education
+    summary: A ransomware incident in November 2020 stopped remote learning and damaged payroll and other records.
+      A state inspector general later reviewed how the district had prepared.
+    topics:
+      - education
+      - continuity
+      - records
+    date: '2020-11-24'
+    incident_category: Ransomware
+    investigation_status: Maryland Office of the Inspector General for Education report issued January 23, 2023.
+      The report limited some details because of a federal investigation.
+    official_url: https://oige.maryland.gov/wp-content/uploads/sites/18/2023/01/OIGE-Case-21-0001-I-BCPS-FINAL-01232023.pdf
+    lessons:
+      - lesson: A backup has value only if it can be read. Restore a sample on a schedule, and include payroll and
+          personnel data.
+        kind: defensive_recommendation
+        evidence_status: verified
+      - lesson: Track audit recommendations to completion, with reasons recorded for any that are declined or delayed.
+        kind: lesson
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - The district's website and remote learning programs were disrupted. The district served 173 schools, programs
+          and centers and about 115,000 students.
+        - Part of the most recent human resources and payroll backup could not be read, so the district relied on
+          a copy about a year old, which led to payroll and benefit irregularities.
+        - Reported recovery, upgrade and migration costs exceeded $9.68 million.
+      findings:
+        - The district had acted on several earlier state audit recommendations, but had not relocated certain publicly
+          accessible database servers as auditors advised.
+        - The claim that publication of the audit report prompted the attack was not substantiated.
+      proposed_remedies:
+        - Keep several backup copies in more than one place, with one off site.
+        - Test recovery periodically and plan for recovery time.
+        - Improve staff training and reporting procedures, and resolve remaining payroll problems.
+      verified_corrective_actions:
+        - The report describes multifactor authentication for all staff, migration to cloud services and stronger
+          device protections.
+      unknowns:
+        - Whether every recommendation has been completed since January 2023.
+        - Details withheld because of the federal investigation, and its outcome.
+      control: recovery-testing
+    sources:
+      - md-oige-21-0001
+    related:
+      - MITIGATED_BY control:recovery-testing
+      - MITIGATED_BY control:offline-backups
+      - RELATED_TO archetype:district-office
+    last_verified: '2026-12-23'
+  - slug: dallas-ransomware-2023
+    name: City of Dallas ransomware incident
+    category: City and county services
+    summary: A May 2023 ransomware incident impaired city systems, including dispatch support, permitting, library
+      and payment services. The city published its own after-action report.
+    topics:
+      - digital-services
+      - continuity
+      - service-performance
+    date: '2023-05-03'
+    incident_category: Ransomware
+    investigation_status: City after-action report dated September 20, 2023. It is the city's own account.
+    official_url: https://dallascityhall.com/DCH%20Documents/dallas-ransomware-incident-may-2023-incident-remediation-efforts-and-resolution.pdf
+    lessons:
+      - lesson: Agree on the restoration order before an incident, with public safety and other essential services
+          first and the dependencies written down.
+        kind: defensive_recommendation
+        evidence_status: verified
+      - lesson: Retiring unused servers and old software reduces both risk and the amount that must be rebuilt.
+        kind: lesson
+        evidence_status: verified
+      - lesson: Staff who had practiced the response plan were able to use it under pressure.
+        kind: lesson
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - The city counted 230 impaired servers and rebuilt 1,398 endpoint devices.
+        - Dispatch staff worked manually until basic function returned on May 8, and automated dispatch returned
+          on May 11.
+        - Services such as permitting, library, water billing, payments and mapping were restored between May 9
+          and June 13.
+        - Personal information of 30,253 individuals was potentially exposed.
+        - The City Council approved a budget of up to $8.5 million, and the city reported 39,590 hours of remediation
+          work.
+      findings:
+        - The city judged that its response plans were sound and had been exercised.
+        - It identified accumulated technical debt as a factor to address.
+      proposed_remedies:
+        - Review the security program and carry out privacy risk assessments.
+        - Set backup and recovery requirements for each application before it goes live.
+        - Reduce technical debt, update the response plan and track actions to completion.
+      verified_corrective_actions:
+        - More than 100 surplus servers were retired, according to the city.
+      unknowns:
+        - Final total cost.
+        - Current status of the recommendations; no independent follow-up was reviewed.
+      control: prioritized-restoration
+    sources:
+      - dallas-aar-2023
+    related:
+      - MITIGATED_BY control:prioritized-restoration
+      - RELATED_TO service:nonemergency-311
+      - RELATED_TO service:building-permit
+    last_verified: '2026-12-23'
+  - slug: kansas-courts-outage-2023
+    name: Kansas courts operate on paper after a cyber incident
+    category: Courts
+    summary: After an incident on October 12, 2023, district courts in 104 Kansas counties worked on paper for months
+      and then had to enter the backlog by hand.
+    topics:
+      - institutions
+      - records
+      - continuity
+    date: '2023-10-12'
+    incident_category: Cyber incident and service disruption
+    investigation_status: Facts come from the court system's annual report and news releases. No independent public
+      after-action report was found.
+    official_url: https://kscourts.gov/KSCourts/media/KsCourts/Publications/2024-Kansas-Judicial-Branch-Annual-Report.pdf
+    lessons:
+      - lesson: Going to paper is only half of a workaround. Plan who will enter, check and reconcile the paper
+          afterward.
+        kind: lesson
+        evidence_status: verified
+      - lesson: Prepare paper forms and numbering that match the fields in the electronic system.
+        kind: defensive_recommendation
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - Courts in 104 counties used paper filing from mid-October 2023 to early January 2024 while systems were
+          offline.
+        - About 150,000 people were identified for notification about personal information in May 2024.
+        - A statewide team spent more than 200,000 minutes, or about 3,500 hours, helping to enter paper records.
+      findings:
+        - The court system reported that the shift to paper and back placed a heavy burden on staff.
+        - Some clerk offices reduced public hours to work through the backlog.
+      proposed_remedies:
+        - No formal set of public recommendations was found.
+      verified_corrective_actions:
+        - The paper backlog was reported complete by the end of May 2024, and mandatory electronic filing resumed
+          on July 8, 2024.
+        - The branch rebuilt its network, added security controls, hired a chief information security officer who
+          started on February 15, 2024, and formed a district court IT security committee.
+      unknowns:
+        - Total cost and effect on individual cases.
+        - Independent verification of the corrective actions.
+      control: manual-workaround-procedures
+    sources:
+      - ks-judicial-annual-report-2024
+      - ks-courts-backlog-release-2024
+    related:
+      - MITIGATED_BY control:manual-workaround-procedures
+      - RELATED_TO service:court-filing-administration
+      - RELATED_TO archetype:courthouse-administration
+    last_verified: '2026-12-23'
+  - slug: california-edd-claim-surge-2020
+    name: California unemployment claims surge and call center failure
+    category: Benefits delivery
+    summary: The California State Auditor found the Employment Development Department unprepared for the 2020 surge
+      in unemployment claims, with manual processing delays and unanswered calls.
+    topics:
+      - service-performance
+      - digital-services
+      - continuity
+    date: '2021-01-01'
+    incident_category: Service backlog
+    investigation_status: State audit issued January 2021. The auditor's response page listed the department recommendations
+      reviewed as fully implemented.
+    official_url: https://information.auditor.ca.gov/reports/2020-128and628.1/summary.html
+    lessons:
+      - lesson: Adding staff to a call center helps little if they cannot see or resolve the caller's problem. Track
+          why people call and whether the issue was solved.
+        kind: lesson
+        evidence_status: verified
+      - lesson: Write a surge plan while volumes are normal, with triggers, scripts, trained reserves and a priority
+          order.
+        kind: defensive_recommendation
+        evidence_status: verified
+      - lesson: Define backlog publicly. Say which cases wait on the agency and which wait on the applicant.
+        kind: lesson
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - Nearly half of online claims from March to September 2020 needed manual processing.
+        - At the peak of the surge the call center answered less than 1 percent of calls.
+      findings:
+        - The department had known for years about problems in claims processing and its call center, and had no
+          comprehensive recession plan.
+        - It publicly reported a backlog of about 685,700 claims in December 2020, but fewer than 20,000 were waiting
+          for payment because the department had not resolved an issue.
+        - Suspending some eligibility checks sped up payment and left many claimants at risk of having to repay
+          benefits.
+      proposed_remedies:
+        - Clarify public backlog figures, keep useful automation, set an order for deferred eligibility work, track
+          call reasons, and create a recession plan.
+      verified_corrective_actions:
+        - The auditor's page listed the department recommendations reviewed as fully implemented, including clearing
+          deferred workloads by April 30, 2023.
+      unknowns:
+        - Status of the recommendations addressed to the Legislature, which was not checked.
+        - How the changes would perform in another surge.
+      control: service-desk-continuity
+    sources:
+      - ca-auditor-2020-128
+      - ca-auditor-2020-128-responses
+    related:
+      - MITIGATED_BY control:service-desk-continuity
+      - RELATED_TO service:benefits-intake
+      - RELATED_TO archetype:call-center
+    last_verified: '2026-12-23'
+  - slug: nprc-veterans-records-backlog
+    name: Veterans records request backlog at the National Personnel Records Center
+    category: Records and transparency
+    summary: When building access was restricted in the pandemic, a paper-based records center could not keep up,
+      and its backlog grew from about 56,000 to more than 600,000 requests.
+    topics:
+      - records
+      - continuity
+      - service-performance
+    date: '2023-05-05'
+    incident_category: Service backlog
+    investigation_status: National Archives Office of Inspector General evaluation issued May 2023.
+    official_url: https://naraoig.oversight.gov/sites/default/files/reports/2023-08/Final-Report-OIG-Evaluation-Records-Request-Backlog-NPRCRedacted1.pdf
+    lessons:
+      - lesson: Identify which essential records exist only on paper in one building, and digitize or duplicate
+          the most requested ones first.
+        kind: defensive_recommendation
+        evidence_status: verified
+      - lesson: Remote work plans must cover the records and tools as well as the laptops.
+        kind: lesson
+        evidence_status: verified
+      - lesson: Tell requesters where they stand. Silence produces repeat requests and calls.
+        kind: lesson
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - The backlog grew from 55,659 in March 2020 to a peak of 603,663 on March 14, 2022.
+        - As of April 3, 2023, 361,425 of the more complex requests were still waiting.
+      findings:
+        - Most requests needed manual, on-site work. On-site staff fell from more than 600 to fewer than 50 early
+          in the pandemic.
+        - Most staff could not work remotely at first because records and tools were not available electronically.
+      proposed_remedies:
+        - Seven recommendations, including a backlog plan with a timeline, hiring, better online access and digital
+          delivery, clearer status updates, and a clear definition of a medical emergency request.
+      verified_corrective_actions:
+        - By the time of the report the center had cut the backlog by more than 37 percent from its peak, with extra
+          shifts, funding and help from the Department of Veterans Affairs.
+      unknowns:
+        - Current backlog and the status of the seven recommendations. The follow-up page could not be opened for
+          this review.
+      control: essential-records-identification
+    sources:
+      - nara-oig-nprc-2023
+    related:
+      - MITIGATED_BY control:essential-records-identification
+      - RELATED_TO service:archives-research-request
+      - RELATED_TO archetype:records-center
+    last_verified: '2026-12-23'
+  - slug: ssa-mail-processing-covid
+    name: Social Security mail backlogs during office closures
+    category: Continuity during COVID-19
+    summary: When in-person service was limited in March 2020, mail became a main route for Social Security customers,
+      but offices lacked measures and tracking for it.
+    topics:
+      - continuity
+      - service-performance
+      - records
+    date: '2022-05-13'
+    incident_category: Channel shift and backlog
+    investigation_status: Inspector general audit issued May 13, 2022. The agency agreed with all eight recommendations.
+    official_url: https://www.oversight.gov/sites/default/files/oig-reports/SSA/08-21-51115.pdf
+    lessons:
+      - lesson: Before you close one channel, estimate the volume that will move to the others and staff them.
+        kind: lesson
+        evidence_status: verified
+      - lesson: Log original documents on arrival and on return, because losing one can block a person's other services.
+        kind: defensive_recommendation
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - Inspectors visited 73 offices and found large backlogs of unprocessed mail at some of them.
+      findings:
+        - The agency lacked management information and performance measures for mail.
+        - It lacked complete policies for tracking and returning original documents that customers mailed in.
+        - Processing depended on a small on-site workforce that opened and scanned mail by hand.
+      proposed_remedies:
+        - Eight recommendations to improve mail management. The report also discussed equipment, centralized printing,
+          and reducing the need to mail original documents.
+      verified_corrective_actions:
+        - After an interim report in July 2021, the agency set procedures and timeliness guidelines. It reported
+          that backlogs were gone and that about 99 percent of offices met the guidelines as of January 2022.
+      unknowns:
+        - The inspector general did not return to offices to confirm those reports.
+        - Current status of the eight recommendations was not checked.
+      control: alternate-channel-activation
+    sources:
+      - ssa-oig-mail-2022
+    related:
+      - MITIGATED_BY control:alternate-channel-activation
+      - RELATED_TO service:benefits-intake
+      - RELATED_TO channel:mail
+    last_verified: '2026-12-23'
+  - slug: nps-deferred-maintenance-data
+    name: Unreliable deferred maintenance data at the National Park Service
+    category: Heritage maintenance
+    summary: The Interior Department's inspector general found that the estimate of overdue park repairs, more than
+      $23 billion in 2021, rested on inconsistent work order data.
+    topics:
+      - heritage
+      - maintenance
+      - ownership
+    date: '2023-09-01'
+    incident_category: Maintenance backlog and data quality
+    investigation_status: Evaluation issued September 2023 and described in testimony to a House subcommittee on
+      January 10, 2024.
+    official_url: https://www.govinfo.gov/content/pkg/CHRG-118hhrg54552/html/CHRG-118hhrg54552.htm
+    lessons:
+      - lesson: A backlog figure is only as good as the rules for opening, classifying and closing work orders.
+        kind: lesson
+        evidence_status: verified
+      - lesson: Review open safety work orders on their own schedule and verify that each hazard was fixed before
+          closing.
+        kind: defensive_recommendation
+        evidence_status: verified
+    details:
+      confirmed_impact:
+        - The estimate rose by more than $12 billion between fiscal years 2016 and 2021 while the number of assets
+          did not increase.
+        - Some health, life and safety work orders were not handled in a timely way, and the inspector general said
+          the agency could not be sure hazards were addressed on time.
+      findings:
+        - About 214,000 work orders at least three years old, worth $2.6 billion, were not classified as deferred
+          maintenance.
+        - A further 3,667 deferred maintenance work orders had a finish date but were still open, which may have
+          overstated the total by up to $364 million.
+        - A blanket 35 percent markup added $3.7 billion without enough documentation to support it.
+      proposed_remedies:
+        - Eight recommendations, covering when to enter and classify work orders, data checks, cost estimating,
+          and monitoring of safety work orders.
+      verified_corrective_actions:
+        - At the time of the testimony, the inspector general considered six recommendations resolved, meaning agreement
+          on planned action, and two unresolved. Resolved does not mean completed.
+        - The agency said it had begun a new method based on visual condition assessments, which the inspector general
+          had not reviewed.
+      unknowns:
+        - Whether the recommendations have been completed since January 2024.
+        - The detailed review covered 15 parks, with some data analysis across all parks.
+      control: facility-condition-assessment
+    sources:
+      - chrg-118hhrg54552
+    related:
+      - MITIGATED_BY control:facility-condition-assessment
+      - RELATED_TO topic:heritage
+      - RELATED_TO archetype:historic-monument-site
+    last_verified: '2026-12-23'

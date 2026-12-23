@@ -1,0 +1,11 @@
+{
+  "name": "@atlas/visualizations",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": { "typecheck": "tsc --noEmit -p ." },
+  "dependencies": { "@atlas/types": "workspace:*", "3dmol": "^3.0.0", "cytoscape": "^3.35.1", "echarts": "^6.1.0", "maplibre-gl": "^6.22.0" },
+  "peerDependencies": { "react": "^19.3.1", "react-dom": "^19.3.1" },
+  "devDependencies": { "@types/cytoscape": "^3.31.0", "@types/react": "^19.3.4", "@types/react-dom": "^19.3.0", "typescript": "^7.0.2" }
+}

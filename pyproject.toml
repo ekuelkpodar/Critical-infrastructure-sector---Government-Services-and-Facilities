@@ -1,0 +1,36 @@
+[project]
+name = "government-services-atlas"
+version = "0.1.0"
+description = "Government Services and Facilities Intelligence Atlas monorepo (Python workspace root)"
+requires-python = ">=3.11"
+dependencies = ["atlas-api"]
+
+[dependency-groups]
+dev = ["pytest>=8.3", "httpx>=0.27", "ruff>=0.8"]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["apps/api", "packages/sector-core", "services/*"]
+
+[tool.uv.sources]
+atlas-api = { workspace = true }
+
+[tool.pytest.ini_options]
+testpaths = ["tests/api", "tests/data"]
+pythonpath = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+extend-exclude = ["database/migrations/versions", "node_modules"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501", "E731", "E741", "E702", "B008", "B904", "B905", "B023", "B007", "B017"]   # style-only rules; FastAPI uses call defaults (Depends)
+
+[tool.ruff.lint.isort]
+known-first-party = ["sector_core", "atlas_api", "atlas_ingestion", "atlas_analytics", "atlas_kg", "atlas_simulation", "atlas_research"]

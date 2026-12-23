@@ -1,0 +1,738 @@
+sources:
+- slug: cisa-gsf-sector
+  name: Government Services and Facilities Sector
+  publisher: CISA
+  url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/government-services-facilities-sector
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: cisa-sectors
+  name: Critical Infrastructure Sectors
+  publisher: CISA
+  url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nsm-22
+  name: National Security Memorandum on Critical Infrastructure Security and Resilience (NSM-22)
+  publisher: The White House (archived)
+  url: https://bidenwhitehouse.archives.gov/briefing-room/presidential-actions/2024/04/30/national-security-memorandum-on-critical-infrastructure-security-and-resilience/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: cisa-election-security
+  name: Election Security
+  publisher: CISA
+  url: https://www.cisa.gov/topics/election-security
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: census-cog
+  name: Census of Governments
+  publisher: U.S. Census Bureau
+  url: https://www.census.gov/programs-surveys/cog.html
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: census-apes
+  name: Annual Survey of Public Employment & Payroll
+  publisher: U.S. Census Bureau
+  url: https://www.census.gov/programs-surveys/apes.html
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: census-gov-finances
+  name: State and Local Government Finances
+  publisher: U.S. Census Bureau
+  url: https://www.census.gov/programs-surveys/gov-finances.html
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: census-popest
+  name: Population and Housing Unit Estimates
+  publisher: U.S. Census Bureau
+  url: https://www.census.gov/programs-surveys/popest.html
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: usaspending
+  name: USAspending.gov
+  publisher: U.S. Department of the Treasury
+  url: https://www.usaspending.gov/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: treasury-fiscaldata
+  name: Fiscal Data
+  publisher: U.S. Department of the Treasury
+  url: https://fiscaldata.treasury.gov/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: gsa-frpp
+  name: Federal Real Property Profile (FRPP) public data
+  publisher: U.S. General Services Administration
+  url: https://www.gsa.gov/policy-regulations/policy/real-property-policy/asset-management/federal-real-property-profile-frpp/federal-real-property-public-data-set
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nces-ccd
+  name: Common Core of Data
+  publisher: National Center for Education Statistics
+  url: https://nces.ed.gov/ccd/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nces-ipeds
+  name: Integrated Postsecondary Education Data System
+  publisher: National Center for Education Statistics
+  url: https://nces.ed.gov/ipeds/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nces-digest
+  name: Digest of Education Statistics
+  publisher: National Center for Education Statistics
+  url: https://nces.ed.gov/programs/digest/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: eac-eavs
+  name: Election Administration and Voting Survey
+  publisher: U.S. Election Assistance Commission
+  url: https://www.eac.gov/research-and-data/studies-and-reports
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: eac-home
+  name: Election administration resources
+  publisher: U.S. Election Assistance Commission
+  url: https://www.eac.gov/election-officials
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nps-visits
+  name: Visitor Use Statistics
+  publisher: National Park Service
+  url: https://www.nps.gov/subjects/socialscience/visitor-use-statistics.htm
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nps-antiquities
+  name: Antiquities Act of 1906
+  publisher: National Park Service
+  url: https://www.nps.gov/subjects/archeology/antiquities-act.htm
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: foia-gov
+  name: FOIA.gov
+  publisher: U.S. Department of Justice
+  url: https://www.foia.gov/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: bls-qcew
+  name: Quarterly Census of Employment and Wages
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/cew/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: Site refused the automated check (HTTP 403) on 2026-12-23; open manually.
+- slug: gao
+  name: Reports and testimonies
+  publisher: U.S. Government Accountability Office
+  url: https://www.gao.gov/reports-testimonies
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: Site refused the automated check (HTTP 403) on 2026-12-23; open manually.
+- slug: oversight-gov
+  name: Oversight.gov
+  publisher: Council of the Inspectors General on Integrity and Efficiency
+  url: https://www.oversight.gov/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nist-csf
+  name: Cybersecurity Framework 2.0
+  publisher: NIST
+  url: https://www.nist.gov/cyberframework
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nist-800-53
+  name: SP 800-53 Rev. 5 Security and Privacy Controls
+  publisher: NIST
+  url: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nist-800-34
+  name: SP 800-34 Rev. 1 Contingency Planning Guide
+  publisher: NIST
+  url: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nist-800-63
+  name: SP 800-63-4 Digital Identity Guidelines
+  publisher: NIST
+  url: https://csrc.nist.gov/pubs/sp/800/63/4/final
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nist-800-82
+  name: SP 800-82 Rev. 3 Guide to Operational Technology Security
+  publisher: NIST
+  url: https://csrc.nist.gov/pubs/sp/800/82/r3/final
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nist-800-61
+  name: SP 800-61 Rev. 3 Incident Response Recommendations
+  publisher: NIST
+  url: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nist-800-161
+  name: SP 800-161 Rev. 1 Supply Chain Risk Management
+  publisher: NIST
+  url: https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nist-privacy
+  name: Privacy Framework
+  publisher: NIST
+  url: https://www.nist.gov/privacy-framework
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nist-ai-rmf
+  name: AI Risk Management Framework
+  publisher: NIST
+  url: https://www.nist.gov/itl/ai-risk-management-framework
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nara-records
+  name: Records Management
+  publisher: National Archives and Records Administration
+  url: https://www.archives.gov/records-mgmt
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: nara-essential
+  name: Essential Records Guide
+  publisher: National Archives and Records Administration
+  url: https://www.archives.gov/records-mgmt/essential-records
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: section508
+  name: Section508.gov
+  publisher: U.S. General Services Administration
+  url: https://www.section508.gov/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: ada-gov
+  name: ADA.gov
+  publisher: U.S. Department of Justice
+  url: https://www.ada.gov/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: access-board
+  name: U.S. Access Board
+  publisher: U.S. Access Board
+  url: https://www.access-board.gov/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: ed-ferpa
+  name: Protecting Student Privacy
+  publisher: U.S. Department of Education
+  url: https://studentprivacy.ed.gov/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: fema-continuity
+  name: Continuity Resource Toolkit
+  publisher: FEMA
+  url: https://www.fema.gov/emergency-managers/national-preparedness/continuity
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: Site refused the automated check (HTTP 403) on 2026-12-23; open manually.
+- slug: fema-hseep
+  name: Homeland Security Exercise and Evaluation Program
+  publisher: FEMA
+  url: https://www.fema.gov/emergency-managers/national-preparedness/exercises/hseep
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: Site refused the automated check (HTTP 403) on 2026-12-23; open manually.
+- slug: fedramp
+  name: FedRAMP
+  publisher: U.S. General Services Administration
+  url: https://www.fedramp.gov/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: digital-gov
+  name: Digital.gov
+  publisher: U.S. General Services Administration
+  url: https://digital.gov/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: plainlanguage
+  name: Federal plain language guidelines
+  publisher: U.S. General Services Administration
+  url: https://www.plainlanguage.gov/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: isc
+  name: Interagency Security Committee
+  publisher: CISA
+  url: https://www.cisa.gov/resources-tools/groups/interagency-security-committee
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: ecfr-2cfr200
+  name: 2 CFR Part 200 Uniform Administrative Requirements
+  publisher: eCFR
+  url: https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: acquisition-gov
+  name: Federal Acquisition Regulation
+  publisher: Acquisition.gov
+  url: https://www.acquisition.gov/browse/index/far
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: gao-green-book
+  name: Standards for Internal Control in the Federal Government
+  publisher: GAO
+  url: https://www.gao.gov/greenbook
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: Site refused the automated check (HTTP 403) on 2026-12-23; open manually.
+- slug: bia
+  name: Bureau of Indian Affairs
+  publisher: U.S. Department of the Interior
+  url: https://www.bia.gov/
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: imls
+  name: Public Libraries Survey
+  publisher: Institute of Museum and Library Services
+  url: https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: uscourts
+  name: About federal courts
+  publisher: Administrative Office of the U.S. Courts
+  url: https://www.uscourts.gov/about-federal-courts
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: usa-gov
+  name: Branches of the U.S. government
+  publisher: USA.gov
+  url: https://www.usa.gov/branches-of-government
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: energy-star-pm
+  name: ENERGY STAR Portfolio Manager
+  publisher: U.S. Environmental Protection Agency
+  url: https://www.energystar.gov/buildings/benchmark
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: openalex
+  name: OpenAlex
+  publisher: OurResearch
+  url: https://openalex.org/
+  license: CC0 1.0
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: crossref
+  name: Crossref
+  publisher: Crossref
+  url: https://www.crossref.org/
+  license: Metadata facts, no known restrictions
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: us-atlas
+  name: us-atlas (Census cartographic boundary files)
+  publisher: Mike Bostock / U.S. Census Bureau
+  url: https://github.com/topojson/us-atlas
+  license: ISC (code); public-domain Census geometry
+  access_method: web
+  notes: Site refused the automated check (HTTP 403) on 2026-12-23; open manually.
+- slug: cisa-mfa
+  name: Secure Our World / MFA guidance
+  publisher: CISA
+  url: https://www.cisa.gov/MFA
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: cisa-stopransomware
+  name: StopRansomware
+  publisher: CISA
+  url: https://www.cisa.gov/stopransomware
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: cisa-k12
+  name: Cybersecurity for K-12 Education
+  publisher: CISA
+  url: https://www.cisa.gov/K12Cybersecurity
+  license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+  access_method: web
+  notes: URL resolved on 2026-12-23.
+- slug: applied-insight-editorial
+  name: Applied Insight editorial summary
+  publisher: Applied Insight
+  url: null
+  license: Original text
+  access_method: editorial
+  notes: Original explanatory text. Not an official source.
+- slug: applied-insight-synthetic
+  name: Applied Insight synthetic teaching data
+  publisher: Applied Insight
+  url: null
+  license: Original text
+  access_method: synthetic
+  notes: Fictional. Not a statement about any real jurisdiction.
+datasets:
+- slug: census-government-units
+  source: census-cog
+  name: 'Census of Governments: government units'
+  description: Counts of governments by type and state.
+  methodology: Published counts read from Census tables CG2200ORG01 and CG2200ORG02.
+  limitations: Counts governments, not offices, buildings or services. Dependent agencies and dependent school systems are not separate governments. Tribal governments are outside the
+    scope of this census.
+  coverage: 50 states and the District of Columbia, census years 1942 to 2022
+  update_frequency: Every five years
+- slug: census-public-employment
+  source: census-apes
+  name: Annual Survey of Public Employment and Payroll
+  description: State and local government employment and March payroll by function.
+  methodology: Published estimates. 2022 is a full census; 2021 and 2023 are sample surveys with coefficients of variation kept beside each value.
+  limitations: March snapshot. Seasonal work, contractors and federal employees are not included.
+  coverage: State and local governments, March 2021 to March 2023
+  update_frequency: Annual
+- slug: census-population-estimates
+  source: census-popest
+  name: Population estimates, vintage 2025
+  description: Resident population on July 1.
+  methodology: Census Bureau model estimates that update the 2020 count with births, deaths and migration.
+  limitations: Each vintage revises earlier years, so vintages must not be mixed. The U.S. total excludes territories.
+  coverage: United States, states, District of Columbia and Puerto Rico, 2020 to 2025
+  update_frequency: Annual
+- slug: census-government-finances
+  source: census-gov-finances
+  name: 'Census of Governments: state and local finances'
+  description: Revenue and expenditure of state and local governments by function.
+  methodology: Published amounts in thousands of dollars, converted to dollars.
+  limitations: Statistical categories, not budget documents. Combined state and local totals leave out transfers between them.
+  coverage: State and local governments, survey fiscal year 2022
+  update_frequency: Annual; full census every five years
+- slug: usaspending-awards-by-state
+  source: usaspending
+  name: Federal award obligations by state
+  description: Prime grant and contract obligations by location of the recipient.
+  methodology: Totals returned by the USAspending API for each fiscal year, stored to the cent.
+  limitations: Recipient location is not where a service is used. Agencies revise earlier records. Subawards are not added.
+  coverage: States, the District of Columbia and territories, fiscal years 2021 to 2025
+  update_frequency: Agency reporting is ongoing; this edition is a dated copy
+- slug: treasury-monthly-statement
+  source: treasury-fiscaldata
+  name: Monthly Treasury Statement, table 9
+  description: Federal receipts by source and outlays by function.
+  methodology: September fiscal-year-to-date values, which cover a full federal fiscal year.
+  limitations: Outlays are cash payments, including payments on earlier obligations. Some functions are negative because of offsetting collections.
+  coverage: Federal government, fiscal years 2016 to 2026
+  update_frequency: Monthly
+- slug: nces-public-enrollment
+  source: nces-digest
+  name: 'Digest of Education Statistics: public school enrollment'
+  description: Students enrolled in public elementary and secondary schools each fall.
+  methodology: Read from Digest 2025 table 203.20. Dashes become missing values with a reason.
+  limitations: Selected years only. Recent totals include imputed prekindergarten counts. Private schools and homeschooling are not included.
+  coverage: States, the District of Columbia and territories, fall 1990 to fall 2024
+  update_frequency: Annual
+- slug: eac-eavs
+  source: eac-eavs
+  name: 'Election Administration and Voting Survey: state totals'
+  description: Administrative counts reported by election offices, summed to states.
+  methodology: The Atlas adds jurisdiction reports within each state and publishes how many jurisdictions reported. Values with less than half reporting are withheld as unreliable.
+  limitations: Self-reported. Definitions differ between states. These are not election results and do not rate performance.
+  coverage: 2024 general election, states, the District of Columbia and territories
+  update_frequency: Every two years
+- slug: gsa-federal-real-property
+  source: gsa-frpp
+  name: Federal Real Property Profile summary
+  description: Federal building area, owned-building operating cost and historic assets.
+  methodology: Read from the GSA summary workbooks. No building-level file is used.
+  limitations: Executive branch only. Agencies report their own data. State, local, Tribal and territorial property is not included.
+  coverage: Reporting executive agencies, fiscal years 2023 to 2025
+  update_frequency: Annual
+- slug: nps-visitation
+  source: nps-visits
+  name: National Park System recreation visits
+  description: Annual recreation visits, all reporting units combined.
+  methodology: The Atlas adds the 12 published monthly totals.
+  limitations: A visit is an entry, not a person. Counting methods differ and some units do not report.
+  coverage: National Park System, 2015 to 2025
+  update_frequency: Monthly
+- slug: bls-qcew-government
+  source: bls-qcew
+  name: 'Quarterly Census of Employment and Wages: government ownership'
+  description: Jobs in federal, state and local government by state.
+  methodology: Annual average of monthly employment for ownership codes 1, 2 and 3, all industries.
+  limitations: Counts jobs, not people or full-time equivalents. Military personnel and other uncovered workers are left out.
+  coverage: States and territories, 2021 to 2025
+  update_frequency: Quarterly
+- slug: openalex-government-services
+  source: openalex
+  name: Research publications on public services and facilities
+  description: Bibliographic records selected by fixed subject searches.
+  methodology: Eleven fixed phrase searches of titles, ordered by citations, one record per DOI.
+  limitations: Selection is automated. Inclusion is not an endorsement, and the index does not confirm peer review.
+  coverage: Works published since 2008 in selected subjects
+  update_frequency: On request
+metrics:
+- slug: government-units
+  name: Government units
+  definition: Number of organized governments of a given type that existed in the census year.
+  unit: governments
+  domain: government
+  universe: Independent governments, excluding Tribal governments
+  limitations: 'Types overlap: municipal and township governments are both subcounty governments. Do not add all rows.'
+  methodology: Counts governments with their own legal existence.
+  additive: false
+- slug: public-employment-fte
+  name: State and local employment (FTE)
+  definition: Full-time equivalent employment in the March pay period. Part-time hours are converted to full-time positions.
+  unit: full-time equivalents
+  domain: workforce
+  universe: State and local governments, March
+  limitations: FTE is not headcount and leaves out contractors.
+  methodology: null
+  additive: false
+- slug: public-employment-headcount
+  name: State and local employment (people on payroll)
+  definition: Full-time plus part-time employees in the March pay period.
+  unit: employees
+  domain: workforce
+  universe: State and local governments, March
+  limitations: A person working for two governments can be counted twice.
+  methodology: null
+  additive: false
+- slug: public-payroll-march
+  name: State and local payroll, March
+  definition: Gross payroll for the month of March.
+  unit: USD
+  domain: workforce
+  universe: State and local governments, March
+  limitations: One month only. Multiplying by twelve does not give annual payroll.
+  methodology: null
+  additive: false
+- slug: covered-government-employment
+  name: Government jobs covered by unemployment insurance
+  definition: Annual average number of government jobs by owner.
+  unit: jobs
+  domain: workforce
+  universe: Covered jobs by government owner
+  limitations: Counts jobs by place of work. Not comparable with FTE.
+  methodology: null
+  additive: true
+- slug: resident-population
+  name: Resident population
+  definition: Estimated residents on July 1.
+  unit: people
+  domain: context
+  universe: Residents
+  limitations: Model estimate, revised every year.
+  methodology: null
+  additive: true
+- slug: state-local-revenue
+  name: State and local revenue
+  definition: Money received by governments, by source, in survey fiscal year 2022.
+  unit: USD
+  domain: finance
+  universe: State and local governments
+  limitations: 'Categories nest: property tax is part of taxes, and taxes are part of general revenue.'
+  methodology: null
+  additive: false
+- slug: state-local-expenditure
+  name: State and local direct spending
+  definition: Direct spending by function in survey fiscal year 2022.
+  unit: USD
+  domain: finance
+  universe: State and local governments
+  limitations: 'Categories nest: higher education is part of education. Functions are statistical groupings, not agency budgets.'
+  methodology: null
+  additive: false
+- slug: federal-award-obligations
+  name: Federal award obligations
+  definition: Net amount the federal government legally committed through prime awards during the fiscal year.
+  unit: USD
+  domain: spending
+  universe: Prime awards by recipient location
+  limitations: Obligations are not payments. Never add them to outlays or to subawards.
+  methodology: null
+  additive: true
+- slug: federal-outlays
+  name: Federal outlays by function
+  definition: Federal payments, net of offsetting collections, during the fiscal year.
+  unit: USD
+  domain: finance
+  universe: Federal government
+  limitations: Can include payments on obligations made in earlier years.
+  methodology: null
+  additive: true
+- slug: federal-receipts
+  name: Federal receipts by source
+  definition: Money the federal government collected during the fiscal year.
+  unit: USD
+  domain: finance
+  universe: Federal government
+  limitations: Excludes borrowing and offsetting collections.
+  methodology: null
+  additive: true
+- slug: public-school-enrollment
+  name: Public school enrollment
+  definition: Students enrolled in public elementary and secondary schools in the fall.
+  unit: students
+  domain: education
+  universe: Public elementary and secondary students
+  limitations: A school, a district and a student count are different measures.
+  methodology: null
+  additive: true
+- slug: federal-building-area
+  name: Federal building area
+  definition: Square feet of federal buildings by legal interest.
+  unit: square feet
+  domain: property
+  universe: Buildings reported by executive branch agencies
+  limitations: Owned, leased and otherwise managed areas add to the total. Not all government buildings.
+  methodology: null
+  additive: false
+- slug: federal-owned-area-by-use
+  name: Owned federal building area by use
+  definition: Square feet of federally owned buildings by predominant use.
+  unit: square feet
+  domain: property
+  universe: Buildings reported by executive branch agencies
+  limitations: Area, not number of buildings or occupancy.
+  methodology: null
+  additive: true
+- slug: federal-owned-operating-cost-rate
+  name: Operating cost per square foot, owned federal buildings
+  definition: Annual operations and maintenance cost divided by owned square feet.
+  unit: USD per square foot
+  domain: property
+  universe: Buildings reported by executive branch agencies
+  limitations: A ratio. Never average it across rows; use total cost and total area.
+  methodology: null
+  additive: false
+- slug: federal-historic-assets
+  name: Federal historic assets
+  definition: Federal assets designated as National Historic Landmarks or listed in the National Register.
+  unit: assets
+  domain: heritage
+  universe: Assets reported by executive branch agencies
+  limitations: Counts federal assets only, not all listed places.
+  methodology: null
+  additive: true
+- slug: park-recreation-visits
+  name: National park recreation visits
+  definition: Recreation entries to reporting National Park System units in a calendar year.
+  unit: visits
+  domain: heritage
+  universe: National Park System units that report
+  limitations: Visits are not unique visitors.
+  methodology: null
+  additive: true
+- slug: election-registered-voters
+  name: Registered voters reported
+  definition: Registered voters reported in the 2024 general election, summed from the reports of election offices.
+  unit: registrations
+  domain: elections
+  universe: Election jurisdictions answering the 2024 survey
+  limitations: Self-reported administrative count. Read it with the number of jurisdictions that reported.
+  methodology: Atlas sum of jurisdiction reports by state. Missing answers are never treated as zero.
+  additive: true
+- slug: election-active-voters
+  name: Active registered voters reported
+  definition: Active registered voters reported in the 2024 general election, summed from the reports of election offices.
+  unit: registrations
+  domain: elections
+  universe: Election jurisdictions answering the 2024 survey
+  limitations: Self-reported administrative count. Read it with the number of jurisdictions that reported.
+  methodology: Atlas sum of jurisdiction reports by state. Missing answers are never treated as zero.
+  additive: true
+- slug: election-voters-participating
+  name: Voters who participated
+  definition: Voters who participated in the 2024 general election, summed from the reports of election offices.
+  unit: voters
+  domain: elections
+  universe: Election jurisdictions answering the 2024 survey
+  limitations: Self-reported administrative count. Read it with the number of jurisdictions that reported.
+  methodology: Atlas sum of jurisdiction reports by state. Missing answers are never treated as zero.
+  additive: true
+- slug: election-mail-ballots-sent
+  name: Mail ballots transmitted
+  definition: Mail ballots transmitted in the 2024 general election, summed from the reports of election offices.
+  unit: ballots
+  domain: elections
+  universe: Election jurisdictions answering the 2024 survey
+  limitations: Self-reported administrative count. Read it with the number of jurisdictions that reported.
+  methodology: Atlas sum of jurisdiction reports by state. Missing answers are never treated as zero.
+  additive: true
+- slug: election-mail-ballots-returned
+  name: Mail ballots returned
+  definition: Mail ballots returned in the 2024 general election, summed from the reports of election offices.
+  unit: ballots
+  domain: elections
+  universe: Election jurisdictions answering the 2024 survey
+  limitations: Self-reported administrative count. Read it with the number of jurisdictions that reported.
+  methodology: Atlas sum of jurisdiction reports by state. Missing answers are never treated as zero.
+  additive: true
+- slug: election-polling-places
+  name: Polling places
+  definition: Polling places in the 2024 general election, summed from the reports of election offices.
+  unit: polling places
+  domain: elections
+  universe: Election jurisdictions answering the 2024 survey
+  limitations: Self-reported administrative count. Read it with the number of jurisdictions that reported.
+  methodology: Atlas sum of jurisdiction reports by state. Missing answers are never treated as zero.
+  additive: true
+- slug: election-poll-workers
+  name: Poll workers
+  definition: Poll workers in the 2024 general election, summed from the reports of election offices.
+  unit: poll workers
+  domain: elections
+  universe: Election jurisdictions answering the 2024 survey
+  limitations: Self-reported administrative count. Read it with the number of jurisdictions that reported.
+  methodology: Atlas sum of jurisdiction reports by state. Missing answers are never treated as zero.
+  additive: true
+- slug: election-provisional-ballots
+  name: Provisional ballots cast
+  definition: Provisional ballots cast in the 2024 general election, summed from the reports of election offices.
+  unit: ballots
+  domain: elections
+  universe: Election jurisdictions answering the 2024 survey
+  limitations: Self-reported administrative count. Read it with the number of jurisdictions that reported.
+  methodology: Atlas sum of jurisdiction reports by state. Missing answers are never treated as zero.
+  additive: true

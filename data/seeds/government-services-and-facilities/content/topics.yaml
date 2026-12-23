@@ -1,0 +1,1138 @@
+table: topics
+sources:
+  - slug: dhs-election-2017
+    name: Statement by Secretary Johnson on the Designation of Election Infrastructure as a Critical Infrastructure
+      Subsector
+    publisher: U.S. Department of Homeland Security (archived)
+    url: https://www.dhs.gov/archive/news/2017/01/06/statement-secretary-johnson-designation-election-infrastructure-critical
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Archived January 6, 2017 statement; page opened on 2026-12-23.
+  - slug: cisa-eis-charters
+    name: 'Election Infrastructure Subsector: Charters and Membership'
+    publisher: CISA
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/government-facilities-sector/government-facilities-sector-election-infrastructure-subsector-charters-and-membership
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Page opened on 2026-12-23; no page date shown. Latest charters listed are labeled 2023 and 2024.
+  - slug: eac-elections-ci
+    name: Elections - Critical Infrastructure
+    publisher: U.S. Election Assistance Commission (archived)
+    url: https://www.eac.gov/election-officials/elections-critical-infrastructure
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Page opened on 2026-12-23 and marked archived by the publisher.
+items:
+  - slug: jurisdictions
+    name: Jurisdictions and governments
+    category: Government structure
+    summary: Learn which kinds of governments exist, how their powers overlap and why one address can fall under
+      several of them.
+    topics:
+      - institutions
+      - roles
+      - finance
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Which government has authority over this subject?
+        - Is the body independent or part of another government?
+        - Which data table counts it?
+      what_to_know:
+        - 'Governments overlap :: A home can sit within a county, city, school district and library district at
+          once. Each may have separate elections, budgets and duties, so the nearest public office is not always
+          the right one.'
+        - 'Local powers come from state law :: States decide which local governments may exist and what they can
+          do. The same title, such as township or borough, can therefore signal different responsibilities.'
+        - 'Tribal nations are sovereign :: Tribal governments exercise inherent authority and maintain government-to-government
+          relationships with the United States. They should be shown beside other governments, not under counties
+          or states.'
+        - 'Territories need their own entry :: U.S. territories have distinct governing arrangements. Missing territorial
+          data in a national table means not covered, not zero.'
+      common_confusions:
+        - A mailing address does not prove which city governs it
+        - A county boundary on a map does not guarantee an active county government
+        - A regional federal office is not a state agency
+      technical_notes: The Census of Governments classifies local governments by legal and fiscal independence.
+        Compare classification notes across years before interpreting changes in counts.
+      exclusions: No ruling on jurisdiction over a real dispute, boundary or parcel.
+    sources:
+      - census-cog
+      - bia
+      - usa-gov
+    related:
+      - TEACHES unit:county-government
+      - TEACHES unit:special-district
+      - TEACHES unit:tribal-government
+      - TEACHES jurisdiction:state
+    last_verified: null
+  - slug: institutions
+    name: Public institutions
+    category: Government structure
+    summary: See how legislatures, agencies, courts, boards and contractors divide public work.
+    topics:
+      - roles
+      - jurisdictions
+      - records
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Which branch or body made the decision?
+        - Who carries it out?
+        - Where would someone seek review?
+      what_to_know:
+        - 'Three branches do different jobs :: Legislatures enact laws and budgets, executive agencies administer
+          programs and courts resolve cases. Independent boards complicate this picture because they may have limited
+          executive and rulemaking duties.'
+        - 'An institution is not its building :: A court can hear a case in a temporary room, and an agency can
+          move without losing legal authority. Follow the organization and its governing law when an address changes.'
+        - 'Contractors perform but do not replace government :: A company may answer calls or run software. The
+          public body still needs to supervise performance and make decisions reserved to officials.'
+      common_confusions:
+        - A city council and a city department have different powers
+        - A courthouse landlord does not control court decisions
+        - An advisory board may recommend without deciding
+      technical_notes: Use the formal legal name and parent organization when joining datasets. Common agency names
+        repeat across states and change after reorganizations.
+      exclusions: No endorsement of officials, parties or proposed reorganizations.
+    sources:
+      - usa-gov
+      - uscourts
+    related:
+      - TEACHES role:authorizing-body
+      - TEACHES role:oversight-body
+      - TEACHES unit:dependent-agency
+      - RELATED_TO service:public-meeting-notice
+    last_verified: null
+  - slug: roles
+    name: Roles and accountability
+    category: Government structure
+    summary: Trace who authorizes, funds, administers, delivers and reviews a public service.
+    topics:
+      - institutions
+      - grants
+      - service-performance
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Who can change the rule?
+        - Who can commit money?
+        - Who answers when delivery fails?
+      what_to_know:
+        - 'One service can have several leaders :: A legislature may authorize a program, a federal agency may fund
+          it, a state may administer it and a county may deliver it. Naming only one hides where a problem can be
+          fixed.'
+        - 'Authority should be written down :: Delegations say who may approve a contract, refund or exception.
+          During an emergency, a named backup matters as much as the usual approver.'
+        - 'Oversight is separate from operations :: Auditors and inspectors general assess work at some distance.
+          Managers still have to choose and carry out corrections.'
+      common_confusions:
+        - A funder is not always the service provider
+        - A committee can advise without owning the risk
+        - A job title alone does not prove signing authority
+      technical_notes: Record role, organization, authority and effective dates as separate fields. This prevents
+        a reorganization from silently changing past accountability.
+      exclusions: No staff directory or assessment of a named employee.
+    sources:
+      - gao-green-book
+      - usa-gov
+    related:
+      - TEACHES role:administering-agency
+      - TEACHES role:funding-agency
+      - TEACHES role:delivery-office
+      - RELATED_TO control:governance-roles
+    last_verified: null
+  - slug: education
+    name: Education facilities and services
+    category: Sector areas
+    summary: Connect schools, districts, colleges and student services without treating them as interchangeable.
+    topics:
+      - jurisdictions
+      - privacy
+      - workforce
+    tool: null
+    official_status: CISA's Government Services and Facilities Sector page, opened 2026-12-23, lists an Education
+      Facilities Subsector. It describes coverage of prekindergarten through grade 12 schools and institutions of
+      higher education, including facilities owned by government and private entities.
+    details:
+      key_questions:
+        - Is the record about a school, district, campus or institution?
+        - Who operates the program?
+        - Which privacy rules cover student data?
+      what_to_know:
+        - 'Count the correct unit :: A school provides instruction, a district may operate many schools, an institution
+          can have several campuses and a campus can contain many buildings. Adding these counts together produces
+          a meaningless total.'
+        - 'Support is part of education operations :: Meals, counseling, transportation, enrollment and special
+          education can determine whether a student can participate. Each has separate staff, records and funding.'
+        - 'Private does not mean absent from the subsector :: CISA''s description includes facilities owned by both
+          government and private sector entities. Subsector coverage does not change ownership or turn a private
+          college into a public agency.'
+      common_confusions:
+        - Enrollment is not daily attendance
+        - A school district is not always part of city government
+        - A meal count is not a count of students
+      technical_notes: NCES Common Core of Data covers public elementary and secondary education. IPEDS covers postsecondary
+        institutions, so the units and collection periods differ.
+      exclusions: No school locations, security arrangements, student-level data or quality rankings.
+    sources:
+      - cisa-gsf-sector
+      - nces-ccd
+      - nces-ipeds
+    related:
+      - TEACHES service:student-support-services
+      - TEACHES program:school-support-program
+      - TEACHES unit:independent-school-district
+      - TEACHES archetype:elementary-secondary-school
+      - RELATED_TO regulation:ferpa
+    last_verified: 2026-12-23
+  - slug: elections
+    name: Election administration
+    category: Sector areas
+    summary: Understand the public offices, information and temporary places that support election administration.
+    topics:
+      - accessibility
+      - records
+      - continuity
+    tool: null
+    official_status: DHS announced on January 6, 2017 that election infrastructure would be a subsector of the existing
+      Government Facilities sector. On 2026-12-23, CISA's election security page still described that January 2017
+      designation, and CISA still posted a page of Election Infrastructure Subsector charters. The main sector page
+      did not mention an election subsector. The EAC page on the topic was marked archived. No official notice of
+      withdrawal was found in this limited check, so confirm current status with CISA.
+    details:
+      key_questions:
+        - Which state or local office administers this election?
+        - Is the figure about registrants, participants, ballots or votes?
+        - Are results unofficial or certified?
+      what_to_know:
+        - 'Elections are administered locally and by states :: Offices maintain registration, train workers, run
+          voting and certify results under applicable law. The 2017 DHS statement said the designation did not change
+          state and local responsibility for administering elections.'
+        - 'Offices and voting locations differ :: An election office works throughout the year. A temporary voting
+          location may be a borrowed room that returns to its normal use afterward.'
+        - 'Four counts must stay separate :: Registered voters are people on a roll, participants are people recorded
+          as voting, ballots are cast documents or records and votes are choices counted in a contest. One ballot
+          may contain many contest votes or leave a contest blank.'
+      common_confusions:
+        - Turnout can use different denominators
+        - Early reported results are not certified results
+        - A federal support role is not federal control of election administration
+      technical_notes: The EAVS relies on state and local reporting. Check missing responses, definitions and the
+        denominator before comparing places.
+      exclusions: No polling-place addresses, individual voter data, equipment weaknesses, forecasts or candidate
+        content.
+    sources:
+      - dhs-election-2017
+      - cisa-election-security
+      - cisa-eis-charters
+      - eac-elections-ci
+      - cisa-gsf-sector
+      - eac-eavs
+    related:
+      - TEACHES service:voter-information-publication
+      - TEACHES archetype:election-office
+      - TEACHES role:election-administrator
+      - RELATED_TO regulation:hava
+    last_verified: 2026-12-23
+  - slug: heritage
+    name: Monuments, museums and heritage
+    category: Sector areas
+    summary: Explore public memory, preservation and visitor service across sites with varied ownership.
+    topics:
+      - records
+      - ownership
+      - accessibility
+    tool: null
+    official_status: CISA's Government Services and Facilities Sector page, opened 2026-12-23, lists a National
+      Monuments and Icons Subsector. The page notes that many of its assets are listed in the National Register
+      of Historic Places. Museums and archives are included on this page as an editorial choice, not as a claim
+      that CISA lists them in that subsector.
+    details:
+      key_questions:
+        - What kind of protection or listing applies?
+        - Who owns, manages and interprets the site?
+        - Which communities should take part in decisions?
+      what_to_know:
+        - 'Labels have different effects :: A National Register listing, a proclaimed national monument and a local
+          landmark are created through different processes. None can be assumed to answer who owns the land.'
+        - 'Preservation includes evidence :: Repair can keep a structure standing while erasing historical material.
+          Preservation staff document condition and consider which features carry significance.'
+        - 'Visits measure entries :: The National Park Service defines a visit as a person entering NPS lands or
+          waters. A single visitor may therefore contribute more than one recreation visit.'
+      common_confusions:
+        - A recreation visit is not a unique person
+        - A museum need not be government-owned
+        - A national monument can be a landscape rather than a statue
+      technical_notes: NPS counting procedures are set for each park. Differences in method, closures and entrances
+        can affect comparisons.
+      exclusions: No sensitive cultural locations, protective arrangements or judgment on ownership claims.
+    sources:
+      - cisa-gsf-sector
+      - nps-visits
+      - nps-antiquities
+    related:
+      - TEACHES archetype:historic-monument-site
+      - TEACHES program:preservation-program
+      - TEACHES service:visitor-information
+      - RELATED_TO regulation:nhpa
+    last_verified: 2026-12-23
+  - slug: ownership
+    name: Ownership and occupancy
+    category: Places
+    summary: Separate who owns a property from who manages it, occupies it and delivers services there.
+    topics:
+      - maintenance
+      - finance
+      - institutions
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Who holds title?
+        - Who pays for operations and repairs?
+        - What happens when the occupancy agreement ends?
+      what_to_know:
+        - 'Four roles may belong to four parties :: One organization can own a building, another can manage it,
+          a third can occupy it and a contractor can clean it. Ask about each role separately.'
+        - 'Leases divide duties :: A lease may assign heating repairs to a landlord and interior changes to a tenant.
+          The government service must still consider access and privacy whatever the lease says.'
+        - 'Property inventories have boundaries :: A public real property file may omit certain agencies, sensitive
+          assets or subnational governments. Absence from the file is not evidence that no property exists.'
+      common_confusions:
+        - An occupied building is not necessarily owned
+        - A building count is not a service count
+        - Lease cost is not the whole occupancy cost
+      technical_notes: Federal real property records can list assets rather than campuses or agencies. Check whether
+        a row is a building, structure, lease or land holding before adding rows.
+      exclusions: No tenant security details or advice on a real lease.
+    sources:
+      - gsa-frpp
+    related:
+      - TEACHES archetype:leased-office-space
+      - TEACHES archetype:shared-use-facility
+      - TEACHES role:property-manager
+      - RELATED_TO regulation:federal-property-act
+    last_verified: null
+  - slug: operations
+    name: Service and facility operations
+    category: Places
+    summary: Follow the daily work that turns people, space and procedures into a usable public service.
+    topics:
+      - maintenance
+      - service-performance
+      - continuity
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - What must happen before opening?
+        - Where does work wait?
+        - Which dependency could stop service today?
+      what_to_know:
+        - 'Opening the door is only the start :: A counter also needs trained staff, working systems, forms and
+          a safe setting. A building can be open while its key service is unavailable.'
+        - 'Handoffs cause delay :: Work often pauses between intake, review and payment. Mapping the owner of each
+          handoff is more useful than asking everyone to work faster.'
+        - 'Peaks can be planned :: Tax dates, enrollment and storms change demand. Offices can adjust staffing,
+          post expected waits and move suitable work to quieter periods.'
+      common_confusions:
+        - Busy staff do not always mean a productive process
+        - Building hours may differ from program hours
+        - A closed case may not be a solved problem
+      technical_notes: Separate arrival time, touch time, waiting time and completion time. An average alone can
+        hide a small group facing very long delays.
+      exclusions: No operating schedule or readiness claim for a real facility.
+    sources:
+      - applied-insight-editorial
+    related:
+      - TEACHES archetype:public-service-counter
+      - TEACHES service:nonemergency-311
+      - RELATED_TO control:dependency-mapping
+      - TEACHES archetype:shared-use-facility
+    last_verified: null
+  - slug: accessibility
+    name: Accessibility
+    category: Access and performance
+    summary: Look at how buildings, communication and digital services can work for people with different disabilities
+      and language needs.
+    topics:
+      - digital-services
+      - privacy
+      - service-performance
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Can a person complete the whole task?
+        - Which law covers this public body?
+        - How can someone report a barrier?
+      what_to_know:
+        - 'Access covers the full journey :: An accessible form offers limited value if the confirmation letter,
+          office entrance or payment page blocks the same person. Test from first notice to final outcome.'
+        - 'Different rules apply :: ADA Title II addresses state and local government programs. Federal agencies
+          work under other requirements, including Section 508 for information and communication technology.'
+        - 'Individual requests still matter :: Good design reduces barriers but cannot predict every need. Staff
+          should know how to arrange an interpreter, usable document or alternate process.'
+        - 'Language access is related but distinct :: Translation helps people who prefer another language. Sign
+          language and accessible formats address effective communication for people with disabilities.'
+      common_confusions:
+        - Passing an automated scan does not prove usability
+        - A ramp does not settle communication access
+        - Accommodation is not special treatment
+      technical_notes: Combine standards-based review with keyboard, zoom and assistive technology tests. Record
+        failures by task and severity instead of publishing one unsupported pass rate.
+      exclusions: No compliance certification or individual legal advice.
+    sources:
+      - ada-gov
+      - section508
+      - access-board
+    related:
+      - TEACHES service:disability-accommodation-request
+      - TEACHES service:accessible-document-request
+      - TEACHES channel:accessible-format
+      - RELATED_TO regulation:ada-title-ii-web-rule
+    last_verified: null
+  - slug: maintenance
+    name: Maintenance and asset condition
+    category: Places
+    summary: Learn how inspection, preventive work and capital renewal keep public places usable.
+    topics:
+      - energy
+      - building-technology
+      - finance
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Is the repair urgent for safety?
+        - Is this routine work or replacement?
+        - What evidence shows the fix lasted?
+      what_to_know:
+        - 'Maintenance has several forms :: Preventive work is planned before a failure, corrective work responds
+          to a fault and capital renewal replaces worn assets. Combining their budgets can hide postponed needs.'
+        - 'Backlogs need context :: Deferred maintenance estimates depend on inspection method and cost assumptions.
+          A larger portfolio may have a larger dollar backlog while being in better average condition.'
+        - 'Access equipment deserves priority :: A broken elevator, door operator or lift can stop someone from
+          using a service. Record the public effect as well as the equipment fault.'
+      common_confusions:
+        - A cleared ticket may later reopen
+        - Old equipment is not automatically unsafe
+        - Operating funds and capital funds may not be interchangeable
+      technical_notes: Useful histories link asset, symptom, work type, date and cost. Condition scores should state
+        the inspection date and scoring method.
+      exclusions: No repair instructions for energized, pressurized or life-safety systems.
+    sources:
+      - gsa-frpp
+      - applied-insight-editorial
+    related:
+      - TEACHES service:facility-maintenance-request
+      - TEACHES archetype:maintenance-depot
+      - TEACHES workforce:facilities-technician
+      - RELATED_TO control:facility-condition-assessment
+    last_verified: null
+  - slug: energy
+    name: Energy and utilities in public buildings
+    category: Places
+    summary: Connect energy use, comfort, cost and service continuity in government facilities.
+    topics:
+      - maintenance
+      - building-technology
+      - continuity
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Is energy use rising, or is only the price changing?
+        - Which services need temporary power?
+        - Has weather been considered?
+      what_to_know:
+        - 'Use and cost tell different stories :: A bill can rise because of rates, weather or longer hours even
+          when equipment works well. Track physical units along with dollars.'
+        - 'Comparisons need similar buildings :: An archives store, office and school kitchen need different conditions.
+          Energy per floor area helps only when use type, hours and climate are understood.'
+        - 'Backup power is limited :: A generator or battery supports selected loads for a certain time. Continuity
+          plans should name essential functions without assuming the whole building will run normally.'
+      common_confusions:
+        - Energy efficiency is not the same as resilience
+        - A generator does not supply staff or network service
+        - Low use may simply mean the building was closed
+      technical_notes: Site energy measures use at the building, while source energy also considers production and
+        delivery. Do not mix the two in one comparison.
+      exclusions: No engineering design or facility-specific backup details.
+    sources:
+      - energy-star-pm
+    related:
+      - TEACHES tech:building-automation
+      - RELATED_TO archetype:archives-repository
+      - RELATED_TO control:building-technology-maintenance
+      - TEACHES archetype:government-office-building
+    last_verified: null
+  - slug: workforce
+    name: Public service workforce
+    category: Government structure
+    summary: See the occupations behind government services and the limits of common employment measures.
+    topics:
+      - roles
+      - education
+      - service-performance
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Which skills does the service require?
+        - Does the count include contractors?
+        - Is the measure headcount or full-time equivalent?
+      what_to_know:
+        - 'Public work is varied :: Teachers, clerks, custodians, interpreters, analysts and technicians all keep
+          services available. A program can fail because one less visible role is vacant.'
+        - 'Employment measures differ :: Headcount counts people or jobs, while full-time equivalent adjusts for
+          hours. Two part-time employees may equal one full-time equivalent.'
+        - 'Contractors change visibility :: A government payroll table may omit vendor staff working on the same
+          service. A drop in public jobs does not prove that total labor fell.'
+      common_confusions:
+        - Government employment includes schools and hospitals in some datasets
+        - Payroll is not the full cost of labor
+        - More vacancies do not have one universal cause
+      technical_notes: Census public employment data and BLS industry data use different collection methods and
+        classifications. Select one definition before calculating a trend.
+      exclusions: No evaluation of named workers or staffing advice for a real office.
+    sources:
+      - census-apes
+      - bls-qcew
+    related:
+      - TEACHES workforce:frontline-service-staff
+      - TEACHES workforce:educator
+      - TEACHES workforce:it-operations-staff
+      - RELATED_TO control:staff-training
+    last_verified: null
+  - slug: finance
+    name: Public finance
+    category: Money
+    summary: Understand how governments raise, plan and track money across funds and fiscal years.
+    topics:
+      - spending
+      - grants
+      - jurisdictions
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Is this revenue, debt or a transfer?
+        - Which fiscal year applies?
+        - Is the amount planned or recorded?
+      what_to_know:
+        - 'Revenue comes from several places :: Governments may use taxes, charges, aid and borrowing. Borrowed
+          money can finance a building but must be repaid, so it is not equivalent to tax revenue.'
+        - 'Funds restrict use :: A government may have money overall yet be unable to use a dedicated account for
+          another purpose. Restrictions can come from law, voters, bonds or grants.'
+        - 'Budgets are plans :: An adopted budget authorizes or guides future activity. Financial statements and
+          actual spending reports look back at what occurred.'
+      common_confusions:
+        - A balanced budget does not mean no debt
+        - A fund balance is not always available cash
+        - State and local totals can double count transfers
+      technical_notes: Note accounting basis, fund coverage and fiscal year end. Many states and localities do not
+        use the federal October to September fiscal year.
+      exclusions: No tax, investment or credit advice.
+    sources:
+      - census-gov-finances
+      - treasury-fiscaldata
+    related:
+      - TEACHES account:own-source-revenue
+      - TEACHES account:intergovernmental-revenue
+      - TEACHES service:revenue-administration
+      - TEACHES workforce:budget-analyst
+    last_verified: null
+  - slug: spending
+    name: Federal spending stages
+    category: Money
+    summary: Follow a federal dollar from legal authority to commitment and payment.
+    topics:
+      - finance
+      - grants
+      - procurement
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Is the number authority, an obligation or an outlay?
+        - Which award does it belong to?
+        - Has a later change reduced it?
+      what_to_know:
+        - 'Authority comes first :: Budget authority lets an agency commit the government to spend. An appropriation
+          is a common form, but its announced amount does not show who will receive money.'
+        - 'Obligations are commitments :: Signing an award or contract can create an obligation. Later modifications
+          may add to it or reduce it.'
+        - 'Outlays are payments :: Cash can leave the Treasury months or years after an obligation. A year''s outlays
+          may pay for commitments made earlier, so annual figures need not match.'
+        - 'Payment is not an outcome :: Spending records can show a drawdown. Performance evidence is needed to
+          learn what the funds achieved.'
+      common_confusions:
+        - Contract ceiling is not cash paid
+        - Obligations and outlays should not be added
+        - A recipient's address may differ from where work occurs
+      technical_notes: USAspending brings together agency and award submissions. Check reporting period, award type
+        and modification history before treating a gap as an error.
+      exclusions: No finding of waste or fraud from an unexplained difference.
+    sources:
+      - usaspending
+      - treasury-fiscaldata
+    related:
+      - TEACHES account:budget-authority
+      - TEACHES account:obligation
+      - TEACHES account:outlay
+      - RELATED_TO award:contract
+      - RELATED_TO regulation:anti-deficiency-act
+    last_verified: null
+  - slug: procurement
+    name: Procurement
+    category: Money
+    summary: Explore how governments define needs, choose suppliers and manage purchases fairly.
+    topics:
+      - spending
+      - ecosystem
+      - cloud
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - What outcome is being purchased?
+        - Which rules govern the buyer?
+        - How will performance be checked?
+      what_to_know:
+        - 'The requirement shapes the result :: Vague needs make prices hard to compare. A clear statement covers
+          useful results, access, privacy, transition and support before suppliers respond.'
+        - 'Price is one factor :: Depending on the rules, evaluators may consider technical merit, past performance,
+          risk and cost. Criteria must be stated and applied consistently.'
+        - 'Award begins a second job :: Someone must inspect work, approve changes and prepare for contract end.
+          Weak management can undo a careful competition.'
+      common_confusions:
+        - The lowest unit price may not be the lowest total cost
+        - A federal rule does not automatically govern a city purchase
+        - Registration does not mean a supplier is approved for every contract
+      technical_notes: Federal agencies generally use the FAR system. A state or local recipient spending federal
+        award funds may also need to meet procurement standards in 2 CFR Part 200.
+      exclusions: No bid strategy, supplier ranking or legal advice.
+    sources:
+      - acquisition-gov
+      - sam-gov
+      - ecfr-2cfr200
+    related:
+      - TEACHES service:procurement-solicitation
+      - TEACHES service:vendor-registration
+      - TEACHES role:contracting-officer
+      - RELATED_TO control:secure-procurement
+    last_verified: null
+  - slug: grants
+    name: Grants and assistance
+    category: Money
+    summary: Follow a grant from public purpose through application, award, delivery, payment and closeout.
+    topics:
+      - spending
+      - finance
+      - education
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Who is the direct recipient?
+        - What costs and activities are allowed?
+        - How will results and spending be reported?
+      what_to_know:
+        - 'A grant serves a public purpose :: The recipient carries out a project rather than selling the agency
+          something for its own use. Contracts and grants may look alike in a payment list but have different aims
+          and rules.'
+        - 'Awards can pass through :: A state may receive a federal award and make subawards to school districts.
+          The district''s amount is already inside the prime award, so adding both exaggerates the total.'
+        - 'Money moves in stages :: An award may be obligated now and paid through later drawdowns. Closeout checks
+          reports and remaining funds after the project ends.'
+        - 'Applicants need fair access :: Complicated registrations can favor organizations with dedicated staff.
+          Clear notices, technical help and outage rules can widen participation.'
+      common_confusions:
+        - A selected application is not yet a payment
+        - A subaward is not new money on top of the prime
+        - Match can include more than cash under some terms
+      technical_notes: Keep award number, prime recipient, subrecipient, obligation and outlay as separate fields.
+        Subaward reports may be late, corrected or incomplete.
+      exclusions: No assistance deciding whether a real applicant qualifies.
+    sources:
+      - grants-gov
+      - ecfr-2cfr200
+      - usaspending
+    related:
+      - TEACHES program:grant-program
+      - TEACHES service:grant-application-administration
+      - TEACHES award:grant
+      - TEACHES award:subaward
+      - TEACHES account:outlay
+    last_verified: null
+  - slug: service-performance
+    name: Service performance
+    category: Access and performance
+    summary: Choose measures that show whether people can finish a public task, not merely whether an office is
+      busy.
+    topics:
+      - operations
+      - data-governance
+      - accessibility
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - What result matters to the user?
+        - Who is missing from the data?
+        - Could the target encourage bad behavior?
+      what_to_know:
+        - 'Measure the whole task :: A quick intake can still lead to a month of waiting. Count from the person''s
+          first valid step to a useful outcome, and show the main delays between.'
+        - 'Compare distributions :: A median describes the middle case but not the longest waits. Pair it with a
+          high percentile and the number of open cases.'
+        - 'Protect meaning :: When staff are judged only on speed, difficult work may be transferred or closed too
+          soon. Reopened cases and appeals can reveal that problem.'
+      common_confusions:
+        - Volume is not demand from unique people
+        - Satisfaction surveys miss those who gave up
+        - A target is not evidence of actual performance
+      technical_notes: State the numerator, denominator, clock start, clock stop and exclusions. Suppress very small
+        groups when publishing demographic breakdowns.
+      exclusions: No league table or score for a real agency.
+    sources:
+      - digital-gov
+      - gao-green-book
+    related:
+      - TEACHES service:nonemergency-311
+      - TEACHES archetype:call-center
+      - RELATED_TO control:service-health-monitoring
+      - TEACHES channel:telephone
+    last_verified: null
+  - slug: digital-services
+    name: Digital services
+    category: Digital and information
+    summary: Learn what makes an online public task findable, understandable, accessible and recoverable.
+    topics:
+      - accessibility
+      - identity
+      - cloud
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Can the task be finished on a phone?
+        - What happens after an error?
+        - Which route remains when the site is down?
+      what_to_know:
+        - 'A website and a transaction differ :: A public page may remain available while the application behind
+          it fails. Status messages should say which task is affected and what people can do.'
+        - 'Content is part of the system :: A confusing question can cause as many failures as a slow server. Test
+          wording with likely users before adding more features.'
+        - 'Offline choices still matter :: Some people lack devices, dependable internet or digital confidence.
+          Staffed help and paper routes also reduce harm during an outage.'
+      common_confusions:
+        - An account created is not a service completed
+        - Mobile-friendly does not guarantee accessible
+        - Digital by default should not mean digital only
+      technical_notes: Observe task success, error rate, abandonment and use of assisted channels. Analytics should
+        avoid collecting names or sensitive form answers.
+      exclusions: No security testing directions or rating of a named website.
+    sources:
+      - digital-gov
+      - plainlanguage
+      - section508
+    related:
+      - TEACHES channel:online-portal
+      - TEACHES tech:public-website
+      - RELATED_TO regulation:plain-writing-act
+      - RELATED_TO control:alternate-channel-activation
+    last_verified: null
+  - slug: data-governance
+    name: Data governance
+    category: Digital and information
+    summary: Set clear ownership, meaning, quality and sharing rules for government information.
+    topics:
+      - records
+      - privacy
+      - service-performance
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Who defines this field?
+        - May the data be used for this new purpose?
+        - How will corrections reach copies?
+      what_to_know:
+        - 'Stewards define meaning :: Technology teams can store a field without knowing what it represents. A program
+          steward explains definitions, valid uses and known gaps.'
+        - 'Quality depends on purpose :: A monthly address file may suit planning but be too old for urgent notices.
+          Judge timeliness, completeness and accuracy against a stated use.'
+        - 'Sharing needs an agreement :: Two offices may both be public and still lack permission to combine records.
+          Document authority, limits, retention and responsibility for errors.'
+      common_confusions:
+        - More data does not automatically mean better evidence
+        - An open dataset is not necessarily complete
+        - A record and a data field are different units
+      technical_notes: Maintain lineage from original source through transformations. A useful data dictionary includes
+        units, null values, geography version and refresh date.
+      exclusions: No permission to combine or publish real personal data.
+    sources:
+      - data-gov
+      - nist-privacy
+    related:
+      - TEACHES service:open-data-publication
+      - RELATED_TO regulation:evidence-act
+      - RELATED_TO control:data-inventory-classification
+      - TEACHES tech:records-repository
+    last_verified: null
+  - slug: records
+    name: Public records
+    category: Digital and information
+    summary: Follow government information from creation through use, disclosure, preservation or lawful disposal.
+    topics:
+      - data-governance
+      - privacy
+      - institutions
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Which body holds the record?
+        - Which records and access laws apply?
+        - How long must it be kept?
+      what_to_know:
+        - 'Management comes before disclosure :: Staff can release only what they can find. Naming, filing, retention
+          and system migration all shape a later response.'
+        - 'FOIA has a federal scope :: The federal FOIA concerns records of federal agencies. State and local records
+          fall under state law, while Tribal nations decide their own access rules within applicable law.'
+        - 'A request has several decision points :: Staff clarify scope, search, review and explain what is released
+          or withheld. Appeals should reach someone who can examine the earlier decision.'
+        - 'Permanent is a formal judgment :: Records are preserved because an approved process identifies lasting
+          value. Old age, format or personal interest alone is not enough.'
+      common_confusions:
+        - A record can be public in part
+        - Email can be a government record
+        - A records request does not normally require creating a new analysis
+      technical_notes: Track received, clarified, closed and appealed dates separately. Pausing the clock may be
+        governed by law and should not be inferred from a generic formula.
+      exclusions: No prediction of whether a specific record must be released.
+    sources:
+      - foia-gov
+      - nara-records
+    related:
+      - TEACHES service:public-records-request
+      - TEACHES program:public-records-program
+      - TEACHES role:records-officer
+      - TEACHES recordclass:permanent-record
+      - RELATED_TO regulation:state-public-records-laws
+    last_verified: null
+  - slug: identity
+    name: Identity and access
+    category: Digital and information
+    summary: Distinguish proving who someone is from signing in, checking eligibility and granting permission.
+    topics:
+      - digital-services
+      - privacy
+      - accessibility
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - How much identity assurance does this task need?
+        - What if someone lacks common documents?
+        - When will staff access end?
+      what_to_know:
+        - 'Four questions are different :: Identity proofing asks who a person is. Authentication checks control
+          of an account, authorization sets allowed actions and eligibility asks whether program rules are met.'
+        - 'Match effort to risk :: Reading a public notice should not require an account. Changing bank details
+          deserves stronger checks because a mistake can redirect money.'
+        - 'Recovery is part of access :: People lose phones and change names. A safe recovery route should help
+          them without letting an impostor bypass the main check.'
+      common_confusions:
+        - A verified identity does not guarantee eligibility
+        - A shared password hides accountability
+        - Multifactor authentication methods differ in resistance to phishing
+      technical_notes: NIST SP 800-63-4 treats proofing, authentication and federation as related but separate topics.
+        Consider risk to users as well as risk to the organization.
+      exclusions: No bypass techniques or instructions for testing real accounts.
+    sources:
+      - nist-800-63
+      - cisa-mfa
+    related:
+      - TEACHES tech:identity-service
+      - RELATED_TO regulation:nist-sp-800-63
+      - RELATED_TO control:phishing-resistant-mfa
+      - RELATED_TO control:accessible-authentication
+    last_verified: null
+  - slug: cloud
+    name: Cloud and shared technology
+    category: Digital and information
+    summary: Understand how responsibility is divided when public services depend on outside computing.
+    topics:
+      - procurement
+      - continuity
+      - privacy
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - What does the provider manage?
+        - Who can recover the data?
+        - How would the agency leave?
+      what_to_know:
+        - 'Responsibility is shared :: A provider may protect its facilities while the agency sets user access and
+          sharing. The exact split changes between infrastructure, platform and complete software services.'
+        - 'One provider can support many services :: Email, identity and case tools may fail together if they rely
+          on the same supplier. Map that common dependency before choosing backups.'
+        - 'Exit needs testing :: A contract promise to return data has limited value if the format is unusable.
+          Practice an export while the service is healthy.'
+      common_confusions:
+        - Cloud data still has an owner
+        - A provider certification does not approve every agency use
+        - A synchronized copy may not be an independent backup
+      technical_notes: FedRAMP supports security assessment of cloud services used by federal agencies. State and
+        local buyers may refer to it but still need their own authority, risk decision and contract terms.
+      exclusions: No provider recommendation, configuration recipe or system inventory.
+    sources:
+      - fedramp
+      - nist-800-161
+    related:
+      - TEACHES tech:cloud-hosting
+      - TEACHES archetype:data-processing-room
+      - RELATED_TO regulation:fedramp-authorization-act
+      - RELATED_TO control:cloud-governance
+    last_verified: null
+  - slug: building-technology
+    name: Building technology
+    category: Places
+    summary: Learn how connected heating, lighting, entry and safety systems affect both facilities and services.
+    topics:
+      - energy
+      - physical-safety
+      - maintenance
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Who owns the controls?
+        - Can trained staff operate safely without the network?
+        - How are vendors supervised?
+      what_to_know:
+        - 'Building systems control physical conditions :: A failed controller may damage archives or close a school
+          even when office computers work. Facilities and technology staff therefore need shared priorities.'
+        - 'Equipment ages at different speeds :: Mechanical equipment may outlast the software that controls it.
+          Purchases should cover support, updates and eventual replacement.'
+        - 'Manual operation needs practice :: A written fallback is weak if only one retired technician understood
+          it. Train staff and test within safe, approved limits.'
+      common_confusions:
+        - Operational technology is not ordinary office equipment
+        - A separate network does not remove vendor risk
+        - An alarm sent is not an alarm answered
+      technical_notes: Changes to operational technology can affect safety and availability. Use approved maintenance
+        windows and qualified staff rather than copying normal office patch schedules.
+      exclusions: No model details, network diagrams, access methods or control settings.
+    sources:
+      - nist-800-82
+    related:
+      - TEACHES tech:building-automation
+      - TEACHES tech:access-control-system
+      - RELATED_TO control:building-network-separation
+      - RELATED_TO regulation:nist-sp-800-82
+    last_verified: null
+  - slug: responsible-ai
+    name: Responsible AI
+    category: Digital and information
+    summary: Examine when AI may help public work and what review, disclosure and stopping points it needs.
+    topics:
+      - privacy
+      - procurement
+      - accessibility
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - What problem does it solve?
+        - Who can correct a harmful result?
+        - When will the tool be paused?
+      what_to_know:
+        - 'Start with the public task :: A drafting aid and an eligibility score carry very different consequences.
+          Describe the decision, affected people and simpler alternatives before choosing a model.'
+        - 'Human review needs real power :: A reviewer must have time, evidence and authority to disagree. Clicking
+          approve on every output is not meaningful oversight.'
+        - 'Test with varied cases :: An average accuracy score can hide failures affecting a language group or people
+          with disabilities. Check important groups and unusual cases before use and after changes.'
+      common_confusions:
+        - A fluent answer may be false
+        - Removing names does not remove bias
+        - Vendor testing does not cover every local use
+      technical_notes: The NIST AI Risk Management Framework is voluntary and organizes work under govern, map,
+        measure and manage. Keep model version, prompts, source material and review results where appropriate.
+      exclusions: No approval of a product or automated decision about a person.
+    sources:
+      - nist-ai-rmf
+    related:
+      - TEACHES tech:ai-assistant
+      - RELATED_TO regulation:nist-ai-rmf
+      - RELATED_TO control:responsible-ai-governance
+      - RELATED_TO service:benefits-intake
+    last_verified: null
+  - slug: privacy
+    name: Privacy
+    category: Digital and information
+    summary: Learn how public bodies can limit, explain and protect the personal information they use.
+    topics:
+      - records
+      - data-governance
+      - identity
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Is every requested field needed?
+        - Who receives it?
+        - How can a person correct an error?
+      what_to_know:
+        - 'Privacy starts before collection :: Encryption protects unnecessary data but does not explain why it
+          was gathered. Remove unused fields and state the purpose of the rest.'
+        - 'Laws have different reach :: The federal Privacy Act generally concerns certain records held by federal
+          agencies. FERPA concerns education records, while states and Tribal nations may have separate rules.'
+        - 'Small numbers can identify people :: A table without names may still reveal one student, juror or patient
+          in a small group. Combine categories or suppress risky cells before release.'
+      common_confusions:
+        - Public access does not require publishing every personal detail
+        - Consent is not the only legal basis for government data use
+        - Security and privacy overlap but are not identical
+      technical_notes: A privacy assessment should follow collection, use, sharing, retention and disposal. Reassess
+        after a new purpose, data match or vendor is added.
+      exclusions: No opinion on whether a real disclosure was lawful.
+    sources:
+      - nist-privacy
+      - ed-ferpa
+    related:
+      - TEACHES role:privacy-officer
+      - RELATED_TO regulation:privacy-act
+      - RELATED_TO control:privacy-impact-assessment
+      - RELATED_TO control:data-minimization
+      - TEACHES recordclass:education-record
+    last_verified: null
+  - slug: physical-safety
+    name: Physical safety
+    category: Assurance
+    summary: Consider safe, welcoming public places through general planning, maintenance and communication.
+    topics:
+      - maintenance
+      - accessibility
+      - continuity
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Which everyday hazards need attention?
+        - Can everyone receive and act on a warning?
+        - Who can approve reopening?
+      what_to_know:
+        - 'Everyday hazards matter :: Falls, blocked exits, smoke, heat and failed lighting can injure people without
+          any intentional threat. Inspections and prompt repairs are basic safety work.'
+        - 'Safety must include access :: Plans should consider people who use mobility devices, do not hear an alarm
+          or need help understanding directions. Ask users privately instead of making assumptions.'
+        - 'Reopening is a decision :: Power returning does not prove that a building is ready. Qualified staff may
+          need to check air, water, fire systems and structural condition.'
+      common_confusions:
+        - Visible equipment is not proof that a control works
+        - Safety and security overlap but have different aims
+        - A federal facility standard may not govern a local building
+      technical_notes: The Interagency Security Committee process concerns certain federal facilities. State, local,
+        Tribal and private operators should identify their own codes and authorities.
+      exclusions: No floor plans, staffing patterns, protective positions or facility vulnerabilities.
+    sources:
+      - isc
+      - ada-gov
+    related:
+      - TEACHES role:facility-security-committee
+      - RELATED_TO control:life-safety-maintenance
+      - RELATED_TO control:safe-reopening
+      - RELATED_TO regulation:isc-risk-management
+    last_verified: null
+  - slug: continuity
+    name: Continuity and recovery
+    category: Assurance
+    summary: Plan how important services continue when staff, buildings, suppliers or systems are unavailable.
+    topics:
+      - operations
+      - records
+      - cloud
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - Which service must return first?
+        - What can people do in the meantime?
+        - Has the backup method been tried?
+      what_to_know:
+        - 'Continuity focuses on functions :: Moving desks does not restore a service if staff cannot reach records
+          or approve payments. Start with the task and list what it needs.'
+        - 'Order must be agreed early :: Everyone may call their own system urgent. A business impact analysis compares
+          harm over time and helps leaders set a defensible sequence.'
+        - 'Manual work creates later work :: Paper forms can preserve service during an outage, but someone must
+          enter and reconcile them. Plan that recovery load before relying on the workaround.'
+        - 'Exercises should change something :: Record gaps, assign an owner and verify the fix. Repeating the same
+          exercise without corrections offers little assurance.'
+      common_confusions:
+        - Backup is not the same as recovery
+        - Remote work does not replace every in-person service
+        - A recovery target is not an achieved result
+      technical_notes: Recovery time concerns how long service may be unavailable. Recovery point concerns how much
+        recent data loss can be tolerated.
+      exclusions: No emergency instructions for an active event or details of a real continuity site.
+    sources:
+      - fema-continuity
+      - nist-800-34
+      - nara-essential
+    related:
+      - TEACHES role:continuity-coordinator
+      - TEACHES recordclass:essential-record
+      - RELATED_TO control:recovery-testing
+      - RELATED_TO control:prioritized-restoration
+      - RELATED_TO control:manual-workaround-procedures
+    last_verified: null
+  - slug: ecosystem
+    name: Sector ecosystem
+    category: Assurance
+    summary: Map the organizations, suppliers and other infrastructure sectors that government services depend on.
+    topics:
+      - institutions
+      - procurement
+      - continuity
+    tool: null
+    official_status: Editorial navigation topic, not an official subsector
+    details:
+      key_questions:
+        - What must another party provide?
+        - Which services share that dependency?
+        - Who coordinates during disruption?
+      what_to_know:
+        - 'Government depends on other sectors :: Offices need electricity, water, transport, communications and
+          financial services. A disruption elsewhere can stop a public program while its own building is undamaged.'
+        - 'Coordination is not control :: NSM-22, dated April 30, 2024, names DHS and GSA as co-Sector Risk Management
+          Agencies for Government Services and Facilities. That role does not make them owners of state, local,
+          Tribal or private assets.'
+        - 'Names have changed :: Older federal material often says Government Facilities. The newer Government Services
+          and Facilities name draws attention to the work as well as the buildings.'
+      common_confusions:
+        - A supplier list is not a dependency map
+        - A sector is not one organization
+        - Federal coordination does not erase local authority
+      technical_notes: Label a dependency by service, supplier and effect over time. Treat historical sector plans
+        as dated sources and check current official pages before repeating a designation.
+      exclusions: No attack paths, confidential supplier list or claim about readiness of a real sector member.
+    sources:
+      - nsm-22
+      - cisa-gsf-sector
+      - cisa-sectors
+    related:
+      - TEACHES role:sector-risk-management-agency
+      - RELATED_TO regulation:nsm-22
+      - RELATED_TO control:dependency-mapping
+      - RELATED_TO control:third-party-assurance
+    last_verified: 2026-12-23

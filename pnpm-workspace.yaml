@@ -1,0 +1,7 @@
+packages:
+  - apps/web
+  - packages/ui
+  - packages/types
+  - packages/visualizations
+minimumReleaseAgeExclude:
+  - '@types/react@19.3.4'

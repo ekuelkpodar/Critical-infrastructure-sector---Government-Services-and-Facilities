@@ -1,0 +1,22 @@
+{
+  "name": "chemical-intelligence-atlas",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@12.16.1",
+  "scripts": {
+    "dev:web": "pnpm --filter @atlas/web dev",
+    "dev:api": "uv run atlas serve --reload",
+    "build": "pnpm --filter @atlas/web build",
+    "start:web": "pnpm --filter @atlas/web start",
+    "typecheck": "pnpm -r typecheck",
+    "test:web": "pnpm --filter @atlas/web test",
+    "test:e2e": "playwright test --config tests/e2e/playwright.config.ts",
+    "test:api": "uv run pytest",
+    "types:generate": "uv run python -c \"import json;from atlas_api.main import app;print(json.dumps(app.openapi()))\" | grep '^{' > packages/types/openapi.json && pnpm --filter @atlas/types generate",
+    "setup": "uv sync && pnpm install && uv run atlas migrate && uv run atlas seed --quiet"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0"
+  }
+}

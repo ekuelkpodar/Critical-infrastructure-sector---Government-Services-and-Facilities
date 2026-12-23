@@ -1,0 +1,2214 @@
+table: regulatory_documents
+sources:
+  - slug: doj-foia-statute
+    name: The Freedom of Information Act, 5 U.S.C. 552
+    publisher: U.S. Department of Justice, Office of Information Policy
+    url: https://www.justice.gov/oip/freedom-information-act-5-usc-552
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: foia-gov-faq
+    name: FOIA.gov frequently asked questions
+    publisher: U.S. Department of Justice
+    url: https://www.foia.gov/faq.html
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-5usc552
+    name: 5 U.S.C. 552
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/5/552
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: doj-privacy-act
+    name: Privacy Act of 1974
+    publisher: U.S. Department of Justice, Office of Privacy and Civil Liberties
+    url: https://www.justice.gov/opcl/privacy-act-1974
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-5usc552a
+    name: 5 U.S.C. 552a
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/5/552a
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: plaw-107-347
+    name: E-Government Act of 2002, Public Law 107-347
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: nara-44usc31
+    name: Records Management by Federal Agencies (44 U.S.C. Chapter 31)
+    publisher: National Archives and Records Administration
+    url: https://www.archives.gov/about/laws/fed-agencies.html
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: nara-44usc33
+    name: Disposal of Records (44 U.S.C. Chapter 33)
+    publisher: National Archives and Records Administration
+    url: https://www.archives.gov/about/laws/disposal-of-records.html
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: plaw-113-283
+    name: Federal Information Security Modernization Act of 2014, Public Law 113-283
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/PLAW-113publ283/html/PLAW-113publ283.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-44usc3554
+    name: 44 U.S.C. 3554, Federal agency responsibilities
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/44/3554
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: omb-memoranda
+    name: OMB memoranda index
+    publisher: Office of Management and Budget
+    url: https://www.whitehouse.gov/omb/information-resources/guidance/memoranda/
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: access-board-ict
+    name: Revised 508 Standards and 255 Guidelines
+    publisher: U.S. Access Board
+    url: https://www.access-board.gov/ict/
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-29usc794d
+    name: 29 U.S.C. 794d
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/29/794d
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: ada-gov-title-ii
+    name: State and Local Governments (ADA Title II)
+    publisher: U.S. Department of Justice
+    url: https://www.ada.gov/topics/title-ii/
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-42usc12131
+    name: 42 U.S.C. 12131
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/42/12131
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: ada-gov-web-rule
+    name: 'Fact Sheet: New Rule on the Accessibility of Web Content and Mobile Apps'
+    publisher: U.S. Department of Justice
+    url: https://www.ada.gov/resources/2024-03-08-web-rule/
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-28cfr35-200
+    name: 28 CFR 35.200
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/28/35.200
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: fr-2026-07663
+    name: Extension of Compliance Dates, interim final rule, 91 FR 20912
+    publisher: Federal Register, U.S. Department of Justice
+    url: https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Federal Register record (abstract, dates, citation) read through the official API on 2026-12-23.
+  - slug: ed-ferpa-regs
+    name: FERPA regulations, 34 CFR Part 99
+    publisher: U.S. Department of Education
+    url: https://studentprivacy.ed.gov/ferpa
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-20usc1232g
+    name: 20 U.S.C. 1232g
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/20/1232g
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: plaw-107-252
+    name: Help America Vote Act of 2002, Public Law 107-252
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/PLAW-107publ252/html/PLAW-107publ252.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: eac-hava
+    name: Help America Vote Act
+    publisher: U.S. Election Assistance Commission
+    url: https://www.eac.gov/about/help_america_vote_act.aspx
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: govinfo-52usc21081
+    name: 52 U.S.C. 21081, Voting systems standards
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/USCODE-2023-title52/html/USCODE-2023-title52-subtitleII-chap209-subchapIII-partA-sec21081.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: doj-nvra
+    name: The National Voter Registration Act of 1993
+    publisher: U.S. Department of Justice, Civil Rights Division
+    url: https://www.justice.gov/crt/national-voter-registration-act-1993-nvra
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-52usc20503
+    name: 52 U.S.C. 20503
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/52/20503
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-54usc320301
+    name: 54 U.S.C. 320301
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/54/320301
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: achp-106
+    name: An Introduction to Section 106
+    publisher: Advisory Council on Historic Preservation
+    url: https://www.achp.gov/protecting-historic-properties/section-106-process/introduction-section-106
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-54usc306108
+    name: 54 U.S.C. 306108
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/54/306108
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: digital-gov-pra
+    name: Paperwork Reduction Act guide
+    publisher: U.S. General Services Administration
+    url: https://digital.gov/guides/pra
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-44usc3501
+    name: 44 U.S.C. 3501
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/44/3501
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-44usc3512
+    name: 44 U.S.C. 3512, Public protection
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/44/3512
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: plaw-115-435
+    name: Foundations for Evidence-Based Policymaking Act of 2018, Public Law 115-435
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/PLAW-115publ435/html/PLAW-115publ435.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: fr-2024-07496
+    name: OMB 2024 Uniform Guidance revisions, final guidance
+    publisher: Office of Management and Budget, Federal Register
+    url: https://www.govinfo.gov/content/pkg/FR-2024-04-22/html/2024-07496.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: fr-2026-10817
+    name: Regulation for Federal Financial Assistance, proposed rule
+    publisher: Office of Management and Budget and other agencies, Federal Register
+    url: https://www.govinfo.gov/content/pkg/FR-2026-05-29/html/2026-10817.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: plaw-119-103
+    name: Continuing Appropriations and Extensions Act, 2027, Public Law 119-103, section 157
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: hr1520-enrolled
+    name: H.R. 1520, continuing appropriations for fiscal year 2027 (enrolled bill)
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/BILLS-119hr1520enr/html/BILLS-119hr1520enr.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: naco-omb-delay
+    name: Counties get more time on OMB grant rule
+    publisher: National Association of Counties
+    url: https://www.naco.org/news/counties-get-more-time-omb-grant-rule-shutdown-deal
+    license: Copyright National Association of Counties; cited for facts only
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: far-overhaul
+    name: Revolutionary FAR Overhaul
+    publisher: Acquisition.gov, U.S. General Services Administration
+    url: https://www.acquisition.gov/far-overhaul
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: far-overhaul-faq
+    name: Revolutionary FAR Overhaul frequently asked questions
+    publisher: Acquisition.gov, U.S. General Services Administration
+    url: https://www.acquisition.gov/far-overhaul/faqs
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: fr-2026-12559
+    name: FAR overhaul proposed rule, FAR Case 2026-001
+    publisher: FAR Council, Federal Register
+    url: https://www.federalregister.gov/documents/2026/06/23/2026-12559/federal-acquisition-regulation-revolutionary-federal-acquisition-regulation-overhaul-parts-1-2-4-33
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Federal Register record (abstract, dates) read through the official API on 2026-12-23.
+  - slug: plaw-118-207
+    name: Financial Management Risk Reduction Act, Public Law 118-207
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/PLAW-118publ207/html/PLAW-118publ207.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-31usc7502
+    name: 31 U.S.C. 7502
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/31/7502
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: govinfo-31usc1341
+    name: 31 U.S.C. 1341, Limitations on expending and obligating amounts
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleII-chap13-subchapIII-sec1341.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: dcpd-nsm-22
+    name: National Security Memorandum 22 (official compilation text)
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/DCPD-202400358/html/DCPD-202400358.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: cisa-nsm-22
+    name: NSM-22 overview
+    publisher: CISA
+    url: https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/national-security-memorandum-critical-infrastructure-security-and-resilience
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: eo-14239
+    name: Achieving Efficiency Through State and Local Preparedness, Executive Order 14239
+    publisher: Federal Register
+    url: https://www.govinfo.gov/content/pkg/FR-2025-03-21/html/2025-04973.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: nspm-19
+    name: National Security Presidential Memorandum 19
+    publisher: The White House
+    url: https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-6usc665d
+    name: 6 U.S.C. 665d, Sector Risk Management Agencies
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/6/665d
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: fema-fcd-2024
+    name: 'Federal Continuity Directive: Federal Executive Branch Continuity Program Management Requirements'
+    publisher: FEMA Office of National Continuity Programs
+    url: https://www.fema.gov/sites/default/files/documents/fema_oncp_fcd-federal-executive-branch-continuity-program-management-requirements.pdf
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: fema-continuity-docs
+    name: Continuity Resources
+    publisher: FEMA
+    url: https://www.fema.gov/emergency-managers/national-preparedness/continuity/documents
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: cisa-isc-rmp
+    name: 'ISC Standard: The Risk Management Process'
+    publisher: CISA, Interagency Security Committee
+    url: https://www.cisa.gov/resources-tools/resources/isc-standard-risk-management-process
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: nist-csf-2-pub
+    name: The NIST Cybersecurity Framework (CSF) 2.0, CSWP 29
+    publisher: NIST
+    url: https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: nist-800-82r4-draft
+    name: SP 800-82 Rev. 4 initial public draft
+    publisher: NIST
+    url: https://csrc.nist.gov/pubs/sp/800/82/r4/ipd
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: omb-m-26-05
+    name: M-26-05, Adopting a Risk-based Approach to Software and Hardware Security
+    publisher: Office of Management and Budget
+    url: https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: nist-privacy-1-1-news
+    name: NIST Privacy Framework 1.1 announcement
+    publisher: NIST
+    url: https://csrc.nist.gov/news/2026/nist-privacy-framework-1-1
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: omb-m-25-21
+    name: M-25-21, Accelerating Federal Use of AI through Innovation, Governance, and Public Trust
+    publisher: Office of Management and Budget
+    url: https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: omb-m-26-04
+    name: M-26-04, Increasing Public Trust in Artificial Intelligence Through Unbiased AI Principles
+    publisher: Office of Management and Budget
+    url: https://www.whitehouse.gov/wp-content/uploads/2025/12/M-26-04-Increasing-Public-Trust-in-Artificial-Intelligence-Through-Unbiased-AI-Principles-1.pdf
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-44usc3608
+    name: 44 U.S.C. 3608 and repeal note
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/44/3608
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: omb-m-24-15
+    name: M-24-15, Modernizing FedRAMP
+    publisher: Office of Management and Budget
+    url: https://www.whitehouse.gov/wp-content/uploads/2024/07/M-24-15-Modernizing-the-Federal-Risk-and-Authorization-Management-Program.pdf
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: lii-40usc101
+    name: 40 U.S.C. 101
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/uscode/text/40/101
+    license: Statutory text; government edicts are not subject to copyright. Site content by Cornell LII.
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: govinfo-40usc524
+    name: 40 U.S.C. 524, Duties of executive agencies
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/USCODE-2023-title40/html/USCODE-2023-title40-subtitleI-chap5-subchapII-sec524.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: omb-m-25-25
+    name: M-25-25, Implementation of the USE IT Act
+    publisher: Office of Management and Budget
+    url: https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-25-Implementation-of-the-Utilizing-Space-Efficiently-and-Improving-Technologies-Act.pdf
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: ncsl-public-records-2026
+    name: State Public Records Laws (January 2026 presentation to a Vermont House committee)
+    publisher: National Conference of State Legislatures, hosted by the Vermont General Assembly
+    url: https://legislature.vermont.gov/Documents/2026/Workgroups/House%20Government%20Operations/National%20Conference%20of%20State%20Legislators/W~William%20Clark~State%20Public%20Records%20Law~1-8-2026.pdf
+    license: Copyright NCSL; cited for facts only
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: wyo-public-records-survey
+    name: Survey of Public Records Laws in Wyoming and Neighboring States
+    publisher: Wyoming Legislative Service Office
+    url: https://wyoleg.gov/InterimCommittee/2025/07-2025050813-0125RM006-SurveyofPublicRecordsLawsinWyomingandNeighboringStatesRevisedFinal.pdf
+    license: State government publication; check reuse terms
+    access_method: web
+    notes: Opened on 2026-12-23; used as an example of official state comparison work.
+  - slug: plaw-111-274
+    name: Plain Writing Act of 2010, Public Law 111-274
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/PLAW-111publ274/html/PLAW-111publ274.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: digital-gov-plain-language
+    name: Plain language guides
+    publisher: U.S. General Services Administration
+    url: https://digital.gov/guides/plain-language
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+  - slug: plaw-115-336
+    name: 21st Century Integrated Digital Experience Act, Public Law 115-336
+    publisher: U.S. Government Publishing Office
+    url: https://www.govinfo.gov/content/pkg/PLAW-115publ336/html/PLAW-115publ336.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Opened and read (relevant parts) on 2026-12-23.
+items:
+  - slug: foia
+    name: Freedom of Information Act (FOIA)
+    category: Transparency and records
+    summary: Gives any person a right to request records from federal agencies, subject to nine exemptions, and
+      requires agencies to post certain records without waiting for a request.
+    topics:
+      - records
+      - institutions
+    issuing_authority: U.S. Congress; Department of Justice guidance
+    jurisdiction: Federal
+    doc_type: law
+    publication_date: '1966-07-04'
+    revision_date: '2016-06-30'
+    effective_date: null
+    legal_status: In force. Codified at 5 U.S.C. 552. The original act was signed July 4, 1966 and took effect in
+      1967. The last major amendment listed in the version reviewed is the FOIA Improvement Act of 2016. No later
+      amendment was found in this review.
+    official_url: https://www.justice.gov/oip/freedom-information-act-5-usc-552
+    versions:
+      - label: Original enactment, Public Law 89-487
+        date: '1966-07-04'
+        change_summary: Created a public right to request federal agency records.
+      - label: FOIA Improvement Act of 2016, Public Law 114-185
+        date: '2016-06-30'
+        change_summary: Amended agency processing and disclosure duties.
+    details:
+      scope: Requests for existing agency records, proactive posting, exemptions, fees, response times and appeals.
+        It does not require an agency to create new records or answer questions.
+      applicability: Federal executive branch agencies, including independent regulatory agencies. Each agency processes
+        requests for its own records.
+      does_not_apply_to: State, county, city, school district, tribal and territorial governments. Their records
+        are governed by their own public records laws. It also does not cover Congress or the federal courts.
+      relevant_controls:
+        - records-retention-scheduling
+        - service-inventory-ownership
+        - public-reporting-channel
+    sources:
+      - doj-foia-statute
+      - foia-gov-faq
+      - lii-5usc552
+      - foia-gov
+    related:
+      - AUTHORIZES program:public-records-program
+      - SUPPORTS service:public-records-request
+      - RELATED_TO regulation:state-public-records-laws
+      - RELATED_TO control:records-retention-scheduling
+      - RELATED_TO control:service-inventory-ownership
+      - RELATED_TO control:public-reporting-channel
+    last_verified: '2026-12-23'
+  - slug: privacy-act
+    name: Privacy Act of 1974
+    category: Privacy
+    summary: Sets rules for how federal agencies collect, keep, use and share records about individuals that are
+      retrieved by name or another personal identifier.
+    topics:
+      - privacy
+      - records
+    issuing_authority: U.S. Congress
+    jurisdiction: Federal
+    doc_type: law
+    publication_date: '1974-12-31'
+    revision_date: null
+    effective_date: '1975-09-27'
+    legal_status: In force. Codified at 5 U.S.C. 552a, with later amendments covering topics such as computer matching.
+      The main provisions took effect 270 days after enactment.
+    official_url: https://www.justice.gov/opcl/privacy-act-1974
+    versions:
+      - label: Public Law 93-579
+        date: '1974-12-31'
+        change_summary: Established fair information practice rules for federal systems of records.
+    details:
+      scope: 'Systems of records under agency control: public notice in the Federal Register, limits on disclosure
+        without consent, and rights of access and amendment. Disclosure without written consent is allowed only
+        under listed exceptions.'
+      applicability: Federal agencies, and contractors operating a system of records for an agency under the Act's
+        terms. Rights belong to U.S. citizens and lawful permanent residents.
+      does_not_apply_to: State and local agencies in general, private companies acting on their own account, and
+        records that are not retrieved by a personal identifier. One separate provision of the 1974 law, on Social
+        Security numbers, does reach state and local governments. State privacy laws may apply to those bodies.
+      relevant_controls:
+        - privacy-impact-assessment
+        - data-minimization
+        - breach-notification-process
+    sources:
+      - doj-privacy-act
+      - lii-5usc552a
+    related:
+      - RELATED_TO regulation:e-government-act
+      - RELATED_TO control:privacy-impact-assessment
+      - RELATED_TO control:data-minimization
+      - RELATED_TO control:breach-notification-process
+    last_verified: '2026-12-23'
+  - slug: e-government-act
+    name: E-Government Act of 2002
+    category: Digital government
+    summary: Promoted online federal services and, in section 208, required privacy impact assessments before agencies
+      buy or build technology that handles identifiable information.
+    topics:
+      - digital-services
+      - privacy
+    issuing_authority: U.S. Congress
+    jurisdiction: Federal
+    doc_type: law
+    publication_date: '2002-12-17'
+    revision_date: null
+    effective_date: null
+    legal_status: In force, though parts have been amended or replaced. Its original information security title
+      was updated by the Federal Information Security Modernization Act of 2014. Effective dates vary by section,
+      so none is stated here.
+    official_url: https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm
+    versions:
+      - label: Public Law 107-347
+        date: '2002-12-17'
+        change_summary: Created an e-government office in OMB and set privacy impact assessment duties.
+    details:
+      scope: Federal electronic services, information access and privacy provisions. Section 208 requires a privacy
+        impact assessment before developing or procuring certain systems or starting certain new collections of
+        identifiable information.
+      applicability: Federal agencies. The collection trigger in section 208 concerns identical questions put to
+        10 or more persons outside the federal government.
+      does_not_apply_to: State, local, tribal and territorial governments, although many adopt privacy impact assessments
+        voluntarily or under their own law.
+      relevant_controls:
+        - privacy-impact-assessment
+        - data-inventory-classification
+        - service-inventory-ownership
+    sources:
+      - plaw-107-347
+    related:
+      - RELATED_TO regulation:fisma-2014
+      - SUPPORTS channel:online-portal
+      - RELATED_TO control:privacy-impact-assessment
+      - RELATED_TO control:data-inventory-classification
+      - RELATED_TO control:service-inventory-ownership
+    last_verified: '2026-12-23'
+  - slug: federal-records-act
+    name: Federal Records Act
+    category: Transparency and records
+    summary: Requires federal agency heads to make and preserve records that document what the agency does, and
+      to dispose of records only with authority.
+    topics:
+      - records
+      - data-governance
+    issuing_authority: U.S. Congress; regulations by the National Archives and Records Administration
+    jurisdiction: Federal
+    doc_type: law
+    publication_date: '1950-09-05'
+    revision_date: null
+    effective_date: null
+    legal_status: In force. Codified mainly in 44 U.S.C. chapters 21, 29, 31 and 33 and amended many times since
+      1950. Implementing rules are in 36 CFR chapter XII, which were not re-read in this review.
+    official_url: https://www.archives.gov/about/laws/fed-agencies.html
+    versions:
+      - label: Records management provisions enacted in 1950
+        date: '1950-09-05'
+        change_summary: Added the agency duty now found at 44 U.S.C. 3101 to the 1949 property and services act.
+    details:
+      scope: Creation, management, transfer and lawful disposal of federal records in any format. Disposal of federal
+        records follows schedules submitted to and approved by the Archivist of the United States.
+      applicability: Federal agencies and contractors holding federal records on an agency's behalf.
+      does_not_apply_to: State, local, tribal and territorial records, which follow their own archives and retention
+        laws. Presidential records are covered by a separate statute.
+      relevant_controls:
+        - records-retention-scheduling
+        - essential-records-identification
+        - records-integrity-checks
+        - secure-disposal
+    sources:
+      - nara-44usc31
+      - nara-44usc33
+      - nara-records
+    related:
+      - AUTHORIZES program:public-records-program
+      - RELATED_TO recordclass:permanent-record
+      - RELATED_TO recordclass:temporary-record
+      - RELATED_TO control:records-retention-scheduling
+      - RELATED_TO control:essential-records-identification
+      - RELATED_TO control:records-integrity-checks
+      - RELATED_TO control:secure-disposal
+    last_verified: '2026-12-23'
+  - slug: fisma-2014
+    name: Federal Information Security Modernization Act of 2014 (FISMA)
+    category: Cybersecurity
+    summary: Makes each federal agency head responsible for risk-based protection of agency information and systems,
+      including systems contractors run for the agency.
+    topics:
+      - digital-services
+      - institutions
+    issuing_authority: U.S. Congress; implemented through OMB, DHS/CISA and NIST
+    jurisdiction: Federal
+    doc_type: law
+    publication_date: '2014-12-18'
+    revision_date: null
+    effective_date: '2014-12-18'
+    legal_status: 'In force. Codified at 44 U.S.C. 3551 and following. OMB guidance under it changes often: in 2026
+      OMB issued M-26-05 on software and hardware security, which rescinded M-22-18 and M-23-16, and M-26-14 on
+      logging. NSPM-19 of December 11, 2026 adds near-term inventory and remediation tasks for federal civilian
+      agencies.'
+    official_url: https://www.govinfo.gov/content/pkg/PLAW-113publ283/html/PLAW-113publ283.htm
+    versions:
+      - label: Public Law 113-283
+        date: '2014-12-18'
+        change_summary: Updated the 2002 federal information security law and clarified OMB and DHS roles.
+      - label: OMB M-26-05
+        date: '2026-01-23'
+        change_summary: 'Policy change, not a statutory amendment: replaced earlier software attestation requirements
+          with agency risk-based assurance.'
+    details:
+      scope: Agency-wide information security programs, risk assessment, incident reporting, annual evaluation and
+        oversight.
+      applicability: Federal agencies, and contractors or other organizations operating information systems on an
+        agency's behalf.
+      does_not_apply_to: State and local governments' own systems. A state or local body may still take on specific
+        security terms through a federal contract, grant or data-sharing agreement. National security systems follow
+        separate rules.
+      relevant_controls:
+        - governance-roles
+        - risk-register
+        - audit-logging
+        - incident-response-plan
+        - vulnerability-and-patch-management
+    sources:
+      - plaw-113-283
+      - lii-44usc3554
+      - omb-memoranda
+      - omb-m-26-05
+      - nspm-19
+    related:
+      - RELATED_TO regulation:nist-sp-800-53
+      - RELATED_TO regulation:fedramp-authorization-act
+      - RELATED_TO control:governance-roles
+      - RELATED_TO control:risk-register
+      - RELATED_TO control:audit-logging
+      - RELATED_TO control:incident-response-plan
+      - RELATED_TO control:vulnerability-and-patch-management
+    last_verified: '2026-12-23'
+  - slug: section-508
+    name: Section 508 of the Rehabilitation Act
+    category: Accessibility
+    summary: Requires federal agencies to buy, build, maintain and use information and communication technology
+      that people with disabilities can use.
+    topics:
+      - accessibility
+      - digital-services
+      - procurement
+    issuing_authority: U.S. Congress; technical standards by the U.S. Access Board
+    jurisdiction: Federal
+    doc_type: law
+    publication_date: '1998-08-07'
+    revision_date: null
+    effective_date: null
+    legal_status: In force. Statute at 29 U.S.C. 794d; standards at 36 CFR part 1194. The Access Board issued revised
+      standards on January 18, 2017 with compliance from January 18, 2018. No later change to the standards was
+      found in the Federal Register for 2025 and 2026.
+    official_url: https://www.access-board.gov/ict/
+    versions:
+      - label: Rehabilitation Act amendments, Public Law 105-220
+        date: '1998-08-07'
+        change_summary: Rewrote section 508 and required enforceable standards.
+      - label: Revised 508 Standards
+        date: '2017-01-18'
+        change_summary: Updated technical requirements and incorporated WCAG 2.0 Level AA.
+    details:
+      scope: Websites, software, documents, hardware, telecommunications and support services developed, procured,
+        maintained or used by federal agencies, for both employees and the public.
+      applicability: Federal departments and agencies, including the U.S. Postal Service. Vendors meet it through
+        federal contract requirements.
+      does_not_apply_to: State and local governments directly. They are covered by ADA Title II and, when they receive
+        federal funds, section 504. Some states have adopted similar rules by their own law. Private websites are
+        not covered.
+      relevant_controls:
+        - accessibility-conformance-review
+        - accessible-content-publishing
+        - secure-procurement
+        - accessible-authentication
+    sources:
+      - access-board-ict
+      - lii-29usc794d
+      - section508
+    related:
+      - RELATED_TO regulation:ada-title-ii-web-rule
+      - RELATED_TO channel:accessible-format
+      - RELATED_TO control:accessibility-conformance-review
+      - RELATED_TO control:accessible-content-publishing
+      - RELATED_TO control:secure-procurement
+      - RELATED_TO control:accessible-authentication
+    last_verified: '2026-12-23'
+  - slug: ada-title-ii
+    name: Americans with Disabilities Act, Title II
+    category: Accessibility
+    summary: Prohibits disability discrimination in the services, programs and activities of state and local governments.
+    topics:
+      - accessibility
+      - institutions
+    issuing_authority: U.S. Congress; regulations by the U.S. Department of Justice
+    jurisdiction: State and local
+    doc_type: law
+    publication_date: '1990-07-26'
+    revision_date: null
+    effective_date: '1992-01-26'
+    legal_status: In force. Statute at 42 U.S.C. 12131 and following; Department of Justice rules at 28 CFR part
+      35. The general duties apply now and are separate from the later compliance dates for the web and mobile app
+      technical standard.
+    official_url: https://www.ada.gov/topics/title-ii/
+    versions:
+      - label: Public Law 101-336
+        date: '1990-07-26'
+        change_summary: Enacted the ADA; Title II subtitle A took effect 18 months later.
+      - label: 28 CFR part 35 web and mobile app rule
+        date: '2024-04-24'
+        change_summary: Added subpart H on web content and mobile apps. See the separate entry.
+    details:
+      scope: Program access, reasonable modification, effective communication, integrated settings and facility
+        accessibility across all services of a public entity.
+      applicability: State and local governments and their agencies, special purpose districts, Amtrak and commuter
+        authorities, regardless of size or federal funding.
+      does_not_apply_to: Federal executive agencies, which are covered by the Rehabilitation Act, and private businesses,
+        which are mainly covered by ADA Title III. Tribal governments are not listed as public entities in Title
+        II; other law may apply to them.
+      relevant_controls:
+        - accessibility-conformance-review
+        - accessible-content-publishing
+        - alternate-channel-activation
+        - safe-reopening
+    sources:
+      - ada-gov-title-ii
+      - lii-42usc12131
+      - ada-gov
+    related:
+      - SUPPORTS service:disability-accommodation-request
+      - RELATED_TO role:accessibility-coordinator
+      - RELATED_TO control:accessibility-conformance-review
+      - RELATED_TO control:accessible-content-publishing
+      - RELATED_TO control:alternate-channel-activation
+      - RELATED_TO control:safe-reopening
+    last_verified: '2026-12-23'
+  - slug: ada-title-ii-web-rule
+    name: ADA Title II web and mobile app accessibility rule
+    category: Accessibility
+    summary: Sets WCAG 2.1 Level AA as the technical standard for state and local government web content and mobile
+      apps, with compliance dates extended in 2026 to 2027 and 2028.
+    topics:
+      - accessibility
+      - digital-services
+    issuing_authority: U.S. Department of Justice
+    jurisdiction: State and local
+    doc_type: regulation
+    publication_date: '2024-04-24'
+    revision_date: '2026-04-20'
+    effective_date: '2024-06-24'
+    legal_status: In force, with later compliance dates. An interim final rule effective April 20, 2026 moved the
+      dates to April 26, 2027 for public entities with a total population of 50,000 or more (other than special
+      district governments), and April 26, 2028 for smaller public entities and all special district governments.
+      Comments on the interim rule closed June 22, 2026. No further Federal Register rule amending 28 CFR part 35
+      was found as of December 23, 2026, but the Department could act again, so check before relying on these dates.
+    official_url: https://www.ada.gov/resources/2024-03-08-web-rule/
+    versions:
+      - label: Final rule, 89 FR 31337
+        date: '2024-04-24'
+        change_summary: Adopted WCAG 2.1 Level AA with original dates of April 24, 2026 and April 26, 2027.
+      - label: Interim final rule, 91 FR 20912
+        date: '2026-04-20'
+        change_summary: Extended both compliance dates by about one year without replacing the technical standard.
+    details:
+      scope: Web content and mobile apps a public entity provides directly or through contracts, licenses or other
+        arrangements (28 CFR 35.200), with limited exceptions and defenses for fundamental alteration and undue
+        burden.
+      applicability: State and local governments, including schools, libraries, courts and election offices, and
+        special districts, plus services contractors deliver for them.
+      does_not_apply_to: Federal agencies, which follow Section 508, and private businesses acting on their own
+        account. Recipients of federal health and human services funds have a parallel but separate section 504
+        rule with its own dates. The extension does not suspend the ADA's existing nondiscrimination and effective
+        communication duties.
+      relevant_controls:
+        - accessibility-conformance-review
+        - accessible-content-publishing
+        - third-party-assurance
+        - accessible-authentication
+    sources:
+      - ada-gov-web-rule
+      - lii-28cfr35-200
+      - fr-2026-07663
+    related:
+      - PART_OF regulation:ada-title-ii
+      - RELATED_TO channel:online-portal
+      - RELATED_TO tech:public-website
+      - RELATED_TO control:accessibility-conformance-review
+      - RELATED_TO control:accessible-content-publishing
+      - RELATED_TO control:third-party-assurance
+      - RELATED_TO control:accessible-authentication
+    last_verified: '2026-12-23'
+  - slug: ferpa
+    name: Family Educational Rights and Privacy Act (FERPA)
+    category: Education and privacy
+    summary: Gives parents, and students once they reach 18 or attend college, rights over education records and
+      limits when schools may share them.
+    topics:
+      - education
+      - privacy
+      - records
+    issuing_authority: U.S. Congress; administered by the U.S. Department of Education
+    jurisdiction: Federal funding condition on schools
+    doc_type: law
+    publication_date: '1974-08-21'
+    revision_date: null
+    effective_date: null
+    legal_status: In force. Statute at 20 U.S.C. 1232g; regulations at 34 CFR part 99. No Federal Register amendment
+      of part 99 was found for 2025 or 2026.
+    official_url: https://studentprivacy.ed.gov/ferpa
+    versions:
+      - label: Public Law 93-380, section 513
+        date: '1974-08-21'
+        change_summary: Created education record access and disclosure rules.
+    details:
+      scope: 'Education records directly related to a student and maintained by a school or a party acting for it:
+        inspection, amendment, consent to disclosure, and listed exceptions.'
+      applicability: Educational agencies and institutions that receive funds under programs administered by the
+        Secretary of Education.
+      does_not_apply_to: Schools that receive no such funds, and most records held by non-education agencies. It
+        is not a cybersecurity standard and does not itself prescribe a full breach notification process; state
+        student privacy and breach laws may add duties.
+      relevant_controls:
+        - least-privilege
+        - third-party-assurance
+        - data-minimization
+        - breach-notification-process
+    sources:
+      - ed-ferpa-regs
+      - lii-20usc1232g
+    related:
+      - SUPPORTS service:student-enrollment
+      - RELATED_TO recordclass:education-record
+      - RELATED_TO control:least-privilege
+      - RELATED_TO control:third-party-assurance
+      - RELATED_TO control:data-minimization
+      - RELATED_TO control:breach-notification-process
+    last_verified: '2026-12-23'
+  - slug: hava
+    name: Help America Vote Act of 2002 (HAVA)
+    category: Elections
+    summary: Created the U.S. Election Assistance Commission, authorized election funding for states, and set minimum
+      administration requirements for federal elections.
+    topics:
+      - elections
+      - institutions
+    issuing_authority: U.S. Congress; U.S. Election Assistance Commission for clearinghouse, testing and grants
+    jurisdiction: Federal requirements carried out by states and localities
+    doc_type: law
+    publication_date: '2002-10-29'
+    revision_date: null
+    effective_date: null
+    legal_status: In force. Codified in title 52 of the U.S. Code. Deadlines differ by section. Bills to change
+      federal registration and voting rules were debated in 2026; this review found no enacted amendment, but it
+      was not a full legislative history, so confirm before relying on it.
+    official_url: https://www.govinfo.gov/content/pkg/PLAW-107publ252/html/PLAW-107publ252.htm
+    versions:
+      - label: Public Law 107-252
+        date: '2002-10-29'
+        change_summary: Established the EAC and minimum standards for federal elections.
+    details:
+      scope: Voting system standards, provisional voting, voter information posting, statewide registration lists,
+        certain identification rules for first-time mail registrants, and federal payments to states.
+      applicability: States, the District of Columbia and covered territories in elections for federal office. Methods
+        of implementation are largely left to each state.
+      does_not_apply_to: Purely state or local elections as such, though many jurisdictions use the same systems
+        for all contests. It does not make the EAC an operator of elections, and EAC voting system certification
+        is voluntary under federal law unless a state requires it.
+      relevant_controls:
+        - governance-roles
+        - records-retention-scheduling
+        - public-communications-plan
+    sources:
+      - plaw-107-252
+      - eac-hava
+    related:
+      - AUTHORIZES program:grant-program
+      - RELATED_TO role:election-administrator
+      - SUPPORTS service:voter-information-publication
+      - RELATED_TO control:governance-roles
+      - RELATED_TO control:records-retention-scheduling
+      - RELATED_TO control:public-communications-plan
+    last_verified: '2026-12-23'
+  - slug: nvra
+    name: National Voter Registration Act of 1993 (NVRA)
+    category: Elections
+    summary: Requires covered states to offer voter registration for federal elections through motor vehicle offices,
+      by mail, and at designated agencies, and sets rules for list maintenance.
+    topics:
+      - elections
+      - service-performance
+    issuing_authority: U.S. Congress; civil enforcement by the U.S. Department of Justice
+    jurisdiction: Federal requirements carried out by covered states
+    doc_type: law
+    publication_date: '1993-05-20'
+    revision_date: null
+    effective_date: null
+    legal_status: In force. Codified at 52 U.S.C. 20501 and following. Proposed changes were debated in Congress
+      in 2026; this review found no enacted amendment but was not a full legislative history.
+    official_url: https://www.justice.gov/crt/national-voter-registration-act-1993-nvra
+    versions:
+      - label: Public Law 103-31
+        date: '1993-05-20'
+        change_summary: Set federal registration opportunities and list maintenance rules.
+    details:
+      scope: Registration opportunities, mail registration, agency-based registration and list maintenance for federal
+        elections.
+      applicability: According to the Department of Justice, 44 states and the District of Columbia. Designated
+        offices include motor vehicle agencies and public assistance offices.
+      does_not_apply_to: Idaho, Minnesota, New Hampshire, North Dakota, Wisconsin and Wyoming, which the Department
+        of Justice lists as exempt, and the territories. It covers registration for federal elections and does not
+        set polling place operations.
+      relevant_controls:
+        - service-inventory-ownership
+        - records-retention-scheduling
+        - staff-training
+    sources:
+      - doj-nvra
+      - lii-52usc20503
+    related:
+      - RELATED_TO regulation:hava
+      - SUPPORTS service:voter-information-publication
+      - RELATED_TO control:service-inventory-ownership
+      - RELATED_TO control:records-retention-scheduling
+      - RELATED_TO control:staff-training
+    last_verified: '2026-12-23'
+  - slug: help-america-vote-access
+    name: HAVA section 301 voting system accessibility provisions
+    category: Elections and accessibility
+    summary: Requires voting systems used in federal elections to be accessible to people with disabilities, with
+      the same opportunity for privacy and independence as other voters.
+    topics:
+      - elections
+      - accessibility
+    issuing_authority: U.S. Congress
+    jurisdiction: Federal requirements carried out by states and localities
+    doc_type: law
+    publication_date: '2002-10-29'
+    revision_date: null
+    effective_date: '2006-01-01'
+    legal_status: In force. Codified at 52 U.S.C. 21081(a)(3). States and jurisdictions have been required to comply
+      since January 1, 2006.
+    official_url: https://www.govinfo.gov/content/pkg/USCODE-2023-title52/html/USCODE-2023-title52-subtitleII-chap209-subchapIII-partA-sec21081.htm
+    versions:
+      - label: Public Law 107-252, section 301
+        date: '2002-10-29'
+        change_summary: Set voting system standards, including accessibility and alternative language provisions.
+    details:
+      scope: Voting systems must be accessible, including nonvisual access for people who are blind or have low
+        vision. One way to meet this is at least one accessible voting system at each polling place. The section
+        also addresses alternative language access.
+      applicability: States and jurisdictions conducting elections for federal office.
+      does_not_apply_to: Elections with no federal contest, and the physical route into a building, which is addressed
+        mainly by the ADA and other law. It does not require every device at a location to be identical.
+      relevant_controls:
+        - accessibility-conformance-review
+        - staff-training
+        - public-reporting-channel
+    sources:
+      - govinfo-52usc21081
+      - plaw-107-252
+    related:
+      - PART_OF regulation:hava
+      - RELATED_TO regulation:ada-title-ii
+      - RELATED_TO archetype:temporary-voting-location-generic
+      - RELATED_TO control:accessibility-conformance-review
+      - RELATED_TO control:staff-training
+      - RELATED_TO control:public-reporting-channel
+    last_verified: '2026-12-23'
+  - slug: antiquities-act
+    name: Antiquities Act of 1906
+    category: Heritage
+    summary: Lets the President proclaim national monuments on federal land and protects archeological resources
+      there through permits and penalties.
+    topics:
+      - heritage
+      - ownership
+    issuing_authority: U.S. Congress; monument proclamations by the President
+    jurisdiction: Federal
+    doc_type: law
+    publication_date: '1906-06-08'
+    revision_date: '2014-12-19'
+    effective_date: '1906-06-08'
+    legal_status: In force. Recodified in 2014 at 54 U.S.C. 320301 to 320303. The scope of presidential power, including
+      changes to existing monuments, is debated and litigated; this entry takes no position.
+    official_url: https://www.nps.gov/subjects/archeology/antiquities-act.htm
+    versions:
+      - label: Original act
+        date: '1906-06-08'
+        change_summary: Authorized monuments and permits for archeological work.
+      - label: Recodification, Public Law 113-287
+        date: '2014-12-19'
+        change_summary: Moved the text to title 54 of the U.S. Code.
+    details:
+      scope: Objects of historic or scientific interest on land owned or controlled by the federal government. Reservations
+        must be confined to the smallest area compatible with care of the objects.
+      applicability: Federal land and the agencies that manage it. New or enlarged monuments in Wyoming need express
+        authorization of Congress, and Alaska has a separate limit in later law.
+      does_not_apply_to: State, local, tribal or private land, unless rights are relinquished to the federal government.
+        City statues and state monuments are not national monuments under this act.
+      relevant_controls:
+        - governance-roles
+        - facility-condition-assessment
+        - policy-lifecycle
+    sources:
+      - nps-antiquities
+      - lii-54usc320301
+    related:
+      - RELATED_TO regulation:nhpa
+      - AUTHORIZES program:preservation-program
+      - RELATED_TO archetype:historic-monument-site
+      - RELATED_TO control:governance-roles
+      - RELATED_TO control:facility-condition-assessment
+      - RELATED_TO control:policy-lifecycle
+    last_verified: '2026-12-23'
+  - slug: nhpa
+    name: National Historic Preservation Act (NHPA), including Section 106
+    category: Heritage
+    summary: Requires federal agencies to consider effects on historic properties before they carry out, fund, license
+      or approve a project.
+    topics:
+      - heritage
+      - maintenance
+    issuing_authority: U.S. Congress; Section 106 rules by the Advisory Council on Historic Preservation
+    jurisdiction: Federal
+    doc_type: law
+    publication_date: '1966-10-15'
+    revision_date: '2014-12-19'
+    effective_date: null
+    legal_status: In force. Codified in title 54 of the U.S. Code; Section 106 is at 54 U.S.C. 306108, with procedures
+      in 36 CFR part 800. In late 2026 the Advisory Council reported an ongoing revision of its regulations. No
+      proposed or final rule amending part 800 was found as of December 23, 2026, so check for changes.
+    official_url: https://www.achp.gov/protecting-historic-properties/section-106-process/introduction-section-106
+    versions:
+      - label: Public Law 89-665
+        date: '1966-10-15'
+        change_summary: Created the national preservation program and Section 106.
+      - label: Recodification, Public Law 113-287
+        date: '2014-12-19'
+        change_summary: Moved the act to title 54.
+    details:
+      scope: Section 106 is a consultation process covering identification of historic properties, assessment of
+        effects and resolution of adverse effects.
+      applicability: Federal agencies, and state, local or private projects when there is a federal undertaking
+        such as funding, a permit or a license.
+      does_not_apply_to: Projects with no federal involvement. State and local preservation laws may still apply
+        to them. Section 106 requires consideration and consultation, and does not by itself prohibit changing or
+        demolishing a property.
+      relevant_controls:
+        - facility-condition-assessment
+        - building-technology-maintenance
+        - legal-applicability-register
+    sources:
+      - achp-106
+      - lii-54usc306108
+    related:
+      - AUTHORIZES program:preservation-program
+      - RELATED_TO regulation:antiquities-act
+      - RELATED_TO control:facility-condition-assessment
+      - RELATED_TO control:building-technology-maintenance
+      - RELATED_TO control:legal-applicability-register
+    last_verified: '2026-12-23'
+  - slug: pra-paperwork
+    name: Paperwork Reduction Act (PRA)
+    category: Digital government
+    summary: Requires federal agencies to justify public information collections and get approval from the Office
+      of Management and Budget.
+    topics:
+      - digital-services
+      - service-performance
+      - data-governance
+    issuing_authority: U.S. Congress; reviewed by the Office of Information and Regulatory Affairs in OMB
+    jurisdiction: Federal
+    doc_type: law
+    publication_date: '1980-12-11'
+    revision_date: '1995-05-22'
+    effective_date: null
+    legal_status: In force. The 1995 act replaced the 1980 text; it is codified at 44 U.S.C. 3501 and following,
+      with rules at 5 CFR part 1320. A person cannot be penalized for not responding to a covered collection that
+      lacks a valid OMB control number.
+    official_url: https://digital.gov/guides/pra
+    versions:
+      - label: Public Law 96-511
+        date: '1980-12-11'
+        change_summary: First Paperwork Reduction Act.
+      - label: Public Law 104-13
+        date: '1995-05-22'
+        change_summary: Rewrote the act in its current form.
+    details:
+      scope: Forms, surveys and similar identical questions asked of 10 or more people outside the federal government
+        within a year, including burden estimates and public comment.
+      applicability: Federal agencies, and collections that others conduct when a federal agency sponsors them.
+      does_not_apply_to: State and local agencies' own forms and surveys. Several situations are outside the approval
+        process, such as questions to federal employees about their work and discussion at a public meeting.
+      relevant_controls:
+        - data-minimization
+        - service-inventory-ownership
+        - privacy-impact-assessment
+    sources:
+      - digital-gov-pra
+      - lii-44usc3501
+      - lii-44usc3512
+    related:
+      - RELATED_TO regulation:e-government-act
+      - SUPPORTS service:benefits-intake
+      - RELATED_TO control:data-minimization
+      - RELATED_TO control:service-inventory-ownership
+      - RELATED_TO control:privacy-impact-assessment
+    last_verified: '2026-12-23'
+  - slug: evidence-act
+    name: Foundations for Evidence-Based Policymaking Act of 2018 (Evidence Act)
+    category: Data and performance
+    summary: Requires federal agencies to plan how they will build evidence, inventory and open their data where
+      appropriate, and protect confidential statistical data.
+    topics:
+      - data-governance
+      - service-performance
+    issuing_authority: U.S. Congress; OMB guidance
+    jurisdiction: Federal
+    doc_type: law
+    publication_date: '2019-01-14'
+    revision_date: null
+    effective_date: null
+    legal_status: In force. Some duties, such as evidence-building plans and evaluation officers, apply only to
+      certain larger agencies. OMB guidance on the act was not fully re-read in this review.
+    official_url: https://www.govinfo.gov/content/pkg/PLAW-115publ435/html/PLAW-115publ435.htm
+    versions:
+      - label: Public Law 115-435
+        date: '2019-01-14'
+        change_summary: Enacted evidence-building, open data and statistical confidentiality titles.
+    details:
+      scope: Agency evidence-building plans, evaluation, data inventories, chief data officers, open government
+        data, and confidential statistical information.
+      applicability: Federal agencies, with some requirements limited to agencies named in the Chief Financial Officers
+        Act or to statistical agencies.
+      does_not_apply_to: State and local governments. Open data programs there rest on local law or policy. The
+        act does not require publication of private or restricted data.
+      relevant_controls:
+        - data-inventory-classification
+        - data-minimization
+        - service-inventory-ownership
+    sources:
+      - plaw-115-435
+    related:
+      - SUPPORTS service:open-data-publication
+      - RELATED_TO control:data-inventory-classification
+      - RELATED_TO control:data-minimization
+      - RELATED_TO control:service-inventory-ownership
+    last_verified: '2026-12-23'
+  - slug: uniform-guidance-2cfr200
+    name: Uniform Guidance for federal awards (2 CFR part 200)
+    category: Finance and grants
+    summary: Sets common administrative, cost and audit requirements for federal grants and cooperative agreements
+      to governments, schools and nonprofits.
+    topics:
+      - grants
+      - finance
+      - procurement
+    issuing_authority: Office of Management and Budget; adopted by federal awarding agencies
+    jurisdiction: Federal award condition
+    doc_type: guidance
+    publication_date: '2013-12-26'
+    revision_date: '2024-04-22'
+    effective_date: '2024-10-01'
+    legal_status: The 2024 revision remains the current text; it raised the single audit threshold from $750,000
+      to $1,000,000. OMB calls it guidance in the CFR, and it becomes binding through agency adoption and award
+      terms. On May 29, 2026 OMB proposed a rewrite titled Regulation for Federal Financial Assistance. Congress
+      barred issuing or finalizing it through December 11, 2026 (Public Law 119-103, section 157). H.R. 1520 extends
+      the bar to March 19, 2027; the enrolled text was read, and the National Association of Counties reports it
+      was signed in December 2026.
+    official_url: https://www.govinfo.gov/content/pkg/FR-2024-04-22/html/2024-07496.htm
+    versions:
+      - label: Original guidance
+        date: '2013-12-26'
+        change_summary: Combined earlier OMB circulars into one part.
+      - label: 2024 revision
+        date: '2024-04-22'
+        change_summary: Clarified and updated requirements for awards, effective October 1, 2024.
+      - label: Proposed rewrite (not in effect)
+        date: '2026-05-29'
+        change_summary: Would recast the guidance as binding regulation and change many award terms. Finalization
+          is barred by statute through March 19, 2027 under the enrolled text of H.R. 1520.
+    details:
+      scope: Pre-award steps, post-award management, procurement under grants, allowable costs, subrecipient monitoring,
+        records access and audits.
+      applicability: Non-federal entities that receive federal awards, including states, local governments, tribes,
+        schools and nonprofits, and the agencies that award them. The version that applies depends on the award.
+      does_not_apply_to: Federal procurement contracts, which follow the Federal Acquisition Regulation, and money
+        a government raises and spends on its own. State grant rules may differ.
+      relevant_controls:
+        - approval-separation
+        - third-party-assurance
+        - payment-change-verification
+        - records-retention-scheduling
+    sources:
+      - fr-2024-07496
+      - fr-2026-10817
+      - plaw-119-103
+      - hr1520-enrolled
+      - naco-omb-delay
+      - ecfr-2cfr200
+    related:
+      - RELATED_TO award:grant
+      - RELATED_TO award:subaward
+      - SUPPORTS service:grant-application-administration
+      - RELATED_TO regulation:single-audit-act
+      - RELATED_TO control:approval-separation
+      - RELATED_TO control:third-party-assurance
+      - RELATED_TO control:payment-change-verification
+      - RELATED_TO control:records-retention-scheduling
+    last_verified: '2026-12-23'
+  - slug: far
+    name: Federal Acquisition Regulation (FAR)
+    category: Procurement
+    summary: The primary regulation federal executive agencies use to buy goods and services with appropriated funds.
+      It is in the middle of a government-wide rewrite.
+    topics:
+      - procurement
+      - spending
+    issuing_authority: 'Federal Acquisition Regulatory Council: OFPP, Department of Defense, GSA and NASA'
+    jurisdiction: Federal
+    doc_type: regulation
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: In force and in transition. Executive Order 14275 of April 2025 directed an overhaul. Agencies
+      are expected to use rewritten model deviation text through class deviations while rulemaking proceeds. The
+      FAR Council published proposed rules on June 23 and September 18, 2026. No final overhaul rule was found in
+      the Federal Register as of December 23, 2026. Check the deviation in use at the buying agency. The original
+      publication date was not checked and is left blank.
+    official_url: https://www.acquisition.gov/far-overhaul
+    versions:
+      - label: Overhaul proposed rules, first group
+        date: '2026-06-23'
+        change_summary: Proposed revisions in several FAR cases, including parts 1, 2, 4, 33, 39, 40 and 53; comments
+          closed July 23, 2026.
+      - label: Overhaul proposed rules, second group
+        date: '2026-09-18'
+        change_summary: Proposed revisions to further parts, including 9, 14, 16, 17, 27, 28, 35, 36 and 47.
+    details:
+      scope: Acquisition planning, competition, contract types, socioeconomic programs, contract terms and contract
+        administration.
+      applicability: Federal executive agencies buying with appropriated funds, and contractors through clauses
+        in their contracts.
+      does_not_apply_to: State, local, tribal and school district purchasing, which follows their own codes and,
+        for federal grant money, the procurement standards in 2 CFR part 200. Grants and cooperative agreements
+        are not FAR contracts, and some federal bodies are exempt by statute.
+      relevant_controls:
+        - secure-procurement
+        - third-party-assurance
+        - approval-separation
+    sources:
+      - far-overhaul
+      - far-overhaul-faq
+      - fr-2026-12559
+      - acquisition-gov
+    related:
+      - RELATED_TO award:contract
+      - RELATED_TO role:contracting-officer
+      - SUPPORTS service:procurement-solicitation
+      - RELATED_TO control:secure-procurement
+      - RELATED_TO control:third-party-assurance
+      - RELATED_TO control:approval-separation
+    last_verified: '2026-12-23'
+  - slug: single-audit-act
+    name: Single Audit Act
+    category: Finance and grants
+    summary: Requires a combined financial and compliance audit of non-federal organizations that spend federal
+      awards above a set threshold in a year.
+    topics:
+      - grants
+      - finance
+    issuing_authority: U.S. Congress; OMB guidance in 2 CFR part 200 subpart F
+    jurisdiction: Federal award condition
+    doc_type: law
+    publication_date: '1984-10-19'
+    revision_date: '2024-12-23'
+    effective_date: null
+    legal_status: In force. Codified at 31 U.S.C. chapter 75. The statute sets a $300,000 floor and lets OMB set
+      a higher figure; the 2024 Uniform Guidance raised it from $750,000 to $1,000,000. The Financial Management
+      Risk Reduction Act of December 23, 2024 added government-wide audit quality reviews and reporting on recipients
+      that did not file.
+    official_url: https://www.govinfo.gov/content/pkg/PLAW-118publ207/html/PLAW-118publ207.htm
+    versions:
+      - label: Public Law 98-502
+        date: '1984-10-19'
+        change_summary: Original act.
+      - label: Public Law 104-156
+        date: '1996-07-05'
+        change_summary: Single Audit Act Amendments of 1996.
+      - label: Public Law 118-207
+        date: '2024-12-23'
+        change_summary: Added quality review and non-filer identification duties for federal agencies and OMB.
+    details:
+      scope: Audits of an organization's financial statements and federal awards, or a program-specific audit in
+        some cases, with results sent to the Federal Audit Clearinghouse.
+      applicability: States, local governments, tribes and nonprofit organizations that spend federal awards at
+        or above the threshold in their fiscal year.
+      does_not_apply_to: For-profit companies as a general rule, organizations below the threshold for that year,
+        and money that is not a federal award. Below-threshold organizations must still keep records and allow access.
+        State audit laws may apply separately.
+      relevant_controls:
+        - after-action-improvement
+        - governance-roles
+        - approval-separation
+        - records-integrity-checks
+    sources:
+      - plaw-118-207
+      - lii-31usc7502
+      - fr-2024-07496
+    related:
+      - RELATED_TO regulation:uniform-guidance-2cfr200
+      - RELATED_TO role:grants-manager
+      - RELATED_TO control:after-action-improvement
+      - RELATED_TO control:governance-roles
+      - RELATED_TO control:approval-separation
+      - RELATED_TO control:records-integrity-checks
+    last_verified: '2026-12-23'
+  - slug: anti-deficiency-act
+    name: Antideficiency Act
+    category: Finance and grants
+    summary: Bars federal employees from spending or committing money beyond, or before, what Congress has provided.
+    topics:
+      - finance
+      - spending
+    issuing_authority: U.S. Congress; OMB budget execution guidance
+    jurisdiction: Federal and District of Columbia
+    doc_type: law
+    publication_date: '1982-09-13'
+    revision_date: null
+    effective_date: null
+    legal_status: In force. The central prohibition is at 31 U.S.C. 1341. The date shown is the 1982 recodification
+      of title 31; the underlying rule is much older.
+    official_url: https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleII-chap13-subchapIII-sec1341.htm
+    versions:
+      - label: Recodification, Public Law 97-258
+        date: '1982-09-13'
+        change_summary: Restated existing law as part of title 31.
+    details:
+      scope: Limits on obligations and expenditures, and on contracts made before an appropriation. Related sections
+        limit voluntary services and require violations to be reported.
+      applicability: Officers and employees of the federal government and, by its text, the District of Columbia
+        government.
+      does_not_apply_to: State and local governments, which rely on their own balanced budget, appropriation and
+        purchasing laws. It also does not decide whether spending was wise, only whether it was legally available.
+      relevant_controls:
+        - approval-separation
+        - governance-roles
+        - legal-applicability-register
+    sources:
+      - govinfo-31usc1341
+    related:
+      - RELATED_TO account:budget-authority
+      - RELATED_TO account:obligation
+      - RELATED_TO control:approval-separation
+      - RELATED_TO control:governance-roles
+      - RELATED_TO control:legal-applicability-register
+    last_verified: '2026-12-23'
+  - slug: nsm-22
+    name: National Security Memorandum 22 on Critical Infrastructure Security and Resilience
+    category: Critical infrastructure policy
+    summary: A 2024 presidential memorandum that names 16 critical infrastructure sectors, assigns a federal lead
+      to each, and makes CISA the national coordinator.
+    topics:
+      - institutions
+      - ecosystem
+      - continuity
+    issuing_authority: President of the United States
+    jurisdiction: Federal executive branch
+    doc_type: policy
+    publication_date: '2024-04-30'
+    revision_date: null
+    effective_date: '2024-04-30'
+    legal_status: Treated here as still operative but under review. It replaced Presidential Policy Directive 21
+      of 2013. Executive Order 14239 of March 2025 told national security staff to recommend its revision, rescission
+      or replacement. This review found no published replacement as of December 23, 2026. NSPM-19 of December 11,
+      2026 sets new cybersecurity tasks and refers to Sector Risk Management Agencies, but its text does not mention
+      rescinding NSM-22. Confirm the status before citing it.
+    official_url: https://www.govinfo.gov/content/pkg/DCPD-202400358/html/DCPD-202400358.htm
+    versions:
+      - label: NSM-22
+        date: '2024-04-30'
+        change_summary: Replaced PPD-21 and kept 16 sectors.
+      - label: Executive Order 14239 review
+        date: '2025-03-18'
+        change_summary: Ordered a review of critical infrastructure policy, including NSM-22; no change to the text
+          by itself.
+    details:
+      scope: Federal roles for security and resilience. Government Services and Facilities is one of the 16 sectors,
+        with the Department of Homeland Security and the General Services Administration as co-Sector Risk Management
+        Agencies. CISA describes Education Facilities, National Monuments and Icons, and election infrastructure
+        in connection with this sector.
+      applicability: Federal departments and agencies. Statutory duties of Sector Risk Management Agencies are at
+        6 U.S.C. 665d.
+      does_not_apply_to: State, local, tribal and private owners directly. It does not create enforceable duties
+        for them, and sector membership does not make a facility federal or regulated. CISA's website still listed
+        election infrastructure as designated critical infrastructure when checked on December 23, 2026.
+      relevant_controls:
+        - governance-roles
+        - dependency-mapping
+        - risk-register
+    sources:
+      - dcpd-nsm-22
+      - cisa-nsm-22
+      - eo-14239
+      - nspm-19
+      - lii-6usc665d
+      - cisa-gsf-sector
+      - cisa-election-security
+      - nsm-22
+    related:
+      - RELATED_TO role:sector-risk-management-agency
+      - RELATED_TO regulation:isc-risk-management
+      - RELATED_TO control:governance-roles
+      - RELATED_TO control:dependency-mapping
+      - RELATED_TO control:risk-register
+    last_verified: '2026-12-23'
+  - slug: fcd-1
+    name: Federal Continuity Directive on program management requirements (formerly FCD-1)
+    category: Continuity
+    summary: Tells federal executive agencies how to run a continuity program so essential functions can continue.
+      The 2017 FCD-1 was replaced by a 2024 directive.
+    topics:
+      - continuity
+      - institutions
+    issuing_authority: FEMA Office of National Continuity Programs
+    jurisdiction: Federal executive branch
+    doc_type: policy
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: FCD-1 of January 2017 has been rescinded and superseded by the August 2024 Federal Continuity
+      Directive, Federal Executive Branch Continuity Program Management Requirements. FEMA's resource page still
+      listed the 2024 directive when checked on December 23, 2026. Executive Order 14239 of March 2025 ordered a
+      review of national continuity policy, so later changes are possible. Exact issue days were not confirmed,
+      so date fields are blank.
+    official_url: https://www.fema.gov/sites/default/files/documents/fema_oncp_fcd-federal-executive-branch-continuity-program-management-requirements.pdf
+    versions:
+      - label: FCD-1 (January 2017)
+        date: null
+        change_summary: Earlier program requirements, no longer in effect.
+      - label: Federal Continuity Directive on program management (August 2024)
+        date: null
+        change_summary: Rescinded and superseded the 2017 FCD-1 and its 2018 scoping guidance.
+    details:
+      scope: Essential functions, orders of succession, delegations of authority, essential records, communications,
+        alternate locations, reconstitution, and testing and training.
+      applicability: Federal executive departments and agencies, following Presidential Policy Directive 40.
+      does_not_apply_to: State, local, tribal and territorial governments and private organizations. FEMA publishes
+        a separate Continuity Guidance Circular for a broad audience, and using it is voluntary unless another law
+        or grant requires it.
+      relevant_controls:
+        - business-impact-analysis
+        - essential-records-identification
+        - recovery-testing
+        - alternate-channel-activation
+    sources:
+      - fema-fcd-2024
+      - fema-continuity-docs
+      - eo-14239
+      - fema-continuity
+    related:
+      - RELATED_TO role:continuity-coordinator
+      - RELATED_TO recordclass:essential-record
+      - RELATED_TO control:business-impact-analysis
+      - RELATED_TO control:essential-records-identification
+      - RELATED_TO control:recovery-testing
+      - RELATED_TO control:alternate-channel-activation
+    last_verified: '2026-12-23'
+  - slug: isc-risk-management
+    name: ISC Risk Management Process for federal facilities
+    category: Physical security
+    summary: The Interagency Security Committee standard for deciding a federal facility's security level and choosing
+      proportionate protective measures.
+    topics:
+      - physical-safety
+      - ownership
+    issuing_authority: Interagency Security Committee, chaired by the Department of Homeland Security through CISA
+    jurisdiction: Federal
+    doc_type: policy
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: Current public version is the 2024 Edition; the exact issue date was not confirmed, so date fields
+      are blank. The committee now works under Executive Order 14111. Three appendices are restricted to people
+      with a need to know and are not described here.
+    official_url: https://www.cisa.gov/resources-tools/resources/isc-standard-risk-management-process
+    versions:
+      - label: 2024 Edition
+        date: null
+        change_summary: Updated public standard.
+    details:
+      scope: A risk-based process covering facility security level, baseline protection, tailoring, documentation
+        of accepted risk and the role of a facility security committee.
+      applicability: Buildings and facilities in the United States occupied by federal employees for nonmilitary
+        activities.
+      does_not_apply_to: State, local, tribal, school and private buildings, although some use it voluntarily as
+        a model. Military facilities follow defense rules. It is not a building or fire code.
+      relevant_controls:
+        - visitor-management
+        - facility-condition-assessment
+        - risk-register
+        - life-safety-maintenance
+    sources:
+      - cisa-isc-rmp
+      - isc
+    related:
+      - RELATED_TO role:facility-security-committee
+      - RELATED_TO archetype:government-office-building
+      - RELATED_TO control:visitor-management
+      - RELATED_TO control:facility-condition-assessment
+      - RELATED_TO control:risk-register
+      - RELATED_TO control:life-safety-maintenance
+    last_verified: '2026-12-23'
+  - slug: nist-csf-2
+    name: NIST Cybersecurity Framework (CSF) 2.0
+    category: Cybersecurity guidance
+    summary: 'A voluntary framework that organizes cybersecurity outcomes into six functions: Govern, Identify,
+      Protect, Detect, Respond and Recover.'
+    topics:
+      - digital-services
+      - service-performance
+    issuing_authority: National Institute of Standards and Technology
+    jurisdiction: Federal (voluntary for others)
+    doc_type: voluntary_standard
+    publication_date: '2024-02-26'
+    revision_date: null
+    effective_date: null
+    legal_status: Current final version, published February 26, 2024. NIST continues to add profiles and guides
+      around it.
+    official_url: https://www.nist.gov/cyberframework
+    versions:
+      - label: CSF 2.0, CSWP 29
+        date: '2024-02-26'
+        change_summary: Added the Govern function and widened the audience beyond critical infrastructure.
+    details:
+      scope: Outcome statements, profiles and tiers for managing cybersecurity risk at any organization. It says
+        what to achieve and leaves the method open.
+      applicability: Any organization that chooses it. Federal agencies are directed to use the framework by executive
+        branch policy, and a state or contract may require it.
+      does_not_apply_to: State, local, tribal, school and private bodies as a legal mandate. It is voluntary for
+        non-federal bodies, there is no NIST certification, and claiming alignment does not prove security or compliance
+        with any law.
+      relevant_controls:
+        - governance-roles
+        - risk-register
+        - asset-inventory
+        - after-action-improvement
+    sources:
+      - nist-csf
+      - nist-csf-2-pub
+    related:
+      - RELATED_TO regulation:nist-sp-800-53
+      - RELATED_TO regulation:nist-privacy-framework
+      - RELATED_TO control:governance-roles
+      - RELATED_TO control:risk-register
+      - RELATED_TO control:asset-inventory
+      - RELATED_TO control:after-action-improvement
+    last_verified: '2026-12-23'
+  - slug: nist-sp-800-53
+    name: NIST SP 800-53 Revision 5, Security and Privacy Controls
+    category: Cybersecurity guidance
+    summary: A large catalog of security and privacy controls that federal systems draw on and other organizations
+      may borrow.
+    topics:
+      - digital-services
+      - privacy
+    issuing_authority: National Institute of Standards and Technology
+    jurisdiction: Federal (voluntary for others)
+    doc_type: guidance
+    publication_date: null
+    revision_date: '2025-08-27'
+    effective_date: null
+    legal_status: Current. Revision 5 was published in September 2020 with updates as of December 10, 2020. NIST
+      issued minor Release 5.2.0 on August 27, 2025, which added three controls or enhancements and revised others.
+    official_url: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+    versions:
+      - label: Revision 5 (September 2020)
+        date: null
+        change_summary: Integrated privacy controls into one catalog.
+      - label: Release 5.2.0
+        date: '2025-08-27'
+        change_summary: Minor release with new items SA-15(13), SA-24 and SI-02(07).
+    details:
+      scope: Controls for access, audit, contingency planning, incident response, physical protection, privacy,
+        supply chain and more, designed to be selected and tailored.
+      applicability: Federal information systems, through FISMA and mandatory federal standards, and contractors
+        running systems for agencies.
+      does_not_apply_to: State and local systems by default, and national security systems, which have their own
+        policy. Adopting the catalog elsewhere is a choice unless a contract, grant or state rule requires it. It
+        is not meant to be applied control by control without tailoring.
+      relevant_controls:
+        - least-privilege
+        - secure-configuration
+        - audit-logging
+        - integrity-monitoring
+        - privacy-impact-assessment
+    sources:
+      - nist-800-53
+    related:
+      - RELATED_TO regulation:fisma-2014
+      - RELATED_TO control:least-privilege
+      - RELATED_TO control:secure-configuration
+      - RELATED_TO control:audit-logging
+      - RELATED_TO control:integrity-monitoring
+      - RELATED_TO control:privacy-impact-assessment
+    last_verified: '2026-12-23'
+  - slug: nist-sp-800-63
+    name: NIST SP 800-63-4, Digital Identity Guidelines
+    category: Cybersecurity guidance
+    summary: Guidance on proving who someone is online, how they sign in, and how identity is shared between systems.
+    topics:
+      - identity
+      - accessibility
+      - digital-services
+    issuing_authority: National Institute of Standards and Technology
+    jurisdiction: Federal (voluntary for others)
+    doc_type: guidance
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: Current. Revision 4 was published in July 2025 and supersedes SP 800-63-3. The NIST page gives
+      the month only, so the date field is blank.
+    official_url: https://csrc.nist.gov/pubs/sp/800/63/4/final
+    versions:
+      - label: Revision 4 (July 2025)
+        date: null
+        change_summary: Replaced SP 800-63-3 with updated proofing, authentication and federation guidance.
+    details:
+      scope: Identity proofing, authentication, federation, and risk-based choice of assurance levels, for employees,
+        contractors and members of the public using government systems over networks.
+      applicability: Federal agencies implementing digital identity services. Others may adopt it.
+      does_not_apply_to: State and local services as a legal mandate, purely in-person identity checks as such,
+        and national security systems. It does not decide who is eligible for a benefit, and it does not justify
+        collecting more identity data than a service needs.
+      relevant_controls:
+        - identity-lifecycle
+        - phishing-resistant-mfa
+        - accessible-authentication
+        - data-minimization
+    sources:
+      - nist-800-63
+    related:
+      - RELATED_TO tech:identity-service
+      - RELATED_TO control:identity-lifecycle
+      - RELATED_TO control:phishing-resistant-mfa
+      - RELATED_TO control:accessible-authentication
+      - RELATED_TO control:data-minimization
+    last_verified: '2026-12-23'
+  - slug: nist-sp-800-34
+    name: NIST SP 800-34 Revision 1, Contingency Planning Guide
+    category: Cybersecurity guidance
+    summary: A guide to planning how an information system will be recovered after a disruption, with templates
+      for business impact analysis.
+    topics:
+      - continuity
+      - digital-services
+    issuing_authority: National Institute of Standards and Technology
+    jurisdiction: Federal (voluntary for others)
+    doc_type: guidance
+    publication_date: null
+    revision_date: '2010-11-11'
+    effective_date: null
+    legal_status: 'Current final version, but old: published May 2010 and updated November 11, 2010. Its planning
+      method is still used, while its technology examples predate much cloud practice.'
+    official_url: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+    versions:
+      - label: Revision 1 with errata
+        date: '2010-11-11'
+        change_summary: Updated release of the May 2010 guide.
+    details:
+      scope: Seven-step contingency planning, including policy, business impact analysis, preventive controls, recovery
+        strategies, the plan, testing and maintenance.
+      applicability: Written for federal information systems and useful to any organization that wants a recovery
+        planning method.
+      does_not_apply_to: State, local, tribal and private bodies as a mandate. It covers information systems and
+        does not replace an organization-wide continuity plan or building emergency plan.
+      relevant_controls:
+        - business-impact-analysis
+        - recovery-testing
+        - prioritized-restoration
+        - offline-backups
+    sources:
+      - nist-800-34
+    related:
+      - RELATED_TO regulation:fcd-1
+      - RELATED_TO control:business-impact-analysis
+      - RELATED_TO control:recovery-testing
+      - RELATED_TO control:prioritized-restoration
+      - RELATED_TO control:offline-backups
+    last_verified: '2026-12-23'
+  - slug: nist-sp-800-61
+    name: NIST SP 800-61 Revision 3, Incident Response Recommendations
+    category: Cybersecurity guidance
+    summary: Recommendations for building incident response into everyday risk management, organized around CSF
+      2.0.
+    topics:
+      - digital-services
+      - continuity
+    issuing_authority: National Institute of Standards and Technology
+    jurisdiction: Federal (voluntary for others)
+    doc_type: guidance
+    publication_date: '2025-04-03'
+    revision_date: null
+    effective_date: null
+    legal_status: Current. Revision 3 was finalized on April 3, 2025 and supersedes Revision 2. It is a CSF 2.0
+      community profile and no longer a step-by-step handling manual.
+    official_url: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+    versions:
+      - label: Revision 3
+        date: '2025-04-03'
+        change_summary: Recast incident response guidance as a CSF 2.0 community profile.
+    details:
+      scope: Preparation, detection, response, recovery and improvement for cybersecurity incidents.
+      applicability: Any organization, and federal agencies alongside OMB and CISA incident reporting directions.
+      does_not_apply_to: Non-federal bodies as a legal mandate. It does not set breach notification deadlines, which
+        come from statutes, contracts and state law, and it is not a plan for physical emergencies.
+      relevant_controls:
+        - incident-response-plan
+        - anomaly-monitoring
+        - after-action-improvement
+        - breach-notification-process
+    sources:
+      - nist-800-61
+    related:
+      - PART_OF regulation:nist-csf-2
+      - RELATED_TO control:incident-response-plan
+      - RELATED_TO control:anomaly-monitoring
+      - RELATED_TO control:after-action-improvement
+      - RELATED_TO control:breach-notification-process
+    last_verified: '2026-12-23'
+  - slug: nist-sp-800-82
+    name: NIST SP 800-82 Revision 3, Guide to Operational Technology Security
+    category: Cybersecurity guidance
+    summary: Guidance on securing systems that monitor or control physical equipment, including building automation
+      and physical access systems.
+    topics:
+      - building-technology
+      - energy
+    issuing_authority: National Institute of Standards and Technology
+    jurisdiction: Federal (voluntary for others)
+    doc_type: guidance
+    publication_date: '2023-09-28'
+    revision_date: null
+    effective_date: null
+    legal_status: Revision 3, published September 28, 2023, is the current final version. NIST released a draft
+      Revision 4 in 2026 with comments due November 30, 2026; the draft adds more on building automation and is
+      not final.
+    official_url: https://csrc.nist.gov/pubs/sp/800/82/r3/final
+    versions:
+      - label: Revision 3
+        date: '2023-09-28'
+        change_summary: Widened scope from industrial control systems to operational technology.
+      - label: Revision 4 draft (not final)
+        date: null
+        change_summary: Restructured around CSF 2.0 and expanded sector coverage, including building automation
+          and control.
+    details:
+      scope: Risk management, architecture and safeguards for operational technology, with attention to safety,
+        reliability and performance needs that differ from office IT.
+      applicability: Voluntary for most owners. Federal agencies use it with FISMA and related federal standards.
+      does_not_apply_to: State, local, school and private building owners as a mandate. It is not a fire, elevator
+        or life safety code, and it does not replace the manufacturer's safety instructions.
+      relevant_controls:
+        - building-network-separation
+        - building-technology-maintenance
+        - asset-inventory
+        - life-safety-maintenance
+    sources:
+      - nist-800-82
+      - nist-800-82r4-draft
+    related:
+      - RELATED_TO tech:building-automation
+      - RELATED_TO control:building-network-separation
+      - RELATED_TO control:building-technology-maintenance
+      - RELATED_TO control:asset-inventory
+      - RELATED_TO control:life-safety-maintenance
+    last_verified: '2026-12-23'
+  - slug: nist-sp-800-161
+    name: NIST SP 800-161 Revision 1, Cybersecurity Supply Chain Risk Management
+    category: Cybersecurity guidance
+    summary: Guidance on finding and reducing cybersecurity risk that comes from suppliers, products and services.
+    topics:
+      - procurement
+      - cloud
+    issuing_authority: National Institute of Standards and Technology
+    jurisdiction: Federal (voluntary for others)
+    doc_type: guidance
+    publication_date: null
+    revision_date: '2024-11-01'
+    effective_date: null
+    legal_status: Current. Published May 2022 with updates as of November 1, 2024. Separately, OMB M-26-05 of January
+      2026 withdrew two earlier federal software attestation memos and asked agencies to set their own risk-based
+      assurance.
+    official_url: https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final
+    versions:
+      - label: Revision 1 (May 2022)
+        date: null
+        change_summary: Rewritten guidance.
+      - label: Update 1
+        date: '2024-11-01'
+        change_summary: Included updates as of this date.
+    details:
+      scope: Strategy, policy, plans and risk assessments for suppliers at enterprise, mission and system level.
+      applicability: Federal agencies through FISMA-related practice, and any organization that wants a supplier
+        risk method.
+      does_not_apply_to: State and local purchasing as a mandate, unless their own rules adopt it. It does not certify
+        vendors or replace procurement law.
+      relevant_controls:
+        - third-party-assurance
+        - secure-procurement
+        - cloud-governance
+        - dependency-mapping
+    sources:
+      - nist-800-161
+      - omb-m-26-05
+    related:
+      - RELATED_TO regulation:far
+      - RELATED_TO role:contracting-officer
+      - RELATED_TO control:third-party-assurance
+      - RELATED_TO control:secure-procurement
+      - RELATED_TO control:cloud-governance
+      - RELATED_TO control:dependency-mapping
+    last_verified: '2026-12-23'
+  - slug: nist-privacy-framework
+    name: NIST Privacy Framework 1.1
+    category: Privacy guidance
+    summary: A voluntary tool for identifying and managing privacy risk, now aligned with Cybersecurity Framework
+      2.0.
+    topics:
+      - privacy
+      - data-governance
+    issuing_authority: National Institute of Standards and Technology
+    jurisdiction: Federal (voluntary for others)
+    doc_type: voluntary_standard
+    publication_date: '2020-01-16'
+    revision_date: '2026-12-08'
+    effective_date: null
+    legal_status: Version 1.1 was finalized in December 2026 and replaces version 1.0 of January 2020 as the current
+      version. Older references to an April 2025 draft are out of date.
+    official_url: https://www.nist.gov/privacy-framework
+    versions:
+      - label: Version 1.0
+        date: '2020-01-16'
+        change_summary: First version.
+      - label: Version 1.1
+        date: '2026-12-08'
+        change_summary: Realigned with CSF 2.0 and moved some use guidance and appendices online.
+    details:
+      scope: Core outcomes, profiles and tiers for privacy risk created by data processing, whether or not there
+        has been a security breach.
+      applicability: Any organization that chooses to use it.
+      does_not_apply_to: No one as a federal mandate by its own terms. It does not replace the Privacy Act, FERPA,
+        state privacy law or a required privacy impact assessment. Some state laws may refer to it.
+      relevant_controls:
+        - privacy-impact-assessment
+        - data-inventory-classification
+        - data-minimization
+    sources:
+      - nist-privacy
+      - nist-privacy-1-1-news
+    related:
+      - RELATED_TO regulation:nist-csf-2
+      - RELATED_TO role:privacy-officer
+      - RELATED_TO control:privacy-impact-assessment
+      - RELATED_TO control:data-inventory-classification
+      - RELATED_TO control:data-minimization
+    last_verified: '2026-12-23'
+  - slug: nist-ai-rmf
+    name: NIST AI Risk Management Framework (AI RMF 1.0)
+    category: AI guidance
+    summary: A voluntary framework for managing risks from artificial intelligence systems throughout their life.
+      A draft successor is out for comment.
+    topics:
+      - responsible-ai
+    issuing_authority: National Institute of Standards and Technology
+    jurisdiction: Federal (voluntary for others)
+    doc_type: voluntary_standard
+    publication_date: '2023-01-26'
+    revision_date: null
+    effective_date: null
+    legal_status: 'AI RMF 1.0 of January 26, 2023 is still the final version. On December 9, 2026 NIST released
+      a draft 2.0, titled the Super Intelligence Risk Management Framework, with comments open until February 8,
+      2027. For federal agencies the binding direction is OMB policy: M-25-21 and M-25-22 of April 3, 2025, where
+      M-25-21 replaced M-24-10, and M-26-04 of December 11, 2025 on large language models. OMB''s index listed all
+      three on December 23, 2026 with no replacement noted.'
+    official_url: https://www.nist.gov/itl/ai-risk-management-framework
+    versions:
+      - label: AI RMF 1.0
+        date: '2023-01-26'
+        change_summary: First version.
+      - label: Draft 2.0 (not final)
+        date: '2026-12-09'
+        change_summary: First proposed update, released for public comment.
+    details:
+      scope: Four functions, Govern, Map, Measure and Manage, applied to the design, development, use and evaluation
+        of AI.
+      applicability: Any organization, voluntarily. OMB memoranda set separate requirements for federal agencies.
+      does_not_apply_to: State and local governments, schools and companies as a mandate. OMB AI memoranda also
+        do not bind them, although state AI laws or grant terms may. The framework does not approve or certify any
+        AI product.
+      relevant_controls:
+        - responsible-ai-governance
+        - risk-register
+        - third-party-assurance
+    sources:
+      - nist-ai-rmf
+      - omb-m-25-21
+      - omb-m-26-04
+      - omb-memoranda
+    related:
+      - RELATED_TO tech:ai-assistant
+      - RELATED_TO control:responsible-ai-governance
+      - RELATED_TO control:risk-register
+      - RELATED_TO control:third-party-assurance
+    last_verified: '2026-12-23'
+  - slug: fedramp-authorization-act
+    name: FedRAMP Authorization Act
+    category: Cloud
+    summary: Puts the federal cloud security assessment program into law so agencies can reuse one assessment of
+      a cloud service.
+    topics:
+      - cloud
+      - procurement
+    issuing_authority: U.S. Congress; program run by the General Services Administration, with OMB policy
+    jurisdiction: Federal
+    doc_type: law
+    publication_date: '2022-12-23'
+    revision_date: null
+    effective_date: '2022-12-23'
+    legal_status: In force, with a sunset. The law, section 5921 of Public Law 117-263, repeals its own provisions
+      on December 23, 2027 unless Congress acts. FedRAMP's site showed 365 days remaining on December 23, 2026.
+      OMB M-24-15 of July 2024 sets current policy, and the program moved in 2026 to consolidated rules and new
+      certification classes under its 20x model.
+    official_url: https://www.fedramp.gov/
+    versions:
+      - label: Public Law 117-263, section 5921
+        date: '2022-12-23'
+        change_summary: Codified the program at 44 U.S.C. 3607 to 3616.
+      - label: OMB M-24-15
+        date: '2024-07-25'
+        change_summary: Policy that replaced the original 2011 FedRAMP memo.
+    details:
+      scope: Standardized security assessment, authorization and monitoring of cloud products and services used
+        by federal agencies.
+      applicability: Federal agencies using cloud services that hold federal information, and the cloud providers
+        that serve them.
+      does_not_apply_to: State and local governments, schools and private buyers. Some accept FedRAMP results or
+        run similar programs by choice. An authorization is not a guarantee of security, and the agency still accepts
+        the risk for its own use.
+      relevant_controls:
+        - cloud-governance
+        - third-party-assurance
+        - secure-configuration
+    sources:
+      - fedramp
+      - lii-44usc3608
+      - omb-m-24-15
+    related:
+      - RELATED_TO tech:cloud-hosting
+      - RELATED_TO regulation:fisma-2014
+      - RELATED_TO control:cloud-governance
+      - RELATED_TO control:third-party-assurance
+      - RELATED_TO control:secure-configuration
+    last_verified: '2026-12-23'
+  - slug: federal-property-act
+    name: Federal Property and Administrative Services Act and later property laws
+    category: Real property
+    summary: The base law for how the federal government obtains, uses and disposes of property, now in title 40
+      of the U.S. Code.
+    topics:
+      - ownership
+      - operations
+      - maintenance
+    issuing_authority: U.S. Congress; General Services Administration regulations
+    jurisdiction: Federal
+    doc_type: law
+    publication_date: '1949-06-30'
+    revision_date: '2002-08-21'
+    effective_date: null
+    legal_status: In force as codified and amended. The 1949 act was restated in title 40 in 2002. Later laws added
+      duties, including the USE IT Act, for which OMB issued M-25-25 in April 2025 on measuring building use.
+    official_url: https://www.govinfo.gov/content/pkg/USCODE-2023-title40/html/USCODE-2023-title40-subtitleI-chap5-subchapII-sec524.htm
+    versions:
+      - label: Original act, chapter 288
+        date: '1949-06-30'
+        change_summary: Created the General Services Administration framework for property and services.
+      - label: Recodification, Public Law 107-217
+        date: '2002-08-21'
+        change_summary: Restated the law as title 40.
+    details:
+      scope: Acquisition, use, transfer and disposal of federal property. Under 40 U.S.C. 524 agencies survey property,
+        report excess, and reduce underutilized space.
+      applicability: Federal executive agencies, with exceptions for certain agencies and property types.
+      does_not_apply_to: State, county, city, school district and tribal property, which follow their own statutes,
+        charters and codes. Buying or receiving surplus federal property can carry conditions.
+      relevant_controls:
+        - asset-inventory
+        - facility-condition-assessment
+        - secure-disposal
+    sources:
+      - govinfo-40usc524
+      - lii-40usc101
+      - omb-m-25-25
+    related:
+      - RELATED_TO role:property-manager
+      - RELATED_TO archetype:government-office-building
+      - RELATED_TO control:asset-inventory
+      - RELATED_TO control:facility-condition-assessment
+      - RELATED_TO control:secure-disposal
+    last_verified: '2026-12-23'
+  - slug: state-public-records-laws
+    name: State public records laws (general entry)
+    category: Transparency and records
+    summary: Every state sets its own rules for access to state and local government records. They differ in who
+      may ask, how fast an agency must answer, what is exempt and what it costs.
+    topics:
+      - records
+      - jurisdictions
+    issuing_authority: Each state legislature, interpreted by state courts and often an attorney general or open
+      records office
+    jurisdiction: State and local
+    doc_type: law
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: Varies by state and changes often. This is a general explanation and not a summary of any one
+      state's law. Look up the current statute and the state's official guidance before acting.
+    official_url: https://legislature.vermont.gov/Documents/2026/Workgroups/House%20Government%20Operations/National%20Conference%20of%20State%20Legislators/W~William%20Clark~State%20Public%20Records%20Law~1-8-2026.pdf
+    versions:
+      - label: No single version
+        date: null
+        change_summary: Fifty separate bodies of law, amended on their own schedules.
+    details:
+      scope: Common elements are a definition of public body and public record, exemptions, a process and time standard,
+        fees and waivers, and a remedy. According to a January 2026 National Conference of State Legislatures presentation,
+        some states set no response deadline, some require only timely action, and some give a specific period.
+        Penalties and ombudsman options also differ.
+      applicability: State agencies and, in general, local governments such as counties, cities and school districts,
+        as each state's definitions provide. Legislatures and courts are often treated differently.
+      does_not_apply_to: Federal agencies, which follow the federal FOIA. One state's deadlines, exemptions or fee
+        rules never carry over to another state. Tribal governments follow tribal law. Some states limit requests
+        to their own residents.
+      relevant_controls:
+        - records-retention-scheduling
+        - service-inventory-ownership
+        - policy-lifecycle
+    sources:
+      - ncsl-public-records-2026
+      - wyo-public-records-survey
+    related:
+      - AUTHORIZES program:public-records-program
+      - SUPPORTS service:public-records-request
+      - RELATED_TO regulation:foia
+      - RELATED_TO control:records-retention-scheduling
+      - RELATED_TO control:service-inventory-ownership
+      - RELATED_TO control:policy-lifecycle
+    last_verified: '2026-12-23'
+  - slug: plain-writing-act
+    name: Plain Writing Act of 2010
+    category: Digital government
+    summary: Requires federal agencies to write public documents about benefits, services and requirements in language
+      the public can understand and use.
+    topics:
+      - accessibility
+      - service-performance
+    issuing_authority: U.S. Congress; OMB guidance
+    jurisdiction: Federal
+    doc_type: law
+    publication_date: '2010-10-13'
+    revision_date: null
+    effective_date: null
+    legal_status: In force. Set out as a note to 5 U.S.C. 301. Agencies had to use plain writing in new or substantially
+      revised covered documents within one year of enactment. PlainLanguage.gov material has moved into guides on
+      Digital.gov.
+    official_url: https://www.govinfo.gov/content/pkg/PLAW-111publ274/html/PLAW-111publ274.htm
+    versions:
+      - label: Public Law 111-274
+        date: '2010-10-13'
+        change_summary: Set plain writing, training and reporting duties.
+    details:
+      scope: Letters, publications, forms, notices and instructions needed to get a federal benefit or service,
+        that explain one, or that tell the public how to comply.
+      applicability: Federal executive agencies.
+      does_not_apply_to: Federal regulations, which the act expressly excludes from covered documents, and state
+        and local governments, though some have their own plain language rules. The act does not create a right
+        to sue.
+      relevant_controls:
+        - accessible-content-publishing
+        - staff-training
+        - public-communications-plan
+    sources:
+      - plaw-111-274
+      - digital-gov-plain-language
+    related:
+      - RELATED_TO regulation:idea
+      - RELATED_TO role:communications-lead
+      - RELATED_TO control:accessible-content-publishing
+      - RELATED_TO control:staff-training
+      - RELATED_TO control:public-communications-plan
+    last_verified: '2026-12-23'
+  - slug: idea
+    name: 21st Century Integrated Digital Experience Act (21st Century IDEA)
+    category: Digital government
+    summary: Sets modernization standards for federal public websites and digital services, including accessibility,
+      security, mobile use and digital forms. It is not the special education law with the same initials.
+    topics:
+      - digital-services
+      - accessibility
+      - service-performance
+    issuing_authority: U.S. Congress; OMB policy
+    jurisdiction: Federal
+    doc_type: law
+    publication_date: '2018-12-20'
+    revision_date: null
+    effective_date: null
+    legal_status: In force. Set out as a note to 44 U.S.C. 3501. Requirements for new or redesigned sites applied
+      from 180 days after enactment.
+    official_url: https://www.govinfo.gov/content/pkg/PLAW-115publ336/html/PLAW-115publ336.htm
+    versions:
+      - label: Public Law 115-336
+        date: '2018-12-20'
+        change_summary: Set website, digital form and electronic signature duties.
+    details:
+      scope: New and redesigned public websites and digital services, digital versions of paper forms, electronic
+        signatures, and customer experience.
+      applicability: Federal executive agencies.
+      does_not_apply_to: State, local, tribal and school websites, which follow ADA Title II and their own policy.
+        It should not be confused with the Individuals with Disabilities Education Act, which is about special education
+        and is also called IDEA. Digital options do not remove the need for in-person, phone and mail access.
+      relevant_controls:
+        - accessible-content-publishing
+        - service-inventory-ownership
+        - secure-configuration
+    sources:
+      - plaw-115-336
+    related:
+      - RELATED_TO regulation:section-508
+      - SUPPORTS channel:online-portal
+      - RELATED_TO control:accessible-content-publishing
+      - RELATED_TO control:service-inventory-ownership
+      - RELATED_TO control:secure-configuration
+    last_verified: '2026-12-23'

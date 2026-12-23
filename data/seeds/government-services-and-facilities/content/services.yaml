@@ -1,0 +1,2682 @@
+table: services
+sources:
+  - slug: fna-nslp
+    name: National School Lunch Program
+    publisher: USDA Food and Nutrition Administration
+    url: https://www.fna.usda.gov/nslp
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: URL resolved on 2026-12-23.
+  - slug: cdc-w2w
+    name: Where to Write for Vital Records
+    publisher: CDC National Center for Health Statistics
+    url: https://www.cdc.gov/nchs/w2w/index.htm
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: Page opened on 2026-12-23; the site can refuse automated checks (HTTP 403).
+  - slug: doj-lep
+    name: Limited English Proficiency
+    publisher: U.S. Department of Justice, Civil Rights Division
+    url: https://www.justice.gov/crt/limited-english-proficiency
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: URL resolved on 2026-12-23.
+  - slug: nara-research
+    name: Research Our Records
+    publisher: National Archives and Records Administration
+    url: https://www.archives.gov/research
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: URL resolved on 2026-12-23.
+  - slug: sam-gov
+    name: SAM.gov
+    publisher: U.S. General Services Administration
+    url: https://sam.gov/
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: URL resolved on 2026-12-23.
+  - slug: uscourts-jury
+    name: Jury Service
+    publisher: Administrative Office of the U.S. Courts
+    url: https://www.uscourts.gov/court-programs/jury-service
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: URL resolved on 2026-12-23.
+  - slug: grants-gov
+    name: Grants.gov
+    publisher: U.S. Department of Health and Human Services
+    url: https://www.grants.gov/
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: URL resolved on 2026-12-23.
+  - slug: eac-register
+    name: Register And Vote in Your State
+    publisher: U.S. Election Assistance Commission
+    url: https://www.eac.gov/voters/register-and-vote-in-your-state
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: URL resolved on 2026-12-23.
+  - slug: data-gov
+    name: Data.gov
+    publisher: U.S. General Services Administration
+    url: https://data.gov/
+    license: U.S. Government work, public domain (17 U.S.C. 105) unless marked otherwise
+    access_method: web
+    notes: URL resolved on 2026-12-23.
+items:
+  - slug: public-records-request
+    name: Public records request
+    category: Information and records
+    summary: A person asks a government body for existing records, and staff search, review and release what the
+      governing law allows.
+    topics:
+      - records
+      - privacy
+      - digital-services
+    details:
+      definition: Intake, search, review and release of existing agency records. It is a legal process with an outcome
+        letter, not a general question-and-answer service.
+      responsible_roles:
+        - Records officer or designated request coordinator
+        - Program staff who know where records are held
+        - Reviewer who applies exemptions
+        - Appeals official separate from the first reviewer
+      served_population: Generally any person, including journalists, businesses and researchers; some state laws
+        set their own requester rules.
+      lifecycle:
+        - Receive and log the request
+        - Clarify scope and fee terms
+        - Search and collect records
+        - Review and redact
+        - Release or deny in writing
+        - Handle any appeal
+      inputs:
+        - Description of the records sought
+        - Delivery format and contact details
+        - Searchable files with known custodians
+      outputs:
+        - Released records
+        - Written explanation of withholdings
+        - Request log entry
+      funding:
+        - Usually the agency's operating budget
+        - Limited fees where the governing law permits them
+      ownership_and_operation: The body holding the records normally answers for them, even if a vendor hosts the
+        request portal.
+      channels:
+        - Online portal
+        - Mail
+        - Counter help with writing a request
+      accommodations:
+        - Assistance framing a request by phone
+        - Records in an accessible format where required
+      privacy_responsibilities: Collect only what is needed to respond, and review third-party personal details
+        before release. The request log is itself a record.
+      common_measures:
+        - Median days to final response
+        - Backlog at period end
+        - Share of appeals changing the result
+      continuity_options:
+        - Accept requests by mail or phone if the portal fails
+        - Search from repository copies
+        - Publish a notice about delays
+      limitations: The federal FOIA covers federal executive branch agencies. State and local requests follow state
+        law, and Tribal nations set their own rules.
+    layers:
+      people:
+        - Requesters, coordinators and reviewers
+        - Appeals official
+      process:
+        - Log, search, review, release
+        - Separate appeal step
+      information:
+        - Request log
+        - Responsive records and redactions
+      technology:
+        - Request portal
+        - Records repository and redaction tool
+      building:
+        - Counter for in-person help
+        - Storage for paper files
+      governance:
+        - Governing records law stays the same
+        - Response duty follows the agency, not the address
+    sources:
+      - foia-gov
+      - nara-records
+    related:
+      - SUBJECT_TO regulation:foia
+      - SUBJECT_TO regulation:state-public-records-laws
+      - MITIGATED_BY control:data-inventory-classification
+      - USES_CHANNEL channel:online-portal
+      - RECORDS recordclass:request-log
+      - OCCUPIES_TYPE archetype:records-center
+    last_verified: null
+  - slug: accessible-document-request
+    name: Accessible document request
+    category: Information and records
+    summary: A person asks for a government document in a form they can use, such as tagged PDF, large print, braille
+      or audio.
+    topics:
+      - accessibility
+      - digital-services
+      - records
+    details:
+      definition: Conversion or replacement of a specific document so that a person with a disability can read it.
+        The better long-term fix is publishing it accessibly in the first place.
+      responsible_roles:
+        - Accessibility coordinator
+        - Content owner who confirms accuracy
+        - Remediation specialist or braille and audio vendor
+      served_population: People with disabilities, and companions who need the document to communicate effectively.
+      lifecycle:
+        - Identify the document and the format needed
+        - Agree on a delivery date
+        - Convert and check with assistive technology
+        - Deliver
+        - Repair the published original
+      inputs:
+        - Document title or link
+        - Preferred format
+        - Deadline that affects the requester, such as a hearing
+      outputs:
+        - Usable copy with equivalent content
+        - Corrected web version
+        - Entry in the remediation queue
+      funding:
+        - Communications or program budget
+        - Central accessibility fund in larger organizations
+      ownership_and_operation: The program that issued the document stays responsible for its meaning; a contractor
+        may do the conversion.
+      channels:
+        - Accessibility contact form
+        - Telephone or relay call
+        - Request at the counter that supplied the document
+      accommodations:
+        - Several formats offered rather than one default
+        - No medical proof demanded for a routine format change
+      privacy_responsibilities: Record the format requested, not a diagnosis. Sensitive letters need the same protection
+        at the conversion vendor.
+      common_measures:
+        - Days from request to usable copy
+        - Repeat requests for the same document
+        - Share of new publications passing review
+      continuity_options:
+        - Read the document aloud by appointment
+        - Keep a second braille supplier
+        - Send plain text while layout work continues
+      limitations: Automated checkers miss many barriers. Section 508 applies to federal agencies, while state and
+        local bodies look to the ADA and their own law.
+    layers:
+      people:
+        - Reader with a disability
+        - Accessibility coordinator
+      process:
+        - Convert, check, deliver
+        - Fix the original
+      information:
+        - Equivalent text and descriptions
+        - Format preference
+      technology:
+        - Authoring and remediation tools
+        - Assistive technology for testing
+      building:
+        - Accessible pickup point
+        - Quiet place for reading aloud
+      governance:
+        - Effective communication duty stays
+        - Content owner remains accountable
+    sources:
+      - section508
+      - ada-gov
+    related:
+      - SUBJECT_TO regulation:section-508
+      - SUBJECT_TO regulation:ada-title-ii-web-rule
+      - MITIGATED_BY control:accessible-content-publishing
+      - USES_CHANNEL channel:accessible-format
+      - RELATED_TO service:disability-accommodation-request
+    last_verified: null
+  - slug: archives-research-request
+    name: Archives research request
+    category: Information and records
+    summary: Researchers ask archivists to locate, prepare and provide access to records kept for their lasting
+      value.
+    topics:
+      - records
+      - heritage
+      - data-governance
+    details:
+      definition: Reference help and supervised access to permanent holdings. Unlike a records request, most material
+        here has already been transferred, described and opened.
+      responsible_roles:
+        - Reference archivist
+        - Reading room attendant
+        - Conservator for fragile items
+        - Access reviewer for restricted series
+      served_population: Genealogists, historians, students, claimants proving a past event and government staff.
+      lifecycle:
+        - Discuss the research question
+        - Check finding aids
+        - Screen restrictions
+        - Retrieve and issue items
+        - Supervise use
+        - Return and check condition
+      inputs:
+        - Names, dates or series identifiers
+        - Researcher registration
+        - Copy order
+      outputs:
+        - Supervised consultation
+        - Reproductions or certified copies
+        - Improved catalog notes
+      funding:
+        - Archives appropriation
+        - Copying fees
+        - Gifts or preservation grants
+      ownership_and_operation: The archives has custody. Legal ownership or donor restrictions may sit elsewhere,
+        and storage may be leased.
+      channels:
+        - Reading room visit
+        - Mail inquiry
+        - Digitized catalog
+      accommodations:
+        - Adjustable desks and magnification
+        - Digital surrogates for people who cannot travel
+        - Transcription help for hard-to-read script
+      privacy_responsibilities: Some older files still name living people, so restrictions expire by date or review
+        rather than by age alone.
+      common_measures:
+        - Inquiries answered on time
+        - Items retrieved in stated time
+        - Share of holdings described online
+      continuity_options:
+        - Serve digitized copies during closure
+        - Postpone fragile-item visits
+        - Pair with another repository for reference help
+      limitations: Not everything is digitized, and absence from a catalog does not prove that a record never existed.
+    layers:
+      people:
+        - Researchers
+        - Reference archivists and conservators
+      process:
+        - Register, retrieve, supervise, return
+        - Restriction screening
+      information:
+        - Finding aids
+        - Permanent holdings
+      technology:
+        - Catalog and digital copies
+        - Climate monitoring
+      building:
+        - Reading room
+        - Environmentally controlled stacks
+      governance:
+        - Custody and access terms persist
+        - Donor restrictions move with holdings
+    sources:
+      - nara-research
+      - nara-records
+    related:
+      - RELATED_TO regulation:federal-records-act
+      - OCCUPIES_TYPE archetype:archives-repository
+      - RECORDS recordclass:permanent-record
+      - MITIGATED_BY control:records-integrity-checks
+      - USES_CHANNEL channel:in-person-counter
+    last_verified: null
+  - slug: open-data-publication
+    name: Open data publication
+    category: Information and records
+    summary: A government body releases datasets in reusable formats with enough documentation for others to interpret
+      them.
+    topics:
+      - data-governance
+      - digital-services
+      - privacy
+    details:
+      definition: Planned publication of structured data for anyone to reuse. A dataset is proactive and repeatable;
+        a records release answers one requester.
+      responsible_roles:
+        - Data steward in the source program
+        - Chief data officer or open data lead
+        - Privacy reviewer
+        - Portal administrator
+      served_population: Analysts, app developers, reporters, other agencies and residents checking local facts.
+      lifecycle:
+        - Nominate a dataset
+        - Assess quality and disclosure risk
+        - Write metadata
+        - Approve and publish
+        - Refresh
+        - Correct or retire
+      inputs:
+        - Source system extract
+        - Data dictionary
+        - License statement and update schedule
+      outputs:
+        - Machine-readable file or API
+        - Metadata record
+        - Change history
+      funding:
+        - Information technology budget
+        - Staff time in source programs, which is often uncounted
+      ownership_and_operation: The source program owns meaning and corrections. The portal may be a shared or commercial
+        platform.
+      channels:
+        - Data portal
+        - API
+        - Contact address for error reports
+      accommodations:
+        - Charts paired with tables
+        - Plain-language column descriptions
+        - Files that open without paid software
+      privacy_responsibilities: Removing names is not enough. Small counts and joined fields can re-identify people,
+        so aggregate or suppress before release.
+      common_measures:
+        - Datasets refreshed on schedule
+        - Error reports resolved
+        - Share with complete metadata
+      continuity_options:
+        - Keep static downloads if the API stops
+        - Mirror files with checksums
+        - Post the last reliable update date
+      limitations: Download totals show traffic, not benefit. Published figures inherit every gap in the system
+        that produced them.
+    layers:
+      people:
+        - Data stewards
+        - Privacy reviewers and reusers
+      process:
+        - Nominate, assess, publish, refresh
+        - Correction loop
+      information:
+        - Dataset, dictionary, license
+        - Version history
+      technology:
+        - Portal and API
+        - Checksum tools
+      building:
+        - Mostly no public building
+        - Hosted in a data center
+      governance:
+        - License and stewardship persist
+        - Disclosure review applies wherever hosted
+    sources:
+      - data-gov
+      - digital-gov
+    related:
+      - RELATED_TO regulation:evidence-act
+      - MITIGATED_BY control:data-inventory-classification
+      - MITIGATED_BY control:privacy-impact-assessment
+      - USES_CHANNEL channel:online-portal
+      - RELATED_TO service:public-records-request
+    last_verified: null
+  - slug: public-meeting-notice
+    name: Public meeting notice
+    category: Information and records
+    summary: Clerks announce when, where and how an official body will meet, then post the agenda and minutes.
+    topics:
+      - institutions
+      - accessibility
+      - records
+    details:
+      definition: Timely notice of a meeting plus the documents that let people follow it. The meeting makes decisions;
+        the notice makes attendance possible.
+      responsible_roles:
+        - Clerk or board secretary
+        - Presiding officer who approves the agenda
+        - Web editor
+        - Accessibility and interpreter coordinator
+      served_population: Residents, applicants with an item on the agenda, reporters and neighboring governments.
+      lifecycle:
+        - Collect agenda items
+        - Check the notice deadline
+        - Post in required places
+        - Host and record
+        - Approve minutes
+        - File the packet
+      inputs:
+        - Agenda items and staff reports
+        - Location and remote-access details
+        - Interpreter requests
+      outputs:
+        - Public notice
+        - Agenda packet
+        - Approved minutes
+      funding:
+        - Clerk's office general funds
+        - Publication charges where a newspaper notice is required
+      ownership_and_operation: The body that meets owns the notice, even when it borrows a school gym or library
+        room.
+      channels:
+        - Website
+        - Physical posting board
+        - Email list or mailed notice
+      accommodations:
+        - Captioning or interpreters on request
+        - Tagged agenda packets
+        - Step-free route to the room
+      privacy_responsibilities: Do not require unnecessary personal details from people who only want to watch;
+        comments may become public records.
+      common_measures:
+        - Notices posted by deadline
+        - Days until minutes are available
+        - Accommodation requests met
+      continuity_options:
+        - Alternate room announced early
+        - Telephone dial-in when streaming fails
+        - Reschedule with fresh notice
+      limitations: Open-meeting rules vary by state and by body, and a website post alone may not satisfy them.
+    layers:
+      people:
+        - Clerk and presiding officer
+        - Attendees and interpreters
+      process:
+        - Collect, post, host, approve minutes
+        - Deadline check
+      information:
+        - Agenda packet
+        - Minutes and recordings
+      technology:
+        - Website and streaming
+        - Captioning service
+      building:
+        - Meeting chamber or borrowed room
+        - Posting board
+      governance:
+        - Notice deadline applies at any venue
+        - Clerk keeps the official record
+    sources:
+      - applied-insight-editorial
+      - ada-gov
+    related:
+      - OCCUPIES_TYPE archetype:city-hall-meeting-chamber
+      - SUBJECT_TO regulation:ada-title-ii
+      - RELATED_TO regulation:plain-writing-act
+      - RECORDS recordclass:permanent-record
+      - MITIGATED_BY control:accessible-content-publishing
+    last_verified: null
+  - slug: business-license
+    name: Business license or registration
+    category: Licensing and permits
+    summary: A local or state office registers a business activity, collects any fee and issues proof that it may
+      operate.
+    topics:
+      - digital-services
+      - finance
+      - institutions
+    details:
+      definition: Permission or registration tied to a business activity and place. It differs from forming a company
+        and from an individual's professional credential.
+      responsible_roles:
+        - Licensing clerk
+        - Zoning, health or fire reviewer when the activity calls for one
+        - Revenue officer
+        - Hearing official for denials
+      served_population: Owners opening, moving, renewing or closing a business, including home-based and mobile
+        vendors.
+      lifecycle:
+        - Classify the activity
+        - Apply
+        - Route to reviewing offices
+        - Collect the fee
+        - Issue
+        - Renew or close
+      inputs:
+        - Legal and trade names
+        - Activity type and address
+        - Approvals from other offices
+      outputs:
+        - License or registration number
+        - Public register entry
+        - Renewal reminder
+      funding:
+        - License fees, sometimes deposited in the general fund
+        - General appropriations
+      ownership_and_operation: The city, county or state office administers it; a shared one-stop portal may be
+        run by a different agency.
+      channels:
+        - Portal
+        - Counter appointment
+        - Mailed renewal
+      accommodations:
+        - Checklists in plain language
+        - Interpreter help for applicants
+        - Paper route for people without online accounts
+      privacy_responsibilities: Separate public register fields from tax identifiers and home contact details.
+      common_measures:
+        - Days to decision for complete files
+        - Applications returned as incomplete
+        - Renewals lapsed because of missed notices
+      continuity_options:
+        - Extend expiry dates during an outage
+        - Take paper forms
+        - Verify licenses from a daily exported list
+      limitations: A license is not proof of quality or of compliance with every other requirement, and not all
+        places require one.
+    layers:
+      people:
+        - Owners
+        - Licensing clerks and reviewers
+      process:
+        - Classify, route, decide, renew
+        - Close out
+      information:
+        - Activity code and address
+        - Public register
+      technology:
+        - Licensing case system
+        - Payment link
+      building:
+        - Licensing counter
+        - Back-office review desks
+      governance:
+        - Licensing power stays with jurisdiction
+        - Appeal route is unchanged
+    sources:
+      - applied-insight-editorial
+    related:
+      - OCCUPIES_TYPE archetype:public-service-counter
+      - USES_CHANNEL channel:online-portal
+      - MITIGATED_BY control:approval-separation
+      - SUPPORTS account:own-source-revenue
+      - RELATED_TO service:building-permit
+    last_verified: null
+  - slug: professional-license
+    name: Professional or occupational license
+    category: Licensing and permits
+    summary: A board verifies an individual's qualifications and authorizes them to practice a regulated occupation.
+    topics:
+      - workforce
+      - institutions
+      - identity
+    details:
+      definition: An individual credential backed by education, examination or experience, together with renewal
+        and discipline. It attaches to a person rather than a storefront.
+      responsible_roles:
+        - Licensing board
+        - Credential evaluator
+        - Complaint investigator
+        - Independent hearing officer
+      served_population: Applicants in regulated occupations, employers checking status and members of the public
+        choosing a practitioner.
+      lifecycle:
+        - Confirm eligibility
+        - Verify education and examination
+        - Decide
+        - List on the register
+        - Renew with continuing education
+        - Review complaints
+      inputs:
+        - Transcripts or training proof
+        - Examination result
+        - Background information where law requires it
+      outputs:
+        - Credential
+        - Public status lookup
+        - Board order after a disciplinary case
+      funding:
+        - Applicant and renewal fees
+        - Examination charges paid to a testing provider
+      ownership_and_operation: Usually a state board, sometimes supported by an umbrella department; private bodies
+        may write or deliver the examination.
+      channels:
+        - Applicant portal
+        - Public lookup page
+        - Mail for sealed transcripts
+      accommodations:
+        - Testing accommodations
+        - Clear route for applicants trained abroad
+        - Accessible lookup results
+      privacy_responsibilities: Limit access to background checks and health information, and publish only the status
+        fields that law makes public.
+      common_measures:
+        - Days from complete file to decision
+        - Lookup accuracy
+        - Age of open complaints
+      continuity_options:
+        - Extend renewals
+        - Confirm status by telephone from a protected list
+        - Reschedule examinations at another site
+      limitations: Requirements and reciprocity differ by state. A certificate from a private association is not
+        necessarily a license.
+    layers:
+      people:
+        - Applicants and board members
+        - Evaluators and investigators
+      process:
+        - Verify, decide, renew, discipline
+        - Complaint review
+      information:
+        - Transcripts and exam results
+        - Public status fields
+      technology:
+        - Credential database
+        - Lookup page
+      building:
+        - Board office
+        - Contracted test center
+      governance:
+        - Board authority stays in statute
+        - Due process follows the case
+    sources:
+      - applied-insight-editorial
+    related:
+      - MITIGATED_BY control:identity-lifecycle
+      - MITIGATED_BY control:data-minimization
+      - USES_CHANNEL channel:online-portal
+      - OCCUPIES_TYPE archetype:government-office-building
+      - RELATED_TO service:business-license
+    last_verified: null
+  - slug: building-permit
+    name: Building permit
+    category: Licensing and permits
+    summary: Officials review construction plans, authorize work and inspect it against adopted codes.
+    topics:
+      - maintenance
+      - operations
+      - digital-services
+    details:
+      definition: Authorization for specified construction, followed by inspections and closeout. Land-use approval
+        is often a separate decision made earlier.
+      responsible_roles:
+        - Permit technician
+        - Plans examiner
+        - Field inspector
+        - Building official who signs the final decision
+      served_population: Property owners, contractors, designers and neighbors affected by construction.
+      lifecycle:
+        - Pre-check the scope
+        - Submit plans
+        - Review and correct
+        - Issue
+        - Inspect at stages
+        - Close with final approval
+      inputs:
+        - Drawings and scope
+        - Property identifier
+        - Contractor credentials where required
+      outputs:
+        - Permit card or number
+        - Inspection results
+        - Certificate of occupancy when applicable
+      funding:
+        - Permit and inspection fees
+        - General funds covering enforcement
+      ownership_and_operation: Commonly a city, county or state office. Third-party reviewers may assist but do
+        not hold the final authority.
+      channels:
+        - Plan-upload portal
+        - Permit counter
+        - Inspection scheduling by phone
+      accommodations:
+        - Drop-in help for homeowners
+        - Accessible plan viewing
+        - Notices in commonly spoken languages
+      privacy_responsibilities: Plans can reveal private interiors. Limit bulk access to drawings while keeping
+        permit status available as law requires.
+      common_measures:
+        - Review cycles per application
+        - Time to first decision
+        - Inspections completed on the scheduled day
+      continuity_options:
+        - Paper field forms
+        - Mutual aid from another inspection office
+        - Priority queue for urgent safety repairs
+      limitations: A permit does not guarantee workmanship, and unpermitted work means permit totals undercount
+        construction.
+    layers:
+      people:
+        - Applicants and contractors
+        - Examiners and inspectors
+      process:
+        - Review, issue, inspect, close
+        - Correction cycle
+      information:
+        - Drawings and scope
+        - Inspection history
+      technology:
+        - Plan review software
+        - Mobile inspection app
+      building:
+        - Permit counter
+        - Work happens at the applicant's site
+      governance:
+        - Adopted code applies citywide
+        - Building official's authority stays
+    sources:
+      - applied-insight-editorial
+    related:
+      - OCCUPIES_TYPE archetype:public-service-counter
+      - MITIGATED_BY control:approval-separation
+      - MITIGATED_BY control:manual-workaround-procedures
+      - USES_CHANNEL channel:in-person-counter
+      - RELATED_TO service:special-event-permit
+    last_verified: null
+  - slug: special-event-permit
+    name: Special event permit
+    category: Licensing and permits
+    summary: An office coordinates approval for a temporary event that uses public space or needs public services.
+    topics:
+      - operations
+      - heritage
+      - physical-safety
+    details:
+      definition: Time-limited permission covering place, date, expected attendance and conditions such as cleanup.
+        One application may trigger several internal reviews.
+      responsible_roles:
+        - Event coordinator
+        - Parks or facilities manager
+        - Public works, fire and health reviewers
+        - Risk or insurance officer
+      served_population: Community groups, businesses, schools and people who live or work near the site.
+      lifecycle:
+        - Hold a date
+        - Submit the plan
+        - Coordinate reviews
+        - Set conditions
+        - Hold the event
+        - Inspect the site and settle costs
+      inputs:
+        - General site sketch
+        - Expected attendance range
+        - Insurance and vendor details when required
+      outputs:
+        - Permit with conditions
+        - Street or park notice
+        - Post-event cost and damage record
+      funding:
+        - Application and cost-recovery fees
+        - Department budgets
+        - Fee waivers set by policy
+      ownership_and_operation: The government manages the public space; the organizer runs the event and remains
+        responsible for its conduct.
+      channels:
+        - Application form
+        - Coordination meeting
+        - Email updates to neighbors
+      accommodations:
+        - Accessible routes, seating and restrooms in the plan
+        - A named contact for disability questions
+      privacy_responsibilities: Keep organizers' personal contact details out of public calendars, and restrict
+        detailed safety plans.
+      common_measures:
+        - Decisions made before the promotion date
+        - Late changes
+        - Sites restored on schedule
+      continuity_options:
+        - Backup date
+        - Severe-weather cancellation notice
+        - Shared contact list printed for the event day
+      limitations: Expression in public places raises constitutional questions that a general guide cannot settle.
+        Attendance figures are usually estimates.
+    layers:
+      people:
+        - Organizers
+        - Event coordinator and reviewers
+      process:
+        - Hold date, review, condition, close out
+        - Cost settlement
+      information:
+        - Site sketch and conditions
+        - Public calendar
+      technology:
+        - Shared review tracker
+        - Notification list
+      building:
+        - Park, plaza or street
+        - Temporary structures
+      governance:
+        - Conditions follow the event permit
+        - Content-neutral criteria stay fixed
+    sources:
+      - applied-insight-editorial
+    related:
+      - MITIGATED_BY control:public-communications-plan
+      - SUBJECT_TO regulation:ada-title-ii
+      - OCCUPIES_TYPE archetype:civic-center
+      - USES_CHANNEL channel:online-portal
+      - RELATED_TO service:facility-maintenance-request
+    last_verified: null
+  - slug: vital-records-certificate
+    name: Vital records certificate
+    category: Licensing and permits
+    summary: A state, territorial or local office issues certified copies of birth, death, marriage or divorce records.
+    topics:
+      - records
+      - identity
+      - privacy
+    details:
+      definition: Certified copies drawn from a registered event record. Registration creates the record; certification
+        confirms its contents to someone entitled to a copy.
+      responsible_roles:
+        - State or local registrar
+        - Identity and eligibility reviewer
+        - Amendments specialist
+        - Secure-paper custodian
+      served_population: People named on a record, close relatives and authorized representatives, as state or territorial
+        law defines them.
+      lifecycle:
+        - Identify the event and place
+        - Verify eligibility
+        - Search the register
+        - Print on controlled stock
+        - Deliver
+        - Record issuance
+      inputs:
+        - Name, date and place of event
+        - Identity evidence
+        - Proof of relationship when required
+      outputs:
+        - Certified copy
+        - No-record statement
+        - Issuance log
+      funding:
+        - Copy fees
+        - State or local public health appropriations
+      ownership_and_operation: State and territorial vital records offices hold the register, with some counties
+        or cities issuing copies.
+      channels:
+        - Mail
+        - Counter
+        - Online order, sometimes through an authorized vendor
+      accommodations:
+        - Alternatives for applicants who lack standard identification
+        - Large-print forms
+        - Fee help where offered
+      privacy_responsibilities: Certificates can enable identity fraud. Check entitlement, log staff lookups and
+        keep blank stock locked.
+      common_measures:
+        - Days from complete request to mailing
+        - Rejected applications by reason
+        - Unexplained stock differences
+      continuity_options:
+        - Issue from a replicated register
+        - Prioritize urgent funeral and travel needs
+        - Partner office with controlled stock
+      limitations: The federal government does not distribute these certificates. Entitlement rules and the years
+        covered vary by place.
+    layers:
+      people:
+        - Applicant and registrar
+        - Eligibility reviewer
+      process:
+        - Verify, search, certify, log
+        - Amendment process
+      information:
+        - Registered event record
+        - Issuance log
+      technology:
+        - Vital records database
+        - Secure printer
+      building:
+        - Counter with private window
+        - Locked stock room
+      governance:
+        - Register custody remains with registrar
+        - Entitlement rules do not move
+    sources:
+      - cdc-w2w
+    related:
+      - RECORDS recordclass:permanent-record
+      - MITIGATED_BY control:audit-logging
+      - MITIGATED_BY control:least-privilege
+      - USES_CHANNEL channel:mail
+      - OCCUPIES_TYPE archetype:public-service-counter
+    last_verified: 2026-12-23
+  - slug: benefits-intake
+    name: Benefits application intake
+    category: Benefits and access
+    summary: Staff help people apply for public assistance, gather evidence and pass complete cases to an eligibility
+      decision.
+    topics:
+      - service-performance
+      - privacy
+      - digital-services
+    details:
+      definition: 'The front end of a benefits program: application, screening, interview and evidence collection.
+        Intake is not the eligibility decision or the payment.'
+      responsible_roles:
+        - Intake worker
+        - Eligibility reviewer with decision authority
+        - Case-system administrator
+        - Appeals unit
+      served_population: Individuals and households seeking food, cash, health, housing or similar assistance under
+        program rules.
+      lifecycle:
+        - Explain options
+        - Record the application date
+        - Check urgent need
+        - Collect evidence
+        - Transfer for decision
+        - Send notice and appeal information
+      inputs:
+        - Household and income statements
+        - Identity evidence
+        - Consent for data matching where required
+      outputs:
+        - Dated application
+        - Complete case file
+        - Decision notice from the responsible unit
+      funding:
+        - Federal, state or mixed program funds
+        - Administrative matching funds in some programs
+      ownership_and_operation: Often a state or county agency applying federal and state rules, with community partners
+        assisting.
+      channels:
+        - Office interview
+        - Telephone
+        - Online application
+        - Community partner site
+      accommodations:
+        - Interpreter for interviews
+        - Help reading forms
+        - Flexible verification for people without fixed addresses
+      privacy_responsibilities: Ask only for facts the program uses, explain data matching and stop shared screens
+        from exposing other households.
+      common_measures:
+        - Applications completed without rework
+        - Time to decision
+        - Share of urgent cases handled within the target
+      continuity_options:
+        - Paper applications preserving the filing date
+        - Phone interviews from another office
+        - Emergency payment procedure
+      limitations: Submitted applications, approved cases, households and individuals are four separate counts.
+        Program rules change frequently.
+    layers:
+      people:
+        - Applicants
+        - Intake workers and eligibility reviewers
+      process:
+        - Apply, screen, verify, transfer
+        - Notice and appeal
+      information:
+        - Household evidence
+        - Filing date and case notes
+      technology:
+        - Case management system
+        - Data matching
+      building:
+        - Private interview space
+        - Partner intake location
+      governance:
+        - Program rules and appeal rights persist
+        - Decision authority stays separate
+    sources:
+      - applied-insight-editorial
+    related:
+      - SUPPORTS program:benefits-program
+      - RELATED_TO regulation:privacy-act
+      - MITIGATED_BY control:manual-workaround-procedures
+      - MITIGATED_BY control:privacy-impact-assessment
+      - USES_CHANNEL channel:telephone
+      - OCCUPIES_TYPE archetype:public-service-counter
+    last_verified: null
+  - slug: disability-accommodation-request
+    name: Disability accommodation request
+    category: Benefits and access
+    summary: A person asks for a change or aid so that a disability does not block access to a program, building
+      or event.
+    topics:
+      - accessibility
+      - privacy
+      - operations
+    details:
+      definition: An individualized request to modify a practice or provide an aid or service. It covers access
+        to government services; employee requests usually follow a separate track.
+      responsible_roles:
+        - ADA or accessibility coordinator
+        - Program manager who arranges the change
+        - Grievance reviewer
+      served_population: Visitors, applicants, students, jurors and program participants with disabilities.
+      lifecycle:
+        - Receive in any form
+        - Discuss the barrier
+        - Choose an effective option
+        - Arrange it
+        - Confirm it worked
+        - Record lessons
+      inputs:
+        - Description of the barrier
+        - Date and place
+        - Preferred aid or modification
+      outputs:
+        - Agreed accommodation
+        - Written reason and alternatives if declined
+        - Barrier referred for permanent repair
+      funding:
+        - Agency operating budget rather than a charge to the person
+        - Central interpreter or captioning contract
+      ownership_and_operation: The program offering the service must arrange access even when a landlord or vendor
+        controls part of the setting.
+      channels:
+        - Conversation with any staff member
+        - Phone, relay or email
+        - Written form as an option
+      accommodations:
+        - The request process itself is accessible
+        - Quick handling for same-day needs
+        - Trial of an alternative
+      privacy_responsibilities: Medical detail is rarely needed for a simple aid. Hold any documentation apart from
+        the ordinary case file.
+      common_measures:
+        - Requests resolved before the event
+        - Requests repeated for one barrier
+        - Grievances upheld
+      continuity_options:
+        - Standby interpreter vendor
+        - Move to an accessible room
+        - Remote participation chosen by the person
+      limitations: Whether a specific change is legally required depends on facts. The ADA's Title II covers state
+        and local bodies, not federal executive agencies.
+    layers:
+      people:
+        - Person requesting access
+        - Coordinator and program manager
+      process:
+        - Discuss, choose, arrange, confirm
+        - Grievance route
+      information:
+        - Barrier and preferred aid
+        - Minimal documentation
+      technology:
+        - Captioning, relay, hearing loops
+        - Request tracker
+      building:
+        - Accessible entrance and room
+        - Alternate accessible location
+      governance:
+        - Nondiscrimination duty persists
+        - Coordinator remains named
+    sources:
+      - ada-gov
+      - access-board
+    related:
+      - SUBJECT_TO regulation:ada-title-ii
+      - MITIGATED_BY control:accessibility-conformance-review
+      - MITIGATED_BY control:staff-training
+      - USES_CHANNEL channel:telephone
+      - RELATED_TO service:language-access-support
+    last_verified: null
+  - slug: language-access-support
+    name: Language access support
+    category: Benefits and access
+    summary: Interpreters and translated materials help people with limited English proficiency use a public service.
+    topics:
+      - accessibility
+      - service-performance
+      - workforce
+    details:
+      definition: Spoken interpretation and written translation built into another service. Sign language interpretation
+        is a disability access matter and is usually arranged separately.
+      responsible_roles:
+        - Language access coordinator
+        - Qualified interpreter
+        - Translator and second reviewer
+        - Program staff trained to call an interpreter
+      served_population: People who prefer to communicate in another language, and the employees who serve them.
+      lifecycle:
+        - Identify the language
+        - Connect an interpreter
+        - Conduct the conversation
+        - Provide key documents
+        - Note the preference
+        - Review demand
+      inputs:
+        - Language and dialect
+        - Subject matter
+        - Documents judged vital by the program
+      outputs:
+        - Interpreted interaction
+        - Translated notice
+        - Updated language preference
+      funding:
+        - Program operating funds
+        - Shared interpreter contract
+        - Bilingual staff pay
+      ownership_and_operation: The program is accountable for quality even when a telephone interpreting company
+        supplies the interpreter.
+      channels:
+        - Three-way phone call
+        - Scheduled in-person interpreter
+        - Translated web page
+      accommodations:
+        - Language identification card
+        - Audio recording for people who do not read the language
+        - Avoid relying on children to interpret
+      privacy_responsibilities: Interpreters hear sensitive facts, so contracts need confidentiality terms and private
+        call space.
+      common_measures:
+        - Wait to reach an interpreter
+        - Calls dropped before connection
+        - Vital documents current in each priority language
+      continuity_options:
+        - Second interpreting vendor
+        - Printed core phrases
+        - Callback at a confirmed time
+      limitations: Federal language-access policy has changed over time, so consult current sources. Machine translation
+        needs human review for consequential notices.
+    layers:
+      people:
+        - Residents and interpreters
+        - Bilingual staff
+      process:
+        - Identify, connect, interpret, review
+        - Translation check
+      information:
+        - Language preference
+        - Glossary and vital notices
+      technology:
+        - Telephone interpreting line
+        - Multilingual web content
+      building:
+        - Private booth at counter
+        - Signs with language symbols
+      governance:
+        - Quality standards apply at every site
+        - Vendor confidentiality terms persist
+    sources:
+      - doj-lep
+      - digital-gov
+    related:
+      - USES_CHANNEL channel:telephone
+      - MITIGATED_BY control:staff-training
+      - MITIGATED_BY control:third-party-assurance
+      - SUPPORTS service:benefits-intake
+      - RELATED_TO service:accessible-document-request
+    last_verified: null
+  - slug: property-tax-billing
+    name: Property tax billing
+    category: Revenue and payments
+    summary: A tax office calculates amounts from the assessment roll and adopted rates, then bills, collects and
+      distributes revenue.
+    topics:
+      - finance
+      - records
+      - jurisdictions
+    details:
+      definition: Billing and collection on taxable property. Assessment sets value, governing bodies set rates
+        and the collector sends the bill; these can be three offices.
+      responsible_roles:
+        - Assessor
+        - Governing bodies adopting levies
+        - Tax collector or treasurer
+        - Independent assessment appeals board
+      served_population: Property owners, mortgage servicers and the schools, counties and districts that receive
+        the revenue.
+      lifecycle:
+        - Close the assessment roll
+        - Certify rates
+        - Calculate exemptions
+        - Issue bills
+        - Collect
+        - Distribute and reconcile
+      inputs:
+        - Parcel roll
+        - Certified rates
+        - Approved exemptions and address changes
+      outputs:
+        - Bill
+        - Receipt
+        - Distribution report
+        - Delinquency notice
+      funding:
+        - Collector's operating budget
+        - Fees charged to receiving governments in some places
+      ownership_and_operation: Usually county or municipal. One bill may collect for several legally separate governments.
+      channels:
+        - Mailed bill
+        - Payment portal
+        - Cashier window
+      accommodations:
+        - Large-print bill
+        - Explanation of each taxing body
+        - Phone help for exemption applicants
+      privacy_responsibilities: Ownership rolls may be public, but bank details and hardship evidence need tight
+        access.
+      common_measures:
+        - Billing corrections
+        - Collection rate by levy year
+        - Days to distribute receipts
+      continuity_options:
+        - Extend deadline through the authorized body
+        - Offline cashier receipts
+        - Restore parcel roll before the payment system
+      limitations: A higher bill can come from value, rate or lost exemption. Systems differ widely, and some property
+        is exempt.
+    layers:
+      people:
+        - Owners and mortgage servicers
+        - Assessor and collector
+      process:
+        - Certify, bill, collect, distribute
+        - Assessment appeal
+      information:
+        - Parcel roll and rates
+        - Exemption file
+      technology:
+        - Tax billing system
+        - Payment processor
+      building:
+        - Cashier windows
+        - Mailing operation
+      governance:
+        - Levy authority remains with each government
+        - Parcel location decides taxing bodies
+    sources:
+      - census-gov-finances
+      - applied-insight-editorial
+    related:
+      - SUPPORTS account:own-source-revenue
+      - RECORDS recordclass:financial-record
+      - MITIGATED_BY control:records-integrity-checks
+      - USES_CHANNEL channel:mail
+      - RELATED_TO service:payment-processing-refunds
+    last_verified: null
+  - slug: revenue-administration
+    name: Revenue administration
+    category: Revenue and payments
+    summary: A revenue agency registers taxpayers, processes returns, collects amounts due and resolves disputes.
+    topics:
+      - finance
+      - privacy
+      - institutions
+    details:
+      definition: The wider administration of taxes, fees and other receipts from registration to appeal. A single
+        bill or refund is only one transaction inside it.
+      responsible_roles:
+        - Revenue agency head
+        - Returns processing team
+        - Taxpayer assistance staff
+        - Auditors
+        - Separate appeals office
+      served_population: Individuals, employers, sellers and other organizations with filing duties.
+      lifecycle:
+        - Register
+        - Provide guidance
+        - Receive returns
+        - Match and correct
+        - Collect or credit
+        - Audit and hear appeals
+      inputs:
+        - Returns and schedules
+        - Employer or bank reports
+        - Rate tables enacted by law
+      outputs:
+        - Account statement
+        - Assessment or credit
+        - Revenue forecast data
+      funding:
+        - Appropriation to the agency
+        - Retained collection charges where authorized
+      ownership_and_operation: A federal, state, Tribal, territorial or local agency acts under its own taxing law;
+        processors work under contract.
+      channels:
+        - Filing portal
+        - Telephone assistance
+        - Paper return by mail
+      accommodations:
+        - Free filing help where available
+        - Accessible notices
+        - Time extensions under published rules
+      privacy_responsibilities: Tax details carry strong confidentiality rules. Restrict browsing by employees and
+        record each account lookup.
+      common_measures:
+        - Error rate on processed returns
+        - Calls answered
+        - Age of unresolved appeals
+      continuity_options:
+        - Continue deposits first
+        - Queue returns for later posting
+        - Announce authorized filing relief
+      limitations: Taxes owed, billed, collected and deposited are separate amounts. Nothing here explains anyone's
+        own tax position.
+    layers:
+      people:
+        - Taxpayers and employers
+        - Processors, auditors, appeals staff
+      process:
+        - Register, file, match, collect
+        - Audit and appeal
+      information:
+        - Returns and account history
+        - Rate tables
+      technology:
+        - Tax administration system
+        - Filing portal
+      building:
+        - Secure processing center
+        - Taxpayer assistance office
+      governance:
+        - Taxing statute governs every office
+        - Confidentiality duties persist
+    sources:
+      - census-gov-finances
+    related:
+      - SUPPORTS account:own-source-revenue
+      - MITIGATED_BY control:least-privilege
+      - MITIGATED_BY control:prioritized-restoration
+      - RECORDS recordclass:financial-record
+      - SUBJECT_TO regulation:state-public-records-laws
+    last_verified: null
+  - slug: payment-processing-refunds
+    name: Payment processing and refunds
+    category: Revenue and payments
+    summary: Finance staff accept payments for public services, match them to accounts and return money when a refund
+      is approved.
+    topics:
+      - finance
+      - identity
+      - continuity
+    details:
+      definition: The shared transaction layer beneath fees, fines and bills. It moves money after another program
+        has decided what is owed.
+      responsible_roles:
+        - Cash manager
+        - Program approver for refunds
+        - Reconciliation accountant
+        - Payment processor
+      served_population: Anyone paying a public charge, plus programs waiting for confirmed funds.
+      lifecycle:
+        - Present the charge
+        - Accept payment
+        - Issue receipt
+        - Settle and reconcile
+        - Approve a refund
+        - Return funds
+      inputs:
+        - Account or invoice number
+        - Payment authorization
+        - Refund reason and approval
+      outputs:
+        - Receipt
+        - Ledger posting
+        - Refund transaction
+        - Exception report
+      funding:
+        - Processing costs paid by the program or passed on as a disclosed fee
+        - Treasury office budget
+      ownership_and_operation: The government owns the receivable. Banks and processors carry out card and account
+        transactions.
+      channels:
+        - Payment page
+        - Cashier
+        - Mailed check
+        - Automated phone line
+      accommodations:
+        - Cash or check option for people without cards
+        - Timeout warnings on forms
+        - Readable receipts
+      privacy_responsibilities: Keep full card data out of agency systems and mask account numbers in receipts and
+        support tickets.
+      common_measures:
+        - Unmatched payments at month end
+        - Refund cycle time
+        - Failed transactions by channel
+      continuity_options:
+        - Take checks with numbered receipts
+        - Switch processor under a tested plan
+        - Suspend late fees through the proper authority
+      limitations: An authorized card payment is not yet settled cash. Refund rights depend on the underlying program.
+    layers:
+      people:
+        - Payers and cash managers
+        - Refund approver
+      process:
+        - Accept, settle, reconcile, refund
+        - Two-person approval
+      information:
+        - Invoice and receipt
+        - Ledger posting
+      technology:
+        - Payment gateway
+        - General ledger interface
+      building:
+        - Cashier window
+        - Safe and counting room
+      governance:
+        - Financial controls apply everywhere
+        - Refund authority is not relocated
+    sources:
+      - gao-green-book
+    related:
+      - MITIGATED_BY control:payment-change-verification
+      - MITIGATED_BY control:approval-separation
+      - RECORDS recordclass:financial-record
+      - OCCUPIES_TYPE archetype:public-service-counter
+      - SUPPORTS service:property-tax-billing
+    last_verified: null
+  - slug: grant-application-administration
+    name: Grant application and administration
+    category: Awards and purchasing
+    summary: An agency announces funding, reviews applications, makes awards and monitors recipients through closeout.
+    topics:
+      - grants
+      - spending
+      - finance
+    details:
+      definition: Management of financial assistance that carries out a public purpose. A grant is not a purchase
+        of goods for the agency's own use.
+      responsible_roles:
+        - Program officer
+        - Grants management officer
+        - Independent reviewers
+        - Recipient's authorized official and finance lead
+      served_population: Eligible governments, Tribal nations, schools, nonprofits and other applicants; the public
+        benefits indirectly.
+      lifecycle:
+        - Announce the opportunity
+        - Receive and screen
+        - Review merit and risk
+        - Award and obligate
+        - Pay and monitor
+        - Close out and audit
+      inputs:
+        - Application narrative and budget
+        - Organization registration
+        - Conflict disclosures
+        - Performance reports
+      outputs:
+        - Notice of award
+        - Payments
+        - Monitoring findings
+        - Closeout record
+      funding:
+        - Budget authority for the program
+        - Administrative funds
+        - Recipient match when required
+      ownership_and_operation: The awarding agency sets terms; a recipient runs the project and may pass funds to
+        subrecipients.
+      channels:
+        - Grants portal
+        - Technical assistance call
+        - Payment system
+      accommodations:
+        - Accessible announcement and forms
+        - Help for first-time applicants
+        - Extra time after a confirmed system failure
+      privacy_responsibilities: Protect reviewer comments, bank details and participant data, while publishing award
+        information as required.
+      common_measures:
+        - Time from deadline to award
+        - Drawdown compared with plan
+        - Findings closed on time
+      continuity_options:
+        - Accept applications by an announced alternate route
+        - Extend the deadline equally for all
+        - Manual emergency drawdown approval
+      limitations: An obligation is a commitment and an outlay is a payment. Totals can double count when awards
+        and subawards are added together.
+    layers:
+      people:
+        - Applicants, reviewers, grants officers
+        - Recipient finance staff
+      process:
+        - Announce, review, award, monitor
+        - Closeout and audit
+      information:
+        - Application and budget
+        - Award terms and reports
+      technology:
+        - Grants management system
+        - Payment platform
+      building:
+        - Mostly office and remote work
+        - Project sites run by recipients
+      governance:
+        - Award terms follow the recipient
+        - Audit duties survive closeout
+    sources:
+      - grants-gov
+      - ecfr-2cfr200
+      - usaspending
+    related:
+      - SUBJECT_TO regulation:uniform-guidance-2cfr200
+      - SUBJECT_TO regulation:single-audit-act
+      - SUPPORTS program:grant-program
+      - RECORDS recordclass:financial-record
+      - MITIGATED_BY control:payment-change-verification
+      - RELATED_TO account:obligation
+    last_verified: null
+  - slug: procurement-solicitation
+    name: Procurement solicitation
+    category: Awards and purchasing
+    summary: A contracting office states what it needs, invites offers, evaluates them and awards a contract.
+    topics:
+      - procurement
+      - spending
+      - ecosystem
+    details:
+      definition: Competitive purchasing of goods, services or construction for government use, from requirement
+        to award. Contract management continues afterward.
+      responsible_roles:
+        - Requirement owner
+        - Contracting officer
+        - Evaluation panel
+        - Protest or appeals body
+      served_population: The program needing the purchase, prospective suppliers and residents who rely on fair
+        spending.
+      lifecycle:
+        - Define the need
+        - Research the market
+        - Publish the solicitation
+        - Answer questions for all
+        - Evaluate
+        - Award and debrief
+      inputs:
+        - Statement of work
+        - Funding confirmation
+        - Evaluation criteria
+        - Security and accessibility terms
+      outputs:
+        - Solicitation and amendments
+        - Evaluation record
+        - Contract
+        - Award notice
+      funding:
+        - Program funds reserved before award
+        - Procurement office overhead
+      ownership_and_operation: The buying agency controls the process. Cooperative contracts may be led by another
+        government.
+      channels:
+        - Procurement portal
+        - Supplier conference
+        - Email box for formal questions
+      accommodations:
+        - Accessible bid documents
+        - Remote option for conferences
+        - Plain checklist for small suppliers
+      privacy_responsibilities: Hold competing prices and evaluator notes in confidence until release is permitted.
+      common_measures:
+        - Offers received per solicitation
+        - Time from requirement to award
+        - Contract changes soon after award
+      continuity_options:
+        - Emergency purchase procedure with later review
+        - Sealed paper offers
+        - Existing cooperative contract
+      limitations: The FAR governs federal executive agency purchases. State, local and Tribal purchasing follows
+        different rules, plus terms attached to federal awards.
+    layers:
+      people:
+        - Requirement owner and contracting officer
+        - Suppliers and evaluators
+      process:
+        - Define, publish, evaluate, award
+        - Debrief or protest
+      information:
+        - Statement of work
+        - Offers and evaluation record
+      technology:
+        - Procurement portal
+        - Contract repository
+      building:
+        - Little public space needed
+        - Sealed-offer receipt point
+      governance:
+        - Contracting authority is personally delegated
+        - Competition rules follow the buyer
+    sources:
+      - acquisition-gov
+      - sam-gov
+    related:
+      - SUBJECT_TO regulation:far
+      - MITIGATED_BY control:secure-procurement
+      - RELATED_TO award:contract
+      - RELATED_TO service:vendor-registration
+      - USES_CHANNEL channel:online-portal
+    last_verified: null
+  - slug: vendor-registration
+    name: Vendor registration
+    category: Awards and purchasing
+    summary: A supplier creates and maintains a verified profile so that a government can award to it and pay it.
+    topics:
+      - procurement
+      - identity
+      - finance
+    details:
+      definition: Collection and validation of supplier identity, tax, bank and eligibility data. Being registered
+        is not winning work or being endorsed.
+      responsible_roles:
+        - Vendor file administrator
+        - Bank-change verifier who is separate from data entry
+        - Procurement compliance staff
+      served_population: Businesses, nonprofits and individuals seeking contracts, awards or payment.
+      lifecycle:
+        - Create the profile
+        - Validate the entity
+        - Check exclusions
+        - Approve
+        - Refresh
+        - Deactivate when stale
+      inputs:
+        - Legal name and address
+        - Tax form
+        - Payment details
+        - Representations required by the buyer
+      outputs:
+        - Vendor identifier
+        - Active or inactive status
+        - Change history
+      funding:
+        - Finance or procurement operating budget
+        - Shared-service charge
+      ownership_and_operation: The federal government uses SAM.gov for federal awards; other governments run their
+        own vendor files.
+      channels:
+        - Supplier portal
+        - Help desk
+        - Paper form for exceptional payees
+      accommodations:
+        - Keyboard-friendly forms
+        - Phone support
+        - Guidance for organizations with one employee
+      privacy_responsibilities: Tax and bank details attract fraud. Verify changes through a known contact, never
+        through details in the change request.
+      common_measures:
+        - Duplicate records
+        - Registration completion time
+        - Bank changes independently verified
+      continuity_options:
+        - Freeze bank changes during an incident
+        - Pay from a protected vendor snapshot
+        - Manual entry with dual approval
+      limitations: Registration data ages quickly. One company may hold several records, so vendor counts are not
+        business counts.
+    layers:
+      people:
+        - Suppliers
+        - File administrator and separate verifier
+      process:
+        - Validate, approve, refresh, deactivate
+        - Callback on changes
+      information:
+        - Tax, bank and entity data
+        - Change history
+      technology:
+        - Supplier portal
+        - Finance system vendor file
+      building:
+        - Back-office finance area
+        - No public counter required
+      governance:
+        - Verification rules bind every office
+        - Exclusion checks remain mandatory
+    sources:
+      - sam-gov
+      - acquisition-gov
+    related:
+      - MITIGATED_BY control:payment-change-verification
+      - MITIGATED_BY control:records-integrity-checks
+      - RECORDS recordclass:financial-record
+      - SUPPORTS service:procurement-solicitation
+      - USES_CHANNEL channel:online-portal
+    last_verified: null
+  - slug: student-enrollment
+    name: Student enrollment
+    category: Education
+    summary: A school or district confirms that a child or student may attend, assigns a place and opens an education
+      record.
+    topics:
+      - education
+      - privacy
+      - records
+    details:
+      definition: Admission to a public school roll or an institution, including transfer and withdrawal. Enrollment
+        on one count date differs from daily attendance.
+      responsible_roles:
+        - District registrar
+        - School office staff
+        - Homeless or foster care liaison
+        - Student information system manager
+      served_population: Children, families, guardians and adult students entering or changing schools.
+      lifecycle:
+        - Apply
+        - Confirm residence or eligibility
+        - Place in grade and school
+        - Request prior records
+        - Start classes
+        - Update or withdraw
+      inputs:
+        - Age and guardian information
+        - Residence evidence or a permitted alternative
+        - Health forms set by the state
+      outputs:
+        - School assignment
+        - Student record
+        - Transfer request to the prior school
+      funding:
+        - District operating funds, often influenced by student counts
+        - State education aid
+      ownership_and_operation: A district may be an independent government or part of a city or county; charter
+        and private schools run their own admissions.
+      channels:
+        - School office
+        - Online registration
+        - District enrollment center
+      accommodations:
+        - Interpreter at registration
+        - Enrollment help for families without stable housing
+        - Accessible forms
+      privacy_responsibilities: Collect only what enrollment requires, and separate health and custody papers from
+        general directory data.
+      common_measures:
+        - Days from application to first class
+        - Missing prior records
+        - Families completing without extra visits
+      continuity_options:
+        - Paper registration packet
+        - Provisional start while records arrive
+        - Central office intake if a school closes
+      limitations: Rules on documents and choice differ by state. Headcount and average daily attendance should
+        never be treated as the same measure.
+    layers:
+      people:
+        - Families and registrars
+        - Liaisons for vulnerable students
+      process:
+        - Apply, place, transfer, withdraw
+        - Records request
+      information:
+        - Student identity and guardians
+        - Grade and school assignment
+      technology:
+        - Student information system
+        - Registration portal
+      building:
+        - School front office
+        - District enrollment center
+      governance:
+        - Right to enroll follows state law
+        - Education record duties persist
+    sources:
+      - nces-ccd
+      - ed-ferpa
+    related:
+      - SUBJECT_TO regulation:ferpa
+      - RECORDS recordclass:education-record
+      - MITIGATED_BY control:data-minimization
+      - OCCUPIES_TYPE archetype:district-office
+      - SUPPORTS service:student-support-services
+    last_verified: null
+  - slug: student-support-services
+    name: Student support services
+    category: Education
+    summary: Schools coordinate counseling, health, special education and practical help so that students can take
+      part in learning.
+    topics:
+      - education
+      - privacy
+      - accessibility
+    details:
+      definition: A coordinated set of supports around instruction. Special education has its own legal process;
+        general counseling or tutoring may not.
+      responsible_roles:
+        - School counselor or social worker
+        - Special education team including parents
+        - School nurse
+        - District student services director
+      served_population: Students who need short-term or continuing help, with families as partners.
+      lifecycle:
+        - Notice a need
+        - Refer and obtain consent where required
+        - Assess
+        - Agree on a plan
+        - Provide support
+        - Review progress
+      inputs:
+        - Teacher or family concern
+        - Relevant assessments
+        - Existing plans from a previous school
+      outputs:
+        - Support plan
+        - Scheduled services
+        - Progress notes
+        - Referral to a community provider
+      funding:
+        - District funds
+        - State aid
+        - Federal grants for specified purposes
+      ownership_and_operation: The district is responsible for school services, while health agencies or nonprofits
+        may supply staff under agreement.
+      channels:
+        - Conversation at school
+        - Family phone call
+        - Secure video session
+      accommodations:
+        - Meetings with interpreters
+        - Assistive technology
+        - Times that suit working families
+      privacy_responsibilities: Education records generally fall under FERPA. Limit counseling and disability details
+        to staff with a legitimate need.
+      common_measures:
+        - Time from referral to first service
+        - Planned sessions delivered
+        - Family participation in reviews
+      continuity_options:
+        - Remote sessions
+        - Offline copy of critical plans
+        - Reassign cases when a specialist is absent
+      limitations: Counts of students served can overlap across programs. A plan's presence says little about whether
+        support worked.
+    layers:
+      people:
+        - Students and families
+        - Counselors, nurses, specialists
+      process:
+        - Refer, assess, plan, review
+        - Consent step
+      information:
+        - Support plan
+        - Progress notes and assessments
+      technology:
+        - Student information system
+        - Assistive technology
+      building:
+        - Private counseling room
+        - Accessible classroom
+      governance:
+        - Student plan follows the student
+        - District duty survives relocation
+    sources:
+      - ed-ferpa
+      - nces-ccd
+    related:
+      - SUBJECT_TO regulation:ferpa
+      - SUBJECT_TO regulation:idea
+      - SUPPORTS program:school-support-program
+      - RECORDS recordclass:education-record
+      - OCCUPIES_TYPE archetype:elementary-secondary-school
+      - MITIGATED_BY control:least-privilege
+    last_verified: null
+  - slug: school-meals
+    name: School meals
+    category: Education
+    summary: School nutrition teams plan, prepare and serve meals during the school day and account for each reimbursable
+      meal.
+    topics:
+      - education
+      - operations
+      - grants
+    details:
+      definition: Breakfast, lunch and related food service for students. A meal served is a transaction and is
+        not a count of different students.
+      responsible_roles:
+        - School nutrition director
+        - Kitchen manager and cooks
+        - Free and reduced-price eligibility staff
+        - State administering agency
+      served_population: Students at participating schools, including those with dietary needs related to disability.
+      lifecycle:
+        - Plan menus
+        - Order and receive food
+        - Prepare safely
+        - Serve and count
+        - Claim reimbursement
+        - Review
+      inputs:
+        - Menu standards
+        - Deliveries
+        - Eligibility information
+        - Daily counts by category
+      outputs:
+        - Meals
+        - Count sheets
+        - Reimbursement claim
+        - Food safety log
+      funding:
+        - Federal and state reimbursement
+        - Student payments
+        - District funds or donated commodities
+      ownership_and_operation: The district or school runs the program directly or hires a food service company,
+        and stays accountable for claims.
+      channels:
+        - Cafeteria line
+        - Classroom delivery
+        - Online account for family payments
+      accommodations:
+        - Modified meals for documented disability needs
+        - Allergen information
+        - Accessible serving line
+      privacy_responsibilities: Do not let line procedures or lists reveal who receives free or reduced-price meals.
+      common_measures:
+        - Meals per labor hour
+        - Participation relative to attendance
+        - Claim errors found in review
+      continuity_options:
+        - Shelf-stable menu
+        - Satellite kitchen
+        - Paper count sheets for later entry
+      limitations: Meal totals, participating students and eligible students are different figures. Free-meal policies
+        vary among schools.
+    layers:
+      people:
+        - Students and kitchen staff
+        - Nutrition director
+      process:
+        - Plan, prepare, count, claim
+        - Safety checks
+      information:
+        - Menus and allergens
+        - Meal counts
+      technology:
+        - Point-of-service terminal
+        - Refrigeration monitoring
+      building:
+        - Kitchen and cafeteria
+        - Dry and cold storage
+      governance:
+        - Nutrition standards apply at any kitchen
+        - Claim accountability stays with sponsor
+    sources:
+      - fna-nslp
+      - nces-ccd
+    related:
+      - OCCUPIES_TYPE archetype:school-support-kitchen
+      - SUPPORTS program:school-support-program
+      - MITIGATED_BY control:manual-workaround-procedures
+      - SUBJECT_TO regulation:uniform-guidance-2cfr200
+      - RELATED_TO service:student-support-services
+    last_verified: null
+  - slug: library-lending
+    name: Library lending
+    category: Libraries
+    summary: A public library lets registered borrowers take home books, media, equipment and other shared items.
+    topics:
+      - records
+      - operations
+      - institutions
+    details:
+      definition: Circulation of physical items, including holds and interlibrary loans. Licensed e-books are a
+        different arrangement handled as digital access.
+      responsible_roles:
+        - Circulation staff
+        - Collections librarian
+        - Shelving team
+        - Library director answering to a board or government
+      served_population: Cardholders of all ages and partner libraries borrowing through resource sharing.
+      lifecycle:
+        - Register the borrower
+        - Find an item
+        - Check out
+        - Renew or place on hold
+        - Return and inspect
+        - Repair or withdraw
+      inputs:
+        - Proof of address or alternative
+        - Catalog record
+        - Borrower request
+      outputs:
+        - Loan with due date
+        - Hold notice
+        - Updated item status
+      funding:
+        - Local taxes in many places
+        - State aid
+        - Friends groups and donations
+      ownership_and_operation: May be a city department, county unit, independent library district or nonprofit;
+        its building can belong to someone else.
+      channels:
+        - Service desk
+        - Self-checkout
+        - Bookmobile
+        - Home delivery
+      accommodations:
+        - Large-print and audio collections
+        - Delivery for homebound readers
+        - Low shelves or retrieval help
+      privacy_responsibilities: Borrowing history can reveal beliefs and health concerns. Break the link between
+        person and title after return where possible.
+      common_measures:
+        - Turnover by collection
+        - Hold waiting time
+        - Lost items as a share of loans
+      continuity_options:
+        - Offline checkout
+        - Extended due dates
+        - Pickup at a sister branch
+      limitations: Circulation counts loans, not readers. Library confidentiality is largely a matter of state law
+        and local policy.
+    layers:
+      people:
+        - Borrowers
+        - Circulation and shelving staff
+      process:
+        - Register, lend, return, repair
+        - Holds and transfers
+      information:
+        - Catalog and item status
+        - Minimal borrower record
+      technology:
+        - Integrated library system
+        - Self-checkout station
+      building:
+        - Service desk and shelves
+        - Book return
+      governance:
+        - Lending policy covers all branches
+        - Borrower confidentiality persists
+    sources:
+      - imls
+    related:
+      - OCCUPIES_TYPE archetype:branch-library
+      - OCCUPIES_TYPE archetype:central-library
+      - MITIGATED_BY control:data-minimization
+      - USES_CHANNEL channel:mobile-outreach
+      - RELATED_TO service:library-digital-access
+    last_verified: null
+  - slug: library-digital-access
+    name: Library digital access
+    category: Libraries
+    summary: Libraries provide public computers, internet access, licensed online collections and help using them.
+    topics:
+      - digital-services
+      - accessibility
+      - privacy
+    details:
+      definition: 'Two linked offers: on-site connectivity and remote use of electronic collections. The library
+        usually licenses the content rather than owning it.'
+      responsible_roles:
+        - Digital services librarian
+        - Network technician
+        - Licensing manager
+        - Staff who teach basic computer skills
+      served_population: People without reliable home internet, students, job seekers and remote cardholders.
+      lifecycle:
+        - Select and license
+        - Set up accounts and devices
+        - Authenticate
+        - Assist
+        - Review use
+        - Renew or cancel
+      inputs:
+        - License terms
+        - Card number or guest pass
+        - Connection capacity
+      outputs:
+        - Computer session
+        - Wi-Fi access
+        - E-book loan or database search
+        - Digital skills class
+      funding:
+        - Library budget
+        - Federal connectivity discounts for eligible libraries
+        - State consortium purchasing
+      ownership_and_operation: The library runs the public network, a carrier supplies the link and publishers control
+        licensed platforms.
+      channels:
+        - Public workstation
+        - Library app
+        - Remote login
+        - Class or one-on-one session
+      accommodations:
+        - Screen reader and magnifier stations
+        - Adjustable tables
+        - Captioned training
+      privacy_responsibilities: Clear sessions between users and examine what outside platforms learn about readers.
+      common_measures:
+        - Sessions started
+        - Hours of network availability
+        - Turned-away e-book requests by title
+      continuity_options:
+        - Hotspot lending
+        - Direct vendor login while the website is down
+        - Printed guides for popular tasks
+      limitations: Sessions are not unique users. License limits, not technical failure, explain many long e-book
+        waits.
+    layers:
+      people:
+        - Digital learners and cardholders
+        - Librarians and network staff
+      process:
+        - License, authenticate, assist, renew
+        - Session clearing
+      information:
+        - License terms
+        - Usage totals without identities
+      technology:
+        - Public computers and Wi-Fi
+        - E-book platforms
+      building:
+        - Computer area
+        - Quiet training room
+      governance:
+        - License covers cardholders remotely
+        - Acceptable-use policy persists
+    sources:
+      - imls
+      - section508
+    related:
+      - OCCUPIES_TYPE archetype:central-library
+      - MITIGATED_BY control:secure-configuration
+      - MITIGATED_BY control:third-party-assurance
+      - USES_CHANNEL channel:online-portal
+      - SUBJECT_TO regulation:ada-title-ii-web-rule
+    last_verified: null
+  - slug: court-filing-administration
+    name: Court filing administration
+    category: Courts
+    summary: A clerk's office receives case documents, checks form requirements, dockets them and gives the public
+      lawful access.
+    topics:
+      - records
+      - institutions
+      - digital-services
+    details:
+      definition: Administrative handling of filings that start or move a case. Clerks accept papers and explain
+        procedure; judges decide disputes.
+      responsible_roles:
+        - Clerk of court
+        - Intake and docketing staff
+        - Judge or magistrate for judicial decisions
+        - E-filing administrator
+      served_population: Lawyers, self-represented parties, court staff and people looking up a case.
+      lifecycle:
+        - Receive
+        - Check format and fee
+        - Stamp the date
+        - Docket
+        - Notify
+        - Preserve or transfer
+      inputs:
+        - Pleading or motion
+        - Case number
+        - Fee or waiver application
+      outputs:
+        - Dated filing
+        - Docket entry
+        - Certified copy
+      funding:
+        - Judiciary appropriation or county support
+        - Filing fees set by law
+      ownership_and_operation: Courts belong to the judicial branch. The building may be managed by an executive
+        agency or county.
+      channels:
+        - E-filing
+        - Clerk's counter
+        - Mail
+      accommodations:
+        - Self-help forms
+        - Interpreter information
+        - Filing alternative for people without computers
+      privacy_responsibilities: Sealed cases, juvenile matters and identifiers in filings need controls even when
+        the docket is open.
+      common_measures:
+        - Time from receipt to docketing
+        - Rejected filings by reason
+        - Portal hours available
+      continuity_options:
+        - Paper drop-off with date stamp
+        - Court order addressing missed deadlines
+        - Read-only docket copy
+      limitations: Clerks do not give legal advice. Federal courts are outside the federal FOIA, and access rules
+        vary among court systems.
+    layers:
+      people:
+        - Parties and lawyers
+        - Clerk and docket staff
+      process:
+        - Receive, stamp, docket, notify
+        - Fee waiver review
+      information:
+        - Pleadings and docket
+        - Sealed file markers
+      technology:
+        - E-filing and case system
+        - Public terminal
+      building:
+        - Clerk's counter
+        - Restricted records area
+      governance:
+        - Court rules follow the case
+        - Judicial and clerical roles stay separate
+    sources:
+      - uscourts
+    related:
+      - OCCUPIES_TYPE archetype:courthouse-administration
+      - MITIGATED_BY control:alternate-channel-activation
+      - MITIGATED_BY control:records-integrity-checks
+      - RECORDS recordclass:permanent-record
+      - RELATED_TO service:jury-service-administration
+    last_verified: null
+  - slug: jury-service-administration
+    name: Jury service administration
+    category: Courts
+    summary: Court staff summon, qualify, inform and pay prospective jurors so that cases can be heard.
+    topics:
+      - institutions
+      - privacy
+      - workforce
+    details:
+      definition: The administrative side of jury duty. Staff manage the pool; the judge and parties select jurors
+        for a trial.
+      responsible_roles:
+        - Jury administrator or commissioner
+        - Clerk of court
+        - Judge deciding contested excusals
+        - Finance staff for juror payments
+      served_population: Residents called from source lists, employers coping with absences and parties awaiting
+        trial.
+      lifecycle:
+        - Build the source list
+        - Draw and mail summonses
+        - Qualify
+        - Report and orient
+        - Assign to courtrooms
+        - Pay and release
+      inputs:
+        - Approved source lists
+        - Questionnaire replies
+        - Number of jurors requested by judges
+      outputs:
+        - Qualified pool
+        - Attendance certificate
+        - Juror payment
+      funding:
+        - Court budget
+        - Daily fees and mileage set by law
+      ownership_and_operation: Federal and state courts operate separate jury systems, even when their courthouses
+        stand side by side.
+      channels:
+        - Mailed summons
+        - Recorded phone message
+        - Juror website
+      accommodations:
+        - Sign language interpreter
+        - Seating or schedule changes
+        - Clear hardship request process
+      privacy_responsibilities: Questionnaires hold personal facts. Restrict them to selection needs and protect
+        juror names under court rules.
+      common_measures:
+        - Share of summoned people who report
+        - Jurors called but never sent to a courtroom
+        - Payment time
+      continuity_options:
+        - Phone message postponing service
+        - Transfer the pool to another courtroom
+        - Paper check-in list
+      limitations: Summonses sent, people qualified, jurors reporting and jurors seated are successive and much
+        different totals.
+    layers:
+      people:
+        - Prospective jurors
+        - Jury administrator and judge
+      process:
+        - Summon, qualify, assign, pay
+        - Excusal requests
+      information:
+        - Source list and questionnaires
+        - Attendance log
+      technology:
+        - Jury management system
+        - Recorded information line
+      building:
+        - Assembly room
+        - Accessible courtroom seating
+      governance:
+        - Court order governs selection
+        - Juror duty is to that court
+    sources:
+      - uscourts-jury
+      - uscourts
+    related:
+      - OCCUPIES_TYPE archetype:courthouse-administration
+      - USES_CHANNEL channel:mail
+      - MITIGATED_BY control:data-minimization
+      - MITIGATED_BY control:public-communications-plan
+      - RELATED_TO service:court-filing-administration
+    last_verified: null
+  - slug: voter-information-publication
+    name: Voter information publication
+    category: Elections and participation
+    summary: Election offices publish neutral information on registration, dates, voting options and official results.
+    topics:
+      - elections
+      - digital-services
+      - accessibility
+    details:
+      definition: Nonpartisan explanation of election procedures and aggregate results. It excludes candidate advocacy
+        and does not itself register anyone or count ballots.
+      responsible_roles:
+        - Chief state or local election official
+        - Communications lead
+        - Translator and accessibility reviewer
+        - Legal reviewer for deadlines
+      served_population: Eligible and prospective voters, people abroad or in the military, candidates and media.
+      lifecycle:
+        - Confirm rules and dates
+        - Draft
+        - Check accuracy and access
+        - Publish across channels
+        - Correct rumors with facts
+        - Archive
+      inputs:
+        - Official election calendar
+        - Approved procedures
+        - Certified aggregate results
+      outputs:
+        - Voter guide
+        - Sample information page
+        - Results notice marked unofficial or certified
+      funding:
+        - Election office budget
+        - State or federal election grants for allowed uses
+      ownership_and_operation: State, territorial and local offices run elections; federal bodies such as the EAC
+        provide support and voluntary guidance.
+      channels:
+        - Official website
+        - Telephone line
+        - Mailed guide
+        - Community partners
+      accommodations:
+        - Plain language
+        - Languages required locally
+        - Audio and screen-reader versions
+        - TTY or relay
+      privacy_responsibilities: Report turnout only as aggregates and avoid small groups that could reveal a person's
+        participation or choice.
+      common_measures:
+        - Corrections after publication
+        - Page availability near deadlines
+        - Common questions reaching the phone line
+      continuity_options:
+        - Static emergency page
+        - Recorded phone update
+        - Notices through trusted local media
+      limitations: Registered voters, participants, ballots cast and votes in a contest are different quantities.
+        Check dates with the responsible office.
+    layers:
+      people:
+        - Voters and election officials
+        - Translators and reviewers
+      process:
+        - Confirm, publish, correct, archive
+        - Approval before posting
+      information:
+        - Calendar and procedures
+        - Aggregate results
+      technology:
+        - Official website
+        - Phone system
+      building:
+        - Election office
+        - Generic public notice points
+      governance:
+        - Election authority is set by law
+        - Neutrality rule applies to every channel
+    sources:
+      - eac-register
+      - eac-home
+    related:
+      - SUBJECT_TO regulation:nvra
+      - SUBJECT_TO regulation:help-america-vote-access
+      - OCCUPIES_TYPE archetype:election-office
+      - MITIGATED_BY control:integrity-monitoring
+      - MITIGATED_BY control:public-communications-plan
+      - USES_CHANNEL channel:partner-site
+    last_verified: null
+  - slug: visitor-information
+    name: Visitor information
+    category: Heritage and visits
+    summary: Staff and digital guides tell visitors about hours, access, history, conditions and responsible use
+      of a public site.
+    topics:
+      - heritage
+      - accessibility
+      - operations
+    details:
+      definition: Orientation and interpretation for parks, monuments, museums and civic sites. It informs a visit
+        but is separate from ticketing or site protection.
+      responsible_roles:
+        - Visitor services manager
+        - Interpreter or guide
+        - Site manager supplying condition updates
+        - Web editor
+      served_population: Local residents, school groups, tourists and people exploring remotely.
+      lifecycle:
+        - Research the subject
+        - Prepare messages
+        - Welcome and answer
+        - Update conditions
+        - Collect feedback
+        - Revise exhibits
+      inputs:
+        - Reviewed history
+        - Operating hours
+        - Accessibility and weather conditions
+      outputs:
+        - Map or brochure
+        - Guided talk
+        - Alert about changed access
+      funding:
+        - Site appropriation
+        - Visitor fees where authorized
+        - Nonprofit partner sales or gifts
+      ownership_and_operation: A public agency, Tribal nation, nonprofit or partnership may run information services
+        at land owned by another party.
+      channels:
+        - Visitor desk
+        - Website
+        - Phone
+        - Mobile program
+      accommodations:
+        - Tactile maps
+        - Captioned films
+        - Honest descriptions of slopes and surfaces
+      privacy_responsibilities: Count visits without tracking faces or devices, and ask before publishing recognizable
+        photographs of school groups.
+      common_measures:
+        - Questions the desk could not answer
+        - Condition updates posted on time
+        - Program attendance
+      continuity_options:
+        - Outdoor information point
+        - Recorded phone alert
+        - Online exhibit during closure
+      limitations: The National Park Service counts a visit as an entry. The same person can create several visits,
+        so visits are not unique people.
+    layers:
+      people:
+        - Visitors and guides
+        - Site and content managers
+      process:
+        - Research, welcome, update, revise
+        - Feedback review
+      information:
+        - Hours, conditions, history
+        - Visit totals
+      technology:
+        - Website and audio guide
+        - Counting devices
+      building:
+        - Visitor desk
+        - Trails and exhibits
+      governance:
+        - Site stewardship continues during closure
+        - Cultural sensitivities stay protected
+    sources:
+      - nps-visits
+    related:
+      - OCCUPIES_TYPE archetype:visitor-center
+      - OCCUPIES_TYPE archetype:historic-monument-site
+      - MITIGATED_BY control:safe-reopening
+      - USES_CHANNEL channel:in-person-counter
+      - RELATED_TO regulation:antiquities-act
+    last_verified: 2026-12-23
+  - slug: facility-maintenance-request
+    name: Facility maintenance request
+    category: Facilities and 311
+    summary: Occupants report a building problem, and a maintenance team ranks, repairs and documents it.
+    topics:
+      - maintenance
+      - energy
+      - operations
+    details:
+      definition: A work request for an existing building or its equipment. Replacing a major system is a capital
+        project that needs separate planning and money.
+      responsible_roles:
+        - Requester
+        - Dispatcher
+        - Trade technician
+        - Property manager
+        - Landlord's representative for leased space
+      served_population: Employees, students, visitors and tenant agencies using public buildings.
+      lifecycle:
+        - Report
+        - Judge safety and urgency
+        - Assign
+        - Diagnose and repair
+        - Confirm with the requester
+        - Update the asset record
+      inputs:
+        - Location and symptom
+        - Asset number if known
+        - Access restrictions and photographs without security detail
+      outputs:
+        - Completed work order
+        - Parts and labor history
+        - Deferred item for the capital plan
+      funding:
+        - Operations and maintenance budget
+        - Landlord obligation under a lease
+        - Capital funds for replacement
+      ownership_and_operation: The occupant is often not the owner. A lease or occupancy agreement decides who fixes
+        which component.
+      channels:
+        - Work-order portal
+        - Facilities desk phone
+        - Urgent in-person report
+      accommodations:
+        - Priority for broken elevators and door operators
+        - Temporary accessible route
+        - Forms usable on a phone
+      privacy_responsibilities: Photos may capture people or screens, so remove them. Limit who can view building-system
+        locations.
+      common_measures:
+        - Age of open safety work
+        - Repeat repair within 30 days
+        - Planned work compared with reactive work
+      continuity_options:
+        - Printed work tickets
+        - Standby contractor
+        - Manual equipment operation by trained staff
+      limitations: Quick closure does not prove a lasting repair, and low request counts may mean occupants have
+        stopped reporting.
+    layers:
+      people:
+        - Occupants and dispatchers
+        - Trades and property managers
+      process:
+        - Report, rank, repair, confirm
+        - Capital referral
+      information:
+        - Asset history
+        - Work order and parts
+      technology:
+        - Maintenance management software
+        - Building automation alerts
+      building:
+        - Equipment rooms and occupied space
+        - Depot for parts
+      governance:
+        - Lease assigns repair duties
+        - Life-safety work keeps priority
+    sources:
+      - gsa-frpp
+      - energy-star-pm
+    related:
+      - OCCUPIES_TYPE archetype:maintenance-depot
+      - MITIGATED_BY control:building-technology-maintenance
+      - MITIGATED_BY control:life-safety-maintenance
+      - RELATED_TO regulation:federal-property-act
+      - USES_CHANNEL channel:telephone
+    last_verified: null
+  - slug: nonemergency-311
+    name: Nonemergency 311 requests
+    category: Facilities and 311
+    summary: A single contact point answers routine questions and routes local service requests such as potholes
+      or missed collection.
+    topics:
+      - service-performance
+      - operations
+      - digital-services
+    details:
+      definition: Intake, routing and tracking of nonurgent requests across departments. The 311 center opens a
+        ticket; another department normally does the work.
+      responsible_roles:
+        - Contact center agent
+        - Department dispatcher
+        - Knowledge editor
+        - Performance analyst
+      served_population: Residents, businesses and visitors in the participating city or county.
+      lifecycle:
+        - Listen and classify
+        - Answer or open a ticket
+        - Route
+        - Perform the work
+        - Update the requester
+        - Study patterns
+      inputs:
+        - Service type
+        - General location
+        - Optional contact details for follow-up
+      outputs:
+        - Answer
+        - Tracking number
+        - Work ticket
+        - Aggregate trend report
+      funding:
+        - General funds
+        - Charges to participating departments in some governments
+      ownership_and_operation: Commonly municipal, sometimes shared with a county. Private or state-owned assets
+        must be referred elsewhere.
+      channels:
+        - Phone
+        - App
+        - Web form
+        - Walk-in help
+      accommodations:
+        - Interpreter line
+        - Relay calls
+        - Anonymous option when follow-up is unnecessary
+      privacy_responsibilities: Publish locations at a coarse level when a report could identify a household, and
+        strip names from open data.
+      common_measures:
+        - Speed of answer
+        - Tickets reopened
+        - Time to completion by service type
+      continuity_options:
+        - Recorded status message
+        - Paper tickets
+        - Partner center answering overflow
+      limitations: Emergencies belong with 911. Request volume reflects willingness and ability to report, not simply
+        how many problems exist.
+    layers:
+      people:
+        - Callers and contact agents
+        - Field departments
+      process:
+        - Classify, route, complete, notify
+        - Pattern review
+      information:
+        - Ticket and general location
+        - Knowledge articles
+      technology:
+        - Phone platform and app
+        - Shared request system
+      building:
+        - Contact center floor
+        - Remote agent workspace
+      governance:
+        - Departments keep service responsibility
+        - Routing agreements survive relocation
+    sources:
+      - digital-gov
+      - applied-insight-editorial
+    related:
+      - OCCUPIES_TYPE archetype:call-center
+      - USES_CHANNEL channel:telephone
+      - MITIGATED_BY control:service-desk-continuity
+      - MITIGATED_BY control:service-health-monitoring
+      - RELATED_TO service:facility-maintenance-request
+    last_verified: null

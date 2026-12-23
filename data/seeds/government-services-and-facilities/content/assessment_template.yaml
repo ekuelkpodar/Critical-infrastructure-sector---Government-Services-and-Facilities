@@ -1,0 +1,480 @@
+table: assessment_templates
+items:
+  - slug: organizational-maturity
+    name: Organizational maturity self-assessment
+    category: Self-assessment
+    summary: A private learning tool that helps a team discuss everyday practices, the evidence behind them and
+      sensible next steps across 13 domains.
+    topics:
+      - operations
+      - continuity
+      - data-governance
+    details:
+      disclaimer: This self-assessment is educational and private to you. It is not a certification, an audit, a
+        compliance finding or legal advice, and a score does not show that any law or standard is met. Do not enter
+        a real facility name or address, personal information or security details.
+      scale:
+        - '0 :: Absent :: The team checked and confirmed that the practice does not exist. Zero is a real score
+          and is never used for a skipped or uncertain answer.'
+        - '1 :: Informal :: The practice depends on one person''s memory or effort. It happens at times, with little
+          or no written evidence.'
+        - '2 :: Started :: Some teams follow the practice or a draft procedure exists. Coverage is uneven and important
+          gaps are known.'
+        - '3 :: Defined :: The practice is written down, assigned to a role and followed in most cases. Current
+          evidence can be shown.'
+        - '4 :: Measured :: Results are checked on a schedule, exceptions are tracked and leaders act on what they
+          learn.'
+        - '5 :: Continuously improved :: The practice is tested and improved using results, feedback and changes
+          in need. Improvements are checked to see whether they worked.'
+      states:
+        - 'unknown :: No one taking part knows the answer yet. The question is applicable but unscored: it is left
+          out of averages and still counts in the coverage denominator. Find out before giving a score.'
+        - 'unanswered :: No response has been chosen. The question is applicable but unscored: it is left out of
+          averages and still counts in the coverage denominator. It is not a zero.'
+        - 'not_applicable :: The practice does not fit this organization. It is left out of averages and removed
+          from the coverage denominator. Note the reason so it can be reviewed later.'
+      domains:
+        - key: governance
+          name: Governance
+          weight: 1
+          read_more: /controls?category=Govern
+          practices:
+            - key: governance-decision-rights
+              text: Is it clear which role can approve policies, exceptions and risks?
+              evidence: A current list of decision rights approved by leadership, with recent examples of its use
+              example_low: People ask whoever is available and approvals are not recorded.
+              example_high: Decision rights are current, used in practice and reviewed after unclear cases.
+              role: Agency or office director
+              success_measure: Share of sampled decisions approved by the correct role
+            - key: governance-risk-review
+              text: Are important service risks recorded, assigned and reviewed on a schedule?
+              evidence: A dated risk register with owners, actions and meeting notes
+              example_low: Risks are discussed only after something goes wrong.
+              example_high: Leaders review risks regularly, fund actions and check whether risk fell.
+              role: Risk manager or senior administrator
+              success_measure: Share of high-priority risks with an owner and a review in the planned period
+            - key: governance-policy-review
+              text: Are policies kept current, easy to find and explained to the staff who use them?
+              evidence: A policy list with owners, approval dates, next reviews and staff notices
+              example_low: Several old versions are in use and no one knows which is official.
+              example_high: One approved version is available, reviews are on time and staff questions lead to clearer
+                text.
+              role: Policy coordinator
+              success_measure: Share of active policies reviewed by their due date
+            - key: governance-legal-duties
+              text: Does the organization keep a list of the laws, agreements and rules that apply to its services?
+              evidence: A register that names each duty, its source, its scope and a responsible role
+              example_low: Staff apply rules from memory or assume that federal rules cover everything.
+              example_high: Applicability is confirmed with counsel, changes are tracked and services are updated
+                on time.
+              role: Legal counsel or compliance lead
+              success_measure: Share of listed duties with a confirmed scope and owner
+        - key: service-inventory
+          name: Service inventory
+          weight: 1
+          read_more: /service-catalog
+          practices:
+            - key: service-inventory-complete-list
+              text: Is there one current list of public and internal services?
+              evidence: A dated inventory that covers all departments and is checked against public information
+              example_low: Services are listed in separate files that do not agree.
+              example_high: The list is complete, used for planning and updated when a service changes.
+              role: Service portfolio manager
+              success_measure: Share of departments that confirmed their entries in the last year
+            - key: service-inventory-named-owners
+              text: Does each service have an accountable owner and a backup role?
+              evidence: Inventory entries that show owner and backup roles, confirmed by the people in them
+              example_low: Ownership is guessed from the building or the software used.
+              example_high: Owners make decisions, backups are practiced and vacancies are filled quickly.
+              role: Department directors
+              success_measure: Share of services with a confirmed owner and backup role
+            - key: service-inventory-service-dependencies
+              text: Are the people, records, suppliers and technology that each service needs written down?
+              evidence: Dependency notes with direction, timing and a review date, stored with limited access
+              example_low: Dependencies are discovered during outages.
+              example_high: Notes guide priorities, show shared weak points and improve after exercises.
+              role: Service owners
+              success_measure: Share of priority services with dependencies reviewed in the last year
+            - key: service-inventory-measures-of-service
+              text: Do services have clear measures with a unit, denominator and time period?
+              evidence: Measure definitions, source notes and recent reports
+              example_low: Reports show activity counts without saying what they include.
+              example_high: Measures are consistent, show who is missed and lead to service changes.
+              role: Performance analyst
+              success_measure: Share of priority services with documented measures used in a recent decision
+        - key: workforce
+          name: Workforce
+          weight: 1
+          read_more: /workforce
+          practices:
+            - key: workforce-critical-skills
+              text: Are critical tasks covered by more than one trained person?
+              evidence: A skills matrix and records that backups have carried out the tasks
+              example_low: One employee is the only person who can do an essential task.
+              example_high: Backups practice regularly and coverage is checked before leave or retirement.
+              role: Human resources lead
+              success_measure: Share of critical tasks with a trained backup who practiced in the last year
+            - key: workforce-role-training
+              text: Do staff receive training that fits their role before they handle sensitive work?
+              evidence: Role-based training plans, completion records and short skill checks
+              example_low: New staff learn by watching others and may handle sensitive work on the first day.
+              example_high: Training is timely, accessible and changed when errors show a gap.
+              role: Training coordinator
+              success_measure: Share of staff who completed required role training before being given the task
+            - key: workforce-staffing-measures
+              text: Are staffing needs planned with workload, FTE and vacancies clearly defined?
+              evidence: A staffing plan that states dates, FTE method, vacancies and workload assumptions
+              example_low: Headcount and FTE are mixed and vacancies are left out.
+              example_high: Plans are compared with results and changed as demand or service quality changes.
+              role: Budget and workforce planner
+              success_measure: Share of priority services with a staffing plan reviewed in the current budget cycle
+            - key: workforce-staff-support
+              text: Are staff wellbeing, safe workload and support addressed in normal work and in emergencies?
+              evidence: Schedules, support information, feedback results and follow-up actions
+              example_low: People work extra hours until they are exhausted, and concerns have no clear path.
+              example_high: Limits are respected, support is easy to use and feedback leads to changes.
+              role: Office director and human resources lead
+              success_measure: Share of staff concerns that receive a response within the agreed time
+        - key: access
+          name: Access
+          weight: 1
+          read_more: /controls?category=Protect
+          practices:
+            - key: access-join-move-leave
+              text: Is access added, changed and removed promptly when people join, change roles or leave?
+              evidence: Access requests, role changes and removal records matched with staffing records
+              example_low: Former staff keep accounts until someone notices.
+              example_high: Changes are timely, exceptions are reviewed and causes of delay are fixed.
+              role: Identity administrator
+              success_measure: Share of departed staff whose access was removed within the policy time
+            - key: access-need-to-use
+              text: Do people and systems have only the access that their work requires?
+              evidence: Role definitions and a recent review signed by service owners
+              example_low: Many people share broad administrator rights.
+              example_high: Reviews remove unused rights and high-risk access is limited in time.
+              role: Service owners and security lead
+              success_measure: Share of high-risk accounts reviewed in the planned period
+            - key: access-strong-sign-in
+              text: Is strong multifactor sign-in used for sensitive work, with accessible options?
+              evidence: A coverage report by risk level, tested alternatives and a list of approved exceptions
+              example_low: Sensitive systems use only passwords, and some staff cannot use the suggested alternative.
+              example_high: Phishing-resistant options cover sensitive work and are tested with people who need
+                alternatives.
+              role: Identity administrator
+              success_measure: Share of sensitive accounts using an approved strong sign-in method
+            - key: access-access-records
+              text: Are important access and approval events recorded and reviewed?
+              evidence: Log settings, review notes and records of follow-up
+              example_low: Logs exist in some places, but no one looks at them.
+              example_high: Reviews are based on risk, findings are resolved and useful alerts are improved.
+              role: Security operations lead
+              success_measure: Share of priority systems with a completed log review in the planned period
+        - key: privacy
+          name: Privacy
+          weight: 1
+          read_more: /privacy
+          practices:
+            - key: privacy-purpose-for-data
+              text: Is there a written purpose for each kind of personal information collected?
+              evidence: A data inventory that links each category to a purpose, authority and owner
+              example_low: Forms collect fields because they have always been there.
+              example_high: Purposes are reviewed, unneeded fields are removed and notices match actual use.
+              role: Privacy officer
+              success_measure: Share of personal data categories with a confirmed purpose and owner
+            - key: privacy-privacy-review
+              text: Are privacy risks reviewed before a new or changed service goes live?
+              evidence: Completed assessments dated before launch, with design changes noted
+              example_low: Privacy staff hear about a system after launch.
+              example_high: Early reviews shape design, and risks are checked again after launch.
+              role: Privacy officer and project lead
+              success_measure: Share of relevant projects reviewed before the design was approved
+            - key: privacy-sharing-control
+              text: Is sharing of personal information approved, limited and recorded?
+              evidence: Sharing agreements, approved purposes and a log of transfers
+              example_low: Files are sent by email with no record of why.
+              example_high: Each transfer has a purpose, limits, a secure method and an end date that is checked.
+              role: Data steward
+              success_measure: Share of recurring data exchanges with a current agreement
+            - key: privacy-privacy-incident-reporting
+              text: Can staff and the public report a privacy concern and receive a timely response?
+              evidence: Reporting instructions, a case log and evidence of follow-up without private details
+              example_low: People do not know whom to tell or fear being blamed.
+              example_high: Reports are easy to make, handled on time and used to prevent repeat problems.
+              role: Privacy officer
+              success_measure: Median time from report to first response, shown with the number of reports
+        - key: records-integrity
+          name: Records integrity
+          weight: 1
+          read_more: /records
+          practices:
+            - key: records-integrity-retention-rules
+              text: Are records grouped and kept under an approved retention schedule?
+              evidence: A current schedule, assigned records owners and samples showing it is followed
+              example_low: Staff keep everything or delete files when storage is full.
+              example_high: Rules work across formats, holds are reliable and exceptions are corrected.
+              role: Records officer
+              success_measure: Share of priority record groups matched to an approved schedule
+            - key: records-integrity-findable-records
+              text: Can staff find the official version of a record with enough context to understand it?
+              evidence: Naming rules, metadata samples and results of retrieval checks
+              example_low: Copies called "final" are spread across personal folders.
+              example_high: Staff find correct records quickly, and retrieval checks improve the system.
+              role: Records analyst
+              success_measure: Share of sampled records found within the target time with required metadata
+            - key: records-integrity-change-history
+              text: Are corrections recorded without removing the earlier history?
+              evidence: Audit trails or change notes that show old value, new value, reason, date and role
+              example_low: Records are overwritten and the reason is lost.
+              example_high: History is complete, reviewed and easy to explain to the public when suitable.
+              role: Records officer and system owner
+              success_measure: Share of sampled corrections with a complete change history
+            - key: records-integrity-essential-copies
+              text: Are essential records identified, protected and checked for use in an emergency?
+              evidence: An essential records list, protected copies and results of access checks
+              example_low: People assume that a shared drive will always be available.
+              example_high: Copies meet recovery targets and authorized staff practice using them.
+              role: Records officer and continuity coordinator
+              success_measure: Share of essential record groups opened successfully in the latest test
+        - key: vendor-assurance
+          name: Vendor assurance
+          weight: 1
+          read_more: /procurement
+          practices:
+            - key: vendor-assurance-vendor-list
+              text: Is there a current list of vendors that support important services?
+              evidence: A vendor list with service, contract owner, data handled and level of importance
+              example_low: Contracts are kept by separate offices and no one sees the full list.
+              example_high: The list guides reviews, covers key subcontractors and is updated after changes.
+              role: Procurement manager
+              success_measure: Share of priority services with vendors confirmed in the last year
+            - key: vendor-assurance-clear-requirements
+              text: Do agreements cover security, privacy, accessibility, records and continuity?
+              evidence: Contract terms and a checklist completed before award
+              example_low: The agreement covers price and delivery and leaves other duties unclear.
+              example_high: Requirements can be tested, match the risk and improve after lessons from past contracts.
+              role: Contracting officer
+              success_measure: Share of new priority contracts that include all required terms
+            - key: vendor-assurance-performance-checks
+              text: Is vendor performance checked against agreed measures and evidence?
+              evidence: Review records, test results, corrective requests and invoices matched to work
+              example_low: Invoices are paid without checking results.
+              example_high: Reviews lead to fixes, and repeated problems affect later decisions.
+              role: Contract manager
+              success_measure: Share of priority contracts with an evidence-based review in the planned period
+            - key: vendor-assurance-vendor-exit
+              text: Is there a workable plan to leave or replace an important vendor?
+              evidence: Exit terms, data export test results and a transition outline
+              example_low: No one knows whether data can be returned in a usable form.
+              example_high: Exports and temporary methods are tested, and exit plans are updated.
+              role: Service owner and contract manager
+              success_measure: Share of priority vendors with a usable data export tested in the planned period
+        - key: operational-maintenance
+          name: Operational maintenance
+          weight: 1
+          read_more: /maintenance
+          practices:
+            - key: operational-maintenance-asset-condition
+              text: Is the condition of important buildings and equipment known and kept current?
+              evidence: Dated condition reviews with method, limits and priority
+              example_low: Condition is known only when equipment fails.
+              example_high: Current information guides repairs and budgets, and estimates are compared with results.
+              role: Facilities manager
+              success_measure: Share of important assets with a condition review in the planned period
+            - key: operational-maintenance-preventive-work
+              text: Is preventive maintenance scheduled and completed for important equipment?
+              evidence: Maintenance schedules, completed work orders and explanations for missed work
+              example_low: Nearly all work is emergency repair.
+              example_high: Schedules reflect condition and risk, and fewer failures show that they work.
+              role: Maintenance supervisor
+              success_measure: Share of planned preventive work completed on time
+            - key: operational-maintenance-safety-priority
+              text: Do work orders put life safety and accessibility problems first?
+              evidence: A written priority rule and samples that show how it was used
+              example_low: Requests are handled in order of who complains most.
+              example_high: Urgent barriers and hazards get quick action, and response times are reviewed.
+              role: Facilities manager and accessibility coordinator
+              success_measure: Median time to make urgent hazards safe, shown with the number still open
+            - key: operational-maintenance-technology-upkeep
+              text: Are office and building technologies updated through a planned and tested process?
+              evidence: Support status, approved change records and checks after updates
+              example_low: Updates wait until a system fails or a vendor calls.
+              example_high: Updates follow risk, include a way to go back and protect service hours.
+              role: Technology operations manager
+              success_measure: Share of high-priority updates completed within the policy time
+        - key: incident-readiness
+          name: Incident readiness
+          weight: 1
+          read_more: /controls?category=Respond
+          practices:
+            - key: incident-readiness-response-roles
+              text: Is there a current response plan with named roles and backups?
+              evidence: A dated plan, contact check results and backup role assignments
+              example_low: A few people know what to do and the contact list is old.
+              example_high: Roles are practiced, contacts work and the plan changes after exercises.
+              role: Incident response lead
+              success_measure: Share of response roles whose main and backup contacts were confirmed this quarter
+            - key: incident-readiness-report-concerns
+              text: Can staff quickly report suspected cyber, safety or service incidents?
+              evidence: Simple reporting instructions, test reports and response records
+              example_low: Staff are unsure what counts as an incident or whom to call.
+              example_high: Reporting is quick and free of blame, and staff hear what happened next.
+              role: Incident response lead
+              success_measure: Share of test reports that reached the right role within the target time
+            - key: incident-readiness-incident-decisions
+              text: Are there clear rules for ranking incidents and passing decisions to leaders?
+              evidence: Severity levels, escalation rules and records from incidents or exercises
+              example_low: Every event is handled differently, and leaders learn of serious ones late.
+              example_high: Rules are used consistently and adjusted when reviews find poor calls.
+              role: Incident response lead and senior administrator
+              success_measure: Share of sampled incidents ranked and escalated under the written rule
+            - key: incident-readiness-incident-notes
+              text: Are actions, decisions and evidence recorded during an incident?
+              evidence: A sample incident log with times, roles, decisions and protected storage
+              example_low: The story is rebuilt from memory afterward.
+              example_high: Notes are timely, protected and good enough to support notices, recovery and learning.
+              role: Incident recorder
+              success_measure: Share of incidents with a complete timeline by the time of closure
+        - key: continuity
+          name: Continuity
+          weight: 1
+          read_more: /continuity
+          practices:
+            - key: continuity-ranked-functions
+              text: Are essential functions ranked by how harm grows when they stop?
+              evidence: An approved impact analysis with time limits and minimum service levels
+              example_low: Every service is called critical, so nothing comes first.
+              example_high: Rankings reflect public needs and seasonal changes and guide actual decisions.
+              role: Continuity coordinator
+              success_measure: Share of departments with an impact analysis approved in the last year
+            - key: continuity-temporary-methods
+              text: Do essential services have a simple temporary method that staff can use?
+              evidence: Current instructions, supplies and records of practice
+              example_low: Staff plan to improvise when systems stop.
+              example_high: Staff can start quickly, protect information and match records afterward.
+              role: Service owners
+              success_measure: Share of essential services whose temporary method was practiced in the last year
+            - key: continuity-alternate-places
+              text: Are alternate work locations or remote methods suitable, accessible and ready?
+              evidence: Readiness checks for access, equipment, privacy, transportation and communications
+              example_low: A backup site is named but no one has checked it.
+              example_high: Options are tested, differ from the main site and work for staff with different needs.
+              role: Continuity coordinator and facilities manager
+              success_measure: Share of alternate options that passed their latest readiness check
+            - key: continuity-return-to-normal
+              text: Is there a plan for safe reopening, record matching and backlog recovery?
+              evidence: Reopening checks, reconciliation steps and backlog priorities
+              example_low: Everything reopens at once and temporary records are forgotten.
+              example_high: Return is staged, totals are matched and delayed people are kept informed.
+              role: Service owner and continuity coordinator
+              success_measure: Share of temporary records matched to the main system within the target time
+        - key: accessibility
+          name: Accessibility
+          weight: 1
+          read_more: /accessibility
+          practices:
+            - key: accessibility-accessible-content
+              text: Are websites, documents and videos checked for accessibility before release?
+              evidence: Results of automatic and manual checks, with fixes and retests
+              example_low: Problems are fixed only after a complaint.
+              example_high: Access is built into templates, tested with people and tracked over time.
+              role: Accessibility coordinator and web manager
+              success_measure: Share of priority content that passed defined automatic and manual checks
+            - key: accessibility-accommodation-process
+              text: Is it easy to request an accommodation and receive a timely, suitable response?
+              evidence: Public instructions, response records and user feedback without personal details
+              example_low: Requests are handled by chance and people must explain their needs many times.
+              example_high: Requests are simple, choices are discussed and results are checked with the person.
+              role: Accessibility coordinator
+              success_measure: Median response time and share of requests resolved by the date needed
+            - key: accessibility-usable-spaces
+              text: Are routes, counters and meeting spaces checked for actual use by people with disabilities?
+              evidence: Accessibility reviews, repair priorities and checks after repairs
+              example_low: An accessible entrance exists but is often locked or blocked.
+              example_high: Regular checks and user input keep the whole route usable.
+              role: Facilities manager and accessibility coordinator
+              success_measure: Share of identified priority barriers removed by their due date
+            - key: accessibility-suitable-alternatives
+              text: Do backup service channels account for accessibility, language, privacy and choice?
+              evidence: A channel review and exercise results with unmet needs recorded
+              example_low: An online failure notice tells everyone to call.
+              example_high: People are offered suitable choices, agree to transfers and are counted once.
+              role: Service owner and accessibility coordinator
+              success_measure: Share of exercise participants who completed the task through a channel they accepted
+        - key: public-communications
+          name: Public communications
+          weight: 1
+          read_more: /controls/public-communications-plan
+          practices:
+            - key: public-communications-clear-notices
+              text: Are public notices written in plain language with a clear action and date?
+              evidence: Reviewed samples, templates and results of short reader checks
+              example_low: Notices use internal terms and hide the main action.
+              example_high: Readers can explain what to do, and feedback improves the templates.
+              role: Communications lead
+              success_measure: Share of tested readers who correctly identify the main action
+            - key: public-communications-one-source-of-truth
+              text: Is there one official place for current service information, with an owner?
+              evidence: A designated page or channel, update roles and dated change notes
+              example_low: Different accounts and offices post conflicting information.
+              example_high: Channels agree, corrections are visible and old notices are retired.
+              role: Communications lead
+              success_measure: Share of sampled channels that match the official service status
+            - key: public-communications-reach-everyone
+              text: Do urgent messages use several formats and languages based on community needs?
+              evidence: A reach plan, accessible templates, language support and test results
+              example_low: Urgent information is posted once on one website.
+              example_high: Messages use tested formats and trusted partners, and gaps in reach are reviewed.
+              role: Communications lead and language access coordinator
+              success_measure: Share of priority audience groups with a tested way to receive urgent notices
+            - key: public-communications-approval-speed
+              text: Can the right people review and release urgent information quickly?
+              evidence: An approval path, backups, prepared messages and exercise times
+              example_low: A message waits because the only approver is away.
+              example_high: Approval is fast and accurate, and lessons shorten unnecessary steps.
+              role: Communications lead and senior administrator
+              success_measure: Median time from confirmed information to first public notice in exercises
+        - key: recovery-testing
+          name: Recovery testing
+          weight: 1
+          read_more: /controls?category=Recover
+          practices:
+            - key: recovery-testing-test-schedule
+              text: Are recovery tests planned according to the importance of each service?
+              evidence: A test calendar, scope notes and completed test records
+              example_low: Recovery is assumed to work and has not been tried.
+              example_high: Tests reflect risk and recent change, and several services are tested together when
+                needed.
+              role: Continuity coordinator
+              success_measure: Share of priority services tested in the planned period
+            - key: recovery-testing-restore-checks
+              text: Do restore tests check time, completeness, correctness and usability?
+              evidence: Test results compared with pass conditions set in advance
+              example_low: A successful backup message is treated as proof.
+              example_high: Actual users confirm the result and measured times guide investment.
+              role: Technology operations manager and records officer
+              success_measure: Share of restore tests that met all pass conditions
+            - key: recovery-testing-safe-exercises
+              text: Are exercises designed to protect the public, live services and real information?
+              evidence: Exercise plans with limits, stop rules, clear labels and approved data
+              example_low: A test is started without telling people who may be affected.
+              example_high: Safety checks are routine and lessons from past exercises shape the next design.
+              role: Exercise lead
+              success_measure: Share of exercises with an approved safety plan and stop rule
+            - key: recovery-testing-finish-the-fix
+              text: Are findings assigned, completed and tested again?
+              evidence: An action list with owners, due dates, proof of completion and retest results
+              example_low: The same problems appear in each report.
+              example_high: Fixes are retested, repeat findings fall and leaders remove obstacles.
+              role: Senior administrator and continuity coordinator
+              success_measure: Share of due actions that were completed and confirmed by a retest
+    sources:
+      - nist-csf
+      - gao-green-book
+      - nist-privacy
+      - fema-continuity
+      - applied-insight-editorial
+    related:
+      - RELATED_TO regulation:nist-csf-2
+      - RELATED_TO topic:operations
+      - RELATED_TO topic:continuity
+    last_verified: null

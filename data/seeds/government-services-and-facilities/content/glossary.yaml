@@ -1,0 +1,1170 @@
+table: glossary_terms
+items:
+  - slug: jurisdiction
+    name: Jurisdiction
+    category: Civic structure
+    summary: The area, people or subject over which a government or court has legal authority.
+    topics:
+      - jurisdictions
+    details:
+      definition: The area, people or subject over which a government or court has legal authority. More than one
+        jurisdiction can cover the same place.
+      not_the_same_as: A mailing address or a service area, which may not match any legal boundary.
+      example: A home may be inside a county, a city and a school district at the same time.
+    sources:
+      - census-cog
+    related:
+      - RELATED_TO topic:jurisdictions
+    last_verified: null
+  - slug: tribal-sovereignty
+    name: Tribal sovereignty
+    category: Civic structure
+    summary: The inherent authority of Tribal nations to govern themselves.
+    topics:
+      - jurisdictions
+      - institutions
+    details:
+      definition: The inherent authority of Tribal nations to govern themselves. It predates the United States and
+        supports a government-to-government relationship.
+      not_the_same_as: Local home rule, which is granted by a state. Tribal nations are not below counties.
+      example: A Tribal nation runs its own library under its own laws and priorities.
+    sources:
+      - bia
+    related:
+      - RELATED_TO unit:tribal-government
+    last_verified: null
+  - slug: special-district
+    name: Special district
+    category: Civic structure
+    summary: An independent local government set up for one or a few purposes.
+    topics:
+      - jurisdictions
+      - institutions
+    details:
+      definition: An independent local government set up for one or a few purposes. It may collect taxes or fees
+        and may cross city or county lines.
+      not_the_same_as: A city department, which is part of the city government.
+      example: A fictional fire district serves parts of two towns and adopts its own budget.
+    sources:
+      - census-cog
+    related:
+      - RELATED_TO unit:special-district
+    last_verified: null
+  - slug: school-district
+    name: School district
+    category: Civic structure
+    summary: An administrative unit responsible for public schools in an area or for a defined group.
+    topics:
+      - education
+      - institutions
+    details:
+      definition: An administrative unit responsible for public schools in an area or for a defined group. It may
+        be an independent government or part of another government.
+      not_the_same_as: A school, which is where instruction is organized. One district can operate many schools.
+      example: A fictional district with eight schools counts as one district and eight schools.
+    sources:
+      - nces-ccd
+      - census-cog
+    related:
+      - RELATED_TO unit:independent-school-district
+    last_verified: null
+  - slug: dependent-agency
+    name: Dependent agency
+    category: Civic structure
+    summary: An organization that does public work as part of a parent government.
+    topics:
+      - institutions
+      - ownership
+    details:
+      definition: An organization that does public work as part of a parent government. Its finances are included
+        in the parent's totals.
+      not_the_same_as: An independent government, which can make its own budget and operating decisions.
+      example: A city parks department is part of the city and is not counted as another government.
+    sources:
+      - census-cog
+    related:
+      - RELATED_TO unit:dependent-agency
+    last_verified: null
+  - slug: home-rule
+    name: Home rule
+    category: Civic structure
+    summary: Authority granted under state law that lets a local government manage many local matters itself.
+    topics:
+      - jurisdictions
+    details:
+      definition: Authority granted under state law that lets a local government manage many local matters itself.
+        Its reach differs by state.
+      not_the_same_as: Sovereignty. Home rule comes from the state and can be limited by it.
+      example: A fictional home rule city changes its office hours policy without asking the legislature.
+    sources:
+      - census-cog
+    related:
+      - RELATED_TO unit:municipal-government
+    last_verified: null
+  - slug: interstate-compact
+    name: Interstate compact
+    category: Civic structure
+    summary: A formal agreement between two or more states on a shared matter.
+    topics:
+      - jurisdictions
+      - institutions
+    details:
+      definition: A formal agreement between two or more states on a shared matter. Some compacts need the consent
+        of Congress.
+      not_the_same_as: An informal meeting of state officials or a federal agency.
+      example: Two states agree to run a shared bridge authority under matching laws.
+    sources:
+      - usa-gov
+    related:
+      - RELATED_TO unit:interstate-compact
+    last_verified: null
+  - slug: service-owner
+    name: Service owner
+    category: Civic structure
+    summary: The role accountable for what a service promises, how well it works and how it changes.
+    topics:
+      - ownership
+      - roles
+    details:
+      definition: The role accountable for what a service promises, how well it works and how it changes. The role
+        stays accountable when a contractor does some of the work.
+      not_the_same_as: The building owner or the software vendor.
+      example: A planning office owns the permit service even though it rents its counter space.
+    sources:
+      - gao-green-book
+    related:
+      - RELATED_TO control:service-inventory-ownership
+    last_verified: null
+  - slug: sector-risk-management-agency
+    name: Sector Risk Management Agency
+    category: Civic structure
+    summary: A federal department or agency assigned to lead coordination on risk for a critical infrastructure
+      sector.
+    topics:
+      - ecosystem
+      - roles
+    details:
+      definition: A federal department or agency assigned to lead coordination on risk for a critical infrastructure
+        sector. It works with owners, operators and other governments.
+      not_the_same_as: A regulator with general power over every organization in the sector.
+      example: A coordinating agency shares planning resources with state and local partners.
+    sources:
+      - nsm-22
+      - cisa-sectors
+    related:
+      - RELATED_TO role:sector-risk-management-agency
+    last_verified: null
+  - slug: delivery-channel
+    name: Delivery channel
+    category: Civic structure
+    summary: A way people reach or receive a service, such as web, phone, mail or in person.
+    topics:
+      - operations
+      - digital-services
+    details:
+      definition: A way people reach or receive a service, such as web, phone, mail or in person. One service can
+        use several channels.
+      not_the_same_as: The service itself. Closing one channel does not always stop the service.
+      example: A license renewal can be submitted online, by mail or at a counter.
+    sources:
+      - digital-gov
+    related:
+      - RELATED_TO channel:online-portal
+    last_verified: null
+  - slug: fall-enrollment
+    name: Fall enrollment
+    category: Public institutions
+    summary: A count of students enrolled on or near a stated date early in the school year.
+    topics:
+      - education
+    details:
+      definition: A count of students enrolled on or near a stated date early in the school year. It describes one
+        point in time.
+      not_the_same_as: The number of students who attended at any time in the year.
+      example: A student who arrives in February may not appear in the fall count.
+    sources:
+      - nces-ccd
+      - nces-digest
+    related:
+      - RELATED_TO topic:education
+    last_verified: null
+  - slug: registered-voter
+    name: Registered voter
+    category: Public institutions
+    summary: A person whose name is on an official voter registration list at a given time.
+    topics:
+      - elections
+    details:
+      definition: A person whose name is on an official voter registration list at a given time. Lists change as
+        records are added, updated or removed under state law.
+      not_the_same_as: A participant, who took part in a particular election.
+      example: A fictional town has 2,000 registered voters and 1,200 participants.
+    sources:
+      - eac-eavs
+    related:
+      - RELATED_TO topic:elections
+    last_verified: null
+  - slug: ballot-and-vote
+    name: Ballot and vote
+    category: Public institutions
+    summary: A ballot is the form or record that a voter casts, and a vote is a selection counted in one contest.
+    topics:
+      - elections
+    details:
+      definition: A ballot is the form or record that a voter casts, and a vote is a selection counted in one contest.
+        One ballot can hold votes in many contests.
+      not_the_same_as: Each other. Ballots and votes should not share one total.
+      example: A ballot with ten contests may include votes in only eight of them.
+    sources:
+      - eac-eavs
+    related:
+      - RELATED_TO topic:elections
+    last_verified: null
+  - slug: canvass
+    name: Canvass
+    category: Public institutions
+    summary: The official process of checking and totaling election results before they are certified.
+    topics:
+      - elections
+    details:
+      definition: The official process of checking and totaling election results before they are certified. State
+        law sets the steps and dates.
+      not_the_same_as: Door-to-door campaigning, which uses the same word.
+      example: Officials compare counted ballots with check-in records and explain any difference.
+    sources:
+      - eac-home
+    related:
+      - RELATED_TO role:election-administrator
+    last_verified: null
+  - slug: recreation-visit
+    name: Recreation visit
+    category: Public institutions
+    summary: An entry to a park unit for recreation, counted under published rules.
+    topics:
+      - heritage
+      - service-performance
+    details:
+      definition: An entry to a park unit for recreation, counted under published rules. The same person can add
+        several visits.
+      not_the_same_as: A unique visitor. Counts of visits do not show how many different people came.
+      example: One person who enters on three days may account for three visits.
+    sources:
+      - nps-visits
+    related:
+      - RELATED_TO topic:heritage
+    last_verified: null
+  - slug: national-monument
+    name: National monument
+    category: Public institutions
+    summary: A federal designation for certain protected lands or resources, made by presidential proclamation or
+      by Congress.
+    topics:
+      - heritage
+    details:
+      definition: A federal designation for certain protected lands or resources, made by presidential proclamation
+        or by Congress. The Antiquities Act applies to land owned or controlled by the federal government.
+      not_the_same_as: Any large statue or memorial, or any place listed on the National Register.
+      example: A federal site is proclaimed a monument to protect archeological resources.
+    sources:
+      - nps-antiquities
+    related:
+      - RELATED_TO regulation:antiquities-act
+    last_verified: null
+  - slug: provenance
+    name: Provenance
+    category: Public institutions
+    summary: The documented origin and history of an object, record or dataset.
+    topics:
+      - heritage
+      - data-governance
+    details:
+      definition: The documented origin and history of an object, record or dataset. It helps others judge authenticity
+        and meaning.
+      not_the_same_as: The current location or present owner alone.
+      example: A photograph's file lists its maker, date, donor and earlier numbers.
+    sources:
+      - nara-records
+    related:
+      - RELATED_TO topic:heritage
+    last_verified: null
+  - slug: facility-archetype
+    name: Facility archetype
+    category: Public institutions
+    summary: A general description of a kind of facility, used for teaching.
+    topics:
+      - ownership
+      - operations
+    details:
+      definition: A general description of a kind of facility, used for teaching. It does not describe an actual
+        address or site.
+      not_the_same_as: A building record, a site plan or a security assessment.
+      example: A branch library archetype explains common roles, spaces and continuity options.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO archetype:branch-library
+    last_verified: null
+  - slug: real-property-asset
+    name: Real property asset
+    category: Public institutions
+    summary: A unit of land, a building or a structure recorded in a property inventory.
+    topics:
+      - ownership
+      - operations
+    details:
+      definition: A unit of land, a building or a structure recorded in a property inventory. Reporting rules define
+        what counts as one asset.
+      not_the_same_as: A building count. An asset can also be land or a structure such as a road.
+      example: A fictional site with two buildings and a parcel of land may appear as three assets.
+    sources:
+      - gsa-frpp
+    related:
+      - RELATED_TO topic:ownership
+    last_verified: null
+  - slug: deferred-maintenance
+    name: Deferred maintenance
+    category: Public institutions
+    summary: Needed upkeep that was not done when it should have been and was put off.
+    topics:
+      - maintenance
+      - operations
+    details:
+      definition: Needed upkeep that was not done when it should have been and was put off. Estimates depend on
+        inspection methods and assumptions.
+      not_the_same_as: Preventive maintenance, which is planned and done on schedule.
+      example: A roof repair due last year is postponed and added to the backlog.
+    sources:
+      - gsa-frpp
+    related:
+      - RELATED_TO control:facility-condition-assessment
+    last_verified: null
+  - slug: energy-use-intensity
+    name: Energy use intensity
+    category: Public institutions
+    summary: Annual energy use divided by floor area.
+    topics:
+      - energy
+      - operations
+    details:
+      definition: Annual energy use divided by floor area. The meter and the floor area must cover the same space.
+      not_the_same_as: Total energy use, which is usually larger in a larger building.
+      example: A fictional annex using 1,400,000 kBtu in 20,000 square feet has an intensity of 70.
+    sources:
+      - energy-star-pm
+    related:
+      - RELATED_TO topic:energy
+    last_verified: null
+  - slug: budget-authority
+    name: Budget authority
+    category: Public money
+    summary: Legal permission for a federal agency to enter into financial commitments.
+    topics:
+      - finance
+      - spending
+    details:
+      definition: Legal permission for a federal agency to enter into financial commitments. It is limited by purpose,
+        time and amount.
+      not_the_same_as: Money already spent. Authority comes before obligations and outlays.
+      example: A fictional program receives $1,000,000 in authority and commits $800,000 of it.
+    sources:
+      - usaspending
+      - treasury-fiscaldata
+    related:
+      - RELATED_TO account:budget-authority
+    last_verified: null
+  - slug: obligation
+    name: Obligation
+    category: Public money
+    summary: A legally binding commitment that will require payment now or later.
+    topics:
+      - spending
+      - finance
+    details:
+      definition: A legally binding commitment that will require payment now or later. Signing a contract or awarding
+        a grant can create one.
+      not_the_same_as: An outlay. The two must not be added, because outlays settle obligations.
+      example: Signing an $800,000 award creates an obligation before the bills are paid.
+    sources:
+      - usaspending
+    related:
+      - RELATED_TO account:obligation
+    last_verified: null
+  - slug: outlay
+    name: Outlay
+    category: Public money
+    summary: A payment made to settle an obligation.
+    topics:
+      - spending
+      - finance
+    details:
+      definition: A payment made to settle an obligation. Payments this year may relate to commitments from earlier
+        years.
+      not_the_same_as: A new commitment or the total value of an award.
+      example: A $520,000 payment reduces the unpaid part of an $800,000 obligation to $280,000.
+    sources:
+      - usaspending
+      - treasury-fiscaldata
+    related:
+      - RELATED_TO account:outlay
+    last_verified: null
+  - slug: unobligated-balance
+    name: Unobligated balance
+    category: Public money
+    summary: Budget authority that has not yet been committed.
+    topics:
+      - finance
+      - spending
+    details:
+      definition: Budget authority that has not yet been committed. Whether it stays available depends on the rules
+        for the account.
+      not_the_same_as: The unpaid obligation balance, which is committed but not yet paid.
+      example: $1,000,000 in authority less $800,000 in obligations leaves $200,000.
+    sources:
+      - usaspending
+    related:
+      - RELATED_TO account:unobligated-balance
+    last_verified: null
+  - slug: deobligation
+    name: Deobligation
+    category: Public money
+    summary: A downward change to a recorded obligation.
+    topics:
+      - spending
+      - grants
+    details:
+      definition: A downward change to a recorded obligation. It may follow a canceled order or a project that cost
+        less than planned.
+      not_the_same_as: A refund or a new source of money.
+      example: A fictional $50,000 order is reduced to $45,000 through a dated adjustment of minus $5,000.
+    sources:
+      - usaspending
+    related:
+      - RELATED_TO account:obligation
+    last_verified: null
+  - slug: appropriation
+    name: Appropriation
+    category: Public money
+    summary: A law that provides authority to commit and pay public funds for stated purposes.
+    topics:
+      - finance
+    details:
+      definition: A law that provides authority to commit and pay public funds for stated purposes. It often sets
+        an amount and a period.
+      not_the_same_as: An authorization, which can create a program without providing funds.
+      example: A program is authorized for five years but receives an appropriation for one.
+    sources:
+      - gao
+      - treasury-fiscaldata
+    related:
+      - RELATED_TO role:authorizing-body
+    last_verified: null
+  - slug: grant
+    name: Grant
+    category: Public money
+    summary: An award that supports a public purpose carried out by the recipient.
+    topics:
+      - grants
+    details:
+      definition: An award that supports a public purpose carried out by the recipient. The awarding agency does
+        not expect substantial involvement in the work.
+      not_the_same_as: A contract, which is mainly used to buy something for the government's own use.
+      example: A fictional library receives a grant to run a reading program.
+    sources:
+      - ecfr-2cfr200
+    related:
+      - RELATED_TO award:grant
+    last_verified: null
+  - slug: cooperative-agreement
+    name: Cooperative agreement
+    category: Public money
+    summary: An assistance award in which the federal agency expects to be substantially involved in the work.
+    topics:
+      - grants
+    details:
+      definition: An assistance award in which the federal agency expects to be substantially involved in the work.
+        In other ways it resembles a grant.
+      not_the_same_as: A procurement contract or an informal promise to cooperate.
+      example: Agency experts and a university design a preservation method together under one award.
+    sources:
+      - ecfr-2cfr200
+    related:
+      - RELATED_TO award:cooperative-agreement
+    last_verified: null
+  - slug: subaward
+    name: Subaward
+    category: Public money
+    summary: Part of an award passed by a recipient to another organization that carries out part of the program.
+    topics:
+      - grants
+      - spending
+    details:
+      definition: Part of an award passed by a recipient to another organization that carries out part of the program.
+        It comes out of the original award.
+      not_the_same_as: New federal money. It must not be added to the prime award.
+      example: A state passes $100,000 of an $800,000 award to a county, and the total stays $800,000.
+    sources:
+      - ecfr-2cfr200
+      - usaspending
+    related:
+      - RELATED_TO award:subaward
+    last_verified: null
+  - slug: intergovernmental-transfer
+    name: Intergovernmental transfer
+    category: Public money
+    summary: Money that one government provides to another.
+    topics:
+      - finance
+      - spending
+    details:
+      definition: Money that one government provides to another. It must be removed when their spending is combined,
+        or it may be counted twice.
+      not_the_same_as: Own-source revenue, which a government raises itself through taxes, fees or charges.
+      example: A state sends $20 million to counties, which then spend it on services.
+    sources:
+      - census-gov-finances
+    related:
+      - RELATED_TO account:intergovernmental-revenue
+    last_verified: null
+  - slug: fiscal-year
+    name: Fiscal year
+    category: Public money
+    summary: A 12-month period used for budgets and financial reports.
+    topics:
+      - finance
+    details:
+      definition: A 12-month period used for budgets and financial reports. The federal fiscal year runs from October
+        1 through September 30.
+      not_the_same_as: The calendar year or the school year. Other governments may use different fiscal years.
+      example: Federal fiscal year 2026 began on October 1, 2025.
+    sources:
+      - treasury-fiscaldata
+    related:
+      - RELATED_TO topic:finance
+    last_verified: null
+  - slug: solicitation
+    name: Solicitation
+    category: Public money
+    summary: A public request for bids, proposals or quotes.
+    topics:
+      - procurement
+    details:
+      definition: A public request for bids, proposals or quotes. It describes the need, terms and method of evaluation.
+      not_the_same_as: A contract. No agreement exists until an award is made.
+      example: A county asks suppliers to propose an accessible request service.
+    sources:
+      - acquisition-gov
+    related:
+      - RELATED_TO service:procurement-solicitation
+    last_verified: null
+  - slug: denominator
+    name: Denominator
+    category: Data literacy
+    summary: The base of a rate, shown on the bottom of a fraction.
+    topics:
+      - service-performance
+      - data-governance
+    details:
+      definition: The base of a rate, shown on the bottom of a fraction. It answers the question "out of what?"
+      not_the_same_as: The count being studied, which is the numerator.
+      example: In 95 finished out of 110 accepted, the denominator is 110.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO topic:service-performance
+    last_verified: null
+  - slug: fte
+    name: Full-time equivalent (FTE)
+    category: Data literacy
+    summary: A measure of working time expressed as a number of full-time positions.
+    topics:
+      - workforce
+    details:
+      definition: A measure of working time expressed as a number of full-time positions. Two half-time jobs equal
+        1.0 FTE.
+      not_the_same_as: Headcount, which counts people regardless of hours.
+      example: 250 FTE for 50,000 residents equals 5.0 FTE per 1,000 residents.
+    sources:
+      - census-apes
+    related:
+      - RELATED_TO topic:workforce
+    last_verified: null
+  - slug: headcount
+    name: Headcount
+    category: Data literacy
+    summary: The number of people employed at a stated time.
+    topics:
+      - workforce
+    details:
+      definition: The number of people employed at a stated time. A part-time worker counts as one person.
+      not_the_same_as: FTE, which adds up working time.
+      example: Two half-time workers and one full-time worker are three people but 2.0 FTE.
+    sources:
+      - census-apes
+      - bls-qcew
+    related:
+      - RELATED_TO topic:workforce
+    last_verified: null
+  - slug: combined-rate
+    name: Combined rate
+    category: Data literacy
+    summary: A rate for several groups together, found by adding numerators and denominators before dividing.
+    topics:
+      - service-performance
+    details:
+      definition: A rate for several groups together, found by adding numerators and denominators before dividing.
+        Larger groups carry more weight.
+      not_the_same_as: The simple average of the group percentages.
+      example: 90 of 100 and 5 of 10 combine to 95 of 110, or 86.36%.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO topic:service-performance
+    last_verified: null
+  - slug: missing-value
+    name: Missing value
+    category: Data literacy
+    summary: A place in a dataset where no usable value is available.
+    topics:
+      - data-governance
+    details:
+      definition: A place in a dataset where no usable value is available. A label should say why, such as not reported
+        or not collected.
+      not_the_same_as: Zero, which means that the item was measured and none was found.
+      example: A blank processing time does not mean that requests took no time.
+    sources:
+      - census-popest
+      - eac-eavs
+    related:
+      - RELATED_TO topic:data-governance
+    last_verified: null
+  - slug: suppressed-value
+    name: Suppressed value
+    category: Data literacy
+    summary: A value that is withheld, often to protect privacy or avoid an unreliable result.
+    topics:
+      - data-governance
+      - privacy
+    details:
+      definition: A value that is withheld, often to protect privacy or avoid an unreliable result. The value may
+        be known to the publisher.
+      not_the_same_as: Zero or a missing report. It should not be worked out from other cells.
+      example: A table hides a count for a very small group of students.
+    sources:
+      - nces-digest
+      - ed-ferpa
+    related:
+      - RELATED_TO topic:privacy
+    last_verified: null
+  - slug: reference-period
+    name: Reference period
+    category: Data literacy
+    summary: The time that a figure describes.
+    topics:
+      - data-governance
+    details:
+      definition: The time that a figure describes. It may be a day, a month, a year or a school term.
+      not_the_same_as: The publication date, which may be much later.
+      example: A report released in 2025 can describe employment in March 2024.
+    sources:
+      - census-apes
+    related:
+      - RELATED_TO topic:data-governance
+    last_verified: null
+  - slug: data-vintage
+    name: Data vintage
+    category: Data literacy
+    summary: The edition of a dataset, tied to when it was prepared or released.
+    topics:
+      - data-governance
+    details:
+      definition: The edition of a dataset, tied to when it was prepared or released. Later vintages can revise
+        earlier years.
+      not_the_same_as: The age of the event or the date of a download.
+      example: Two vintages may give slightly different population estimates for the same year.
+    sources:
+      - census-popest
+    related:
+      - RELATED_TO topic:data-governance
+    last_verified: null
+  - slug: revision
+    name: Revision
+    category: Data literacy
+    summary: An update that replaces an earlier figure with one based on fuller or better information.
+    topics:
+      - data-governance
+    details:
+      definition: An update that replaces an earlier figure with one based on fuller or better information. Many
+        statistical programs expect revisions.
+      not_the_same_as: A correction, which fixes an error.
+      example: A count rises after late forms are added, and a dated note explains the change.
+    sources:
+      - census-popest
+      - treasury-fiscaldata
+    related:
+      - RELATED_TO topic:data-governance
+    last_verified: null
+  - slug: confidence-interval
+    name: Confidence interval
+    category: Data literacy
+    summary: A range made by a method designed to contain the true value a stated share of the time over repeated
+      samples.
+    topics:
+      - data-governance
+      - service-performance
+    details:
+      definition: A range made by a method designed to contain the true value a stated share of the time over repeated
+        samples. It relies on assumptions about how data were collected.
+      not_the_same_as: A guarantee, or a range produced by a simulation with invented inputs.
+      example: A survey reports an estimate of 62% with a 90% interval from 58% to 66%. These numbers are fictional.
+    sources:
+      - census-popest
+    related:
+      - RELATED_TO topic:data-governance
+    last_verified: null
+  - slug: median
+    name: Median
+    category: Data literacy
+    summary: The middle value when results are placed in order.
+    topics:
+      - service-performance
+    details:
+      definition: The middle value when results are placed in order. Half of the values are at or below it and half
+        are at or above it.
+      not_the_same_as: The mean, which can be pulled up or down by a few extreme values.
+      example: For waits of 1, 2, 3, 4 and 40 days, the median is 3 and the mean is 10.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO topic:service-performance
+    last_verified: null
+  - slug: backlog
+    name: Backlog
+    category: Data literacy
+    summary: Accepted work that has not been completed at a stated time.
+    topics:
+      - service-performance
+      - operations
+    details:
+      definition: Accepted work that has not been completed at a stated time. It grows when more work arrives than
+        leaves.
+      not_the_same_as: Demand or the number of requests received.
+      example: 120 open cases plus 35 arrivals less 25 closures leaves 130.
+    sources:
+      - applied-insight-synthetic
+    related:
+      - RELATED_TO topic:service-performance
+    last_verified: null
+  - slug: identity-proofing
+    name: Identity proofing
+    category: Digital trust
+    summary: Collecting and checking evidence that a person is who they claim to be.
+    topics:
+      - identity
+    details:
+      definition: Collecting and checking evidence that a person is who they claim to be. It is usually done before
+        or during account setup.
+      not_the_same_as: Authentication, which checks that the same account holder has returned.
+      example: A program compares approved evidence before allowing a high-risk change.
+    sources:
+      - nist-800-63
+    related:
+      - RELATED_TO topic:identity
+    last_verified: null
+  - slug: authentication
+    name: Authentication
+    category: Digital trust
+    summary: Checking that a person or system controls the account or credential it presents.
+    topics:
+      - identity
+    details:
+      definition: Checking that a person or system controls the account or credential it presents. It happens when
+        someone signs in.
+      not_the_same_as: Authorization, which decides what the account may do.
+      example: A resident uses a security key to sign in to a benefits account.
+    sources:
+      - nist-800-63
+    related:
+      - RELATED_TO control:accessible-authentication
+    last_verified: null
+  - slug: authorization
+    name: Authorization (access)
+    category: Digital trust
+    summary: Deciding which information or actions an authenticated person or system may use.
+    topics:
+      - identity
+    details:
+      definition: Deciding which information or actions an authenticated person or system may use. Rights should
+        match the person's role.
+      not_the_same_as: A law that authorizes a public program, which is a different use of the word.
+      example: A clerk can view a case but cannot approve a payment.
+    sources:
+      - nist-800-53
+    related:
+      - RELATED_TO control:least-privilege
+    last_verified: null
+  - slug: phishing-resistant-mfa
+    name: Phishing-resistant multifactor authentication
+    category: Digital trust
+    summary: A strong sign-in method tied to the genuine site or service.
+    topics:
+      - identity
+    details:
+      definition: A strong sign-in method tied to the genuine site or service. A fake site cannot capture a reusable
+        code from the user.
+      not_the_same_as: Any login with two steps. Codes sent by text can still be tricked out of a user.
+      example: An employee signs in with a hardware security key.
+    sources:
+      - cisa-mfa
+      - nist-800-63
+    related:
+      - RELATED_TO control:phishing-resistant-mfa
+    last_verified: null
+  - slug: data-minimization
+    name: Data minimization
+    category: Digital trust
+    summary: Limiting the collection, use and storage of information to what a defined purpose needs.
+    topics:
+      - privacy
+      - data-governance
+    details:
+      definition: Limiting the collection, use and storage of information to what a defined purpose needs. Fewer
+        details mean less to protect and explain.
+      not_the_same_as: Destroying official records before their approved period ends.
+      example: A form asks whether an applicant is an adult and does not ask for a birth date.
+    sources:
+      - nist-privacy
+    related:
+      - RELATED_TO control:data-minimization
+    last_verified: null
+  - slug: privacy-impact-assessment
+    name: Privacy impact assessment
+    category: Digital trust
+    summary: A review of how a system or practice handles personal information and what risks follow.
+    topics:
+      - privacy
+    details:
+      definition: A review of how a system or practice handles personal information and what risks follow. It works
+        best while the design can still change.
+      not_the_same_as: A security test or a privacy notice.
+      example: A team drops two fields from a planned form after reviewing their purpose.
+    sources:
+      - nist-privacy
+    related:
+      - RELATED_TO control:privacy-impact-assessment
+    last_verified: null
+  - slug: public-record
+    name: Public record
+    category: Digital trust
+    summary: Information that documents public business and is managed under records law.
+    topics:
+      - records
+    details:
+      definition: Information that documents public business and is managed under records law. The legal definition
+        differs by government.
+      not_the_same_as: A document that everyone may see at once. Some public records contain protected information.
+      example: An email approving a purchase may be a record even though it is not on paper.
+    sources:
+      - nara-records
+    related:
+      - RELATED_TO topic:records
+    last_verified: null
+  - slug: retention-schedule
+    name: Retention schedule
+    category: Digital trust
+    summary: An approved rule for how long groups of records are kept and what happens afterward.
+    topics:
+      - records
+    details:
+      definition: An approved rule for how long groups of records are kept and what happens afterward. It replaces
+        personal habit with a shared rule.
+      not_the_same_as: A backup schedule, which says how often copies are made.
+      example: Routine receipts are kept for a set period and then destroyed under the schedule.
+    sources:
+      - nara-records
+    related:
+      - RELATED_TO control:records-retention-scheduling
+    last_verified: null
+  - slug: essential-record
+    name: Essential record
+    category: Digital trust
+    summary: A record needed to carry on critical functions or protect rights during and after an emergency.
+    topics:
+      - records
+      - continuity
+    details:
+      definition: A record needed to carry on critical functions or protect rights during and after an emergency.
+        Its importance may be temporary.
+      not_the_same_as: A permanent record, which has lasting value.
+      example: A current emergency contact list is essential today but may be replaced next month.
+    sources:
+      - nara-essential
+    related:
+      - RELATED_TO recordclass:essential-record
+    last_verified: null
+  - slug: foia
+    name: Freedom of Information Act (FOIA)
+    category: Digital trust
+    summary: The federal law that lets people request records from federal executive branch agencies, subject to
+      exemptions.
+    topics:
+      - records
+    details:
+      definition: The federal law that lets people request records from federal executive branch agencies, subject
+        to exemptions. It does not govern state or local records.
+      not_the_same_as: State public records laws, which have their own rules.
+      example: A request to a city office relies on state law, not on federal FOIA.
+    sources:
+      - foia-gov
+    related:
+      - RELATED_TO regulation:foia
+    last_verified: null
+  - slug: audit-log
+    name: Audit log
+    category: Digital trust
+    summary: A time-ordered record of important actions in a system.
+    topics:
+      - identity
+      - records
+    details:
+      definition: A time-ordered record of important actions in a system. It helps people review who did what and
+        when.
+      not_the_same_as: An audit, which is an independent examination.
+      example: A log shows that a retention date was changed and which role changed it.
+    sources:
+      - nist-800-53
+    related:
+      - RELATED_TO control:audit-logging
+    last_verified: null
+  - slug: human-review
+    name: Meaningful human review
+    category: Digital trust
+    summary: Examination by a person with the time, information and authority to change an outcome.
+    topics:
+      - responsible-ai
+    details:
+      definition: Examination by a person with the time, information and authority to change an outcome. It matters
+        most when a decision affects rights or services.
+      not_the_same_as: A person clicking approve on every suggestion.
+      example: A trained reviewer rejects a tool's suggestion after reading the case facts.
+    sources:
+      - nist-ai-rmf
+    related:
+      - RELATED_TO control:responsible-ai-governance
+    last_verified: null
+  - slug: continuity-of-operations
+    name: Continuity of operations
+    category: Resilience
+    summary: Planning and practice that allow essential work to go on during a disruption.
+    topics:
+      - continuity
+    details:
+      definition: Planning and practice that allow essential work to go on during a disruption. It covers people,
+        places, records, suppliers and technology.
+      not_the_same_as: Emergency response, which deals first with immediate danger.
+      example: Staff move to another site and use a paper log to accept urgent requests.
+    sources:
+      - fema-continuity
+    related:
+      - RELATED_TO topic:continuity
+    last_verified: null
+  - slug: business-impact-analysis
+    name: Business impact analysis
+    category: Resilience
+    summary: A study of how harm grows when functions stop and what each function needs.
+    topics:
+      - continuity
+    details:
+      definition: A study of how harm grows when functions stop and what each function needs. It helps set recovery
+        priorities.
+      not_the_same_as: A risk list or a financial audit.
+      example: A review finds that benefit card replacement must resume before newsletters.
+    sources:
+      - nist-800-34
+    related:
+      - RELATED_TO control:business-impact-analysis
+    last_verified: null
+  - slug: recovery-time-objective
+    name: Recovery time objective (RTO)
+    category: Resilience
+    summary: The target time for making a function or system usable after an interruption.
+    topics:
+      - continuity
+    details:
+      definition: The target time for making a function or system usable after an interruption. A test should show
+        whether it can be met.
+      not_the_same_as: The recovery point objective, which concerns lost data.
+      example: A records search must be usable again within eight hours.
+    sources:
+      - nist-800-34
+    related:
+      - RELATED_TO control:prioritized-restoration
+    last_verified: null
+  - slug: recovery-point-objective
+    name: Recovery point objective (RPO)
+    category: Resilience
+    summary: The most recent data loss, measured in time, that an organization aims to accept.
+    topics:
+      - continuity
+    details:
+      definition: The most recent data loss, measured in time, that an organization aims to accept. It guides how
+        often data are copied.
+      not_the_same_as: The recovery time objective, which concerns how soon service returns.
+      example: A one-hour objective cannot be met with one backup a day.
+    sources:
+      - nist-800-34
+    related:
+      - RELATED_TO control:offline-backups
+    last_verified: null
+  - slug: reconciliation
+    name: Reconciliation
+    category: Resilience
+    summary: Comparing records from two sources and resolving differences.
+    topics:
+      - continuity
+      - finance
+    details:
+      definition: Comparing records from two sources and resolving differences. After an outage it links temporary
+        records to the main system.
+      not_the_same_as: Simply entering all paper forms again, which can create duplicates.
+      example: Forty numbered paper receipts are matched to forty new system entries.
+    sources:
+      - gao-green-book
+      - nist-800-34
+    related:
+      - RELATED_TO control:manual-workaround-procedures
+    last_verified: null
+  - slug: accommodation
+    name: Accommodation
+    category: Resilience
+    summary: A change or aid that helps a person with a disability take part or receive a service on equal terms.
+    topics:
+      - accessibility
+    details:
+      definition: A change or aid that helps a person with a disability take part or receive a service on equal
+        terms. The right choice depends on the person and the task.
+      not_the_same_as: A favor, or one standard solution for everyone with the same disability.
+      example: An office arranges a qualified sign language interpreter for a hearing.
+    sources:
+      - ada-gov
+    related:
+      - RELATED_TO service:disability-accommodation-request
+    last_verified: null
+  - slug: plain-language
+    name: Plain language
+    category: Resilience
+    summary: Writing and design that let intended readers find, understand and use information.
+    topics:
+      - accessibility
+      - digital-services
+    details:
+      definition: Writing and design that let intended readers find, understand and use information. It puts the
+        main point and action first.
+      not_the_same_as: Leaving out important facts or talking down to readers.
+      example: '"Bring your permit number to the counter by May 6" replaces a long notice.'
+    sources:
+      - plainlanguage
+    related:
+      - RELATED_TO regulation:plain-writing-act
+    last_verified: null
+  - slug: assistive-technology
+    name: Assistive technology
+    category: Resilience
+    summary: Tools that help people with disabilities perform tasks.
+    topics:
+      - accessibility
+      - digital-services
+    details:
+      definition: Tools that help people with disabilities perform tasks. Examples include screen readers, switches,
+        captions and hearing devices.
+      not_the_same_as: An accessible website. A site must also be built to work with these tools.
+      example: A resident completes a form with a keyboard and a screen reader.
+    sources:
+      - section508
+      - access-board
+    related:
+      - RELATED_TO control:accessibility-conformance-review
+    last_verified: null
+  - slug: tabletop-exercise
+    name: Tabletop exercise
+    category: Resilience
+    summary: A guided discussion of roles and decisions in response to a scenario.
+    topics:
+      - continuity
+    details:
+      definition: A guided discussion of roles and decisions in response to a scenario. It is a low-risk way to
+        check a plan.
+      not_the_same_as: A live test of systems or a full-scale exercise.
+      example: Managers discuss who can approve paper processing during a fictional outage.
+    sources:
+      - fema-hseep
+    related:
+      - RELATED_TO control:recovery-testing
+    last_verified: null
+  - slug: corrective-action
+    name: Corrective action
+    category: Resilience
+    summary: A specific change made to fix a finding, with an owner and a due date.
+    topics:
+      - continuity
+      - operations
+    details:
+      definition: A specific change made to fix a finding, with an owner and a due date. A later check shows whether
+        it worked.
+      not_the_same_as: A proposed remedy that no one has carried out.
+      example: The office manager checks a contact list each quarter and logs the date.
+    sources:
+      - fema-hseep
+      - gao-green-book
+    related:
+      - RELATED_TO control:after-action-improvement
+    last_verified: null
+  - slug: single-point-of-failure
+    name: Single point of failure
+    category: Resilience
+    summary: A part whose loss stops a whole function because no working alternative exists.
+    topics:
+      - ecosystem
+      - continuity
+    details:
+      definition: A part whose loss stops a whole function because no working alternative exists. It can be a person,
+        tool, supplier or place.
+      not_the_same_as: Any important or busy part. A busy part may have a tested backup.
+      example: Only one employee knows how to approve urgent payments.
+    sources:
+      - nist-800-34
+    related:
+      - RELATED_TO control:dependency-mapping
+    last_verified: null
+  - slug: service-dependency
+    name: Service dependency
+    category: Resilience
+    summary: A relationship in which one service needs another to work as intended.
+    topics:
+      - ecosystem
+    details:
+      definition: A relationship in which one service needs another to work as intended. The need may be immediate,
+        delayed or conditional.
+      not_the_same_as: Similarity or shared location, which does not show that one needs the other.
+      example: School meals depend on food delivery, refrigeration and staff.
+    sources:
+      - cisa-sectors
+    related:
+      - RELATED_TO topic:ecosystem
+    last_verified: null
+  - slug: synthetic-data
+    name: Synthetic data
+    category: Resilience
+    summary: Made-up data used for teaching, testing or modeling.
+    topics:
+      - responsible-ai
+      - data-governance
+    details:
+      definition: Made-up data used for teaching, testing or modeling. It should be clearly labeled wherever it
+        appears.
+      not_the_same_as: Observed data or an official estimate.
+      example: Cedar County and its request counts are fictional.
+    sources:
+      - applied-insight-synthetic
+    related:
+      - RELATED_TO topic:data-governance
+    last_verified: null

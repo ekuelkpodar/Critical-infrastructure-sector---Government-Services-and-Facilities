@@ -1,0 +1,119 @@
+table: simulation_models
+items:
+- slug: records-processing
+  name: Records request processing
+  category: Teaching lab
+  summary: Three searches run in parallel. See which one sets the delivery day.
+  details:
+    question: What happens to the delivery day if only one search is faster?
+    assumptions:
+    - All three searches start together on day one.
+    - Review starts after the last search.
+    - Days are simulation days, not legal deadlines.
+    limits:
+    - Synthetic data only. Results do not predict a real service.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - RELATED_TO service:public-records-request
+  last_verified: null
+- slug: service-backlog
+  name: Service backlog
+  category: Teaching lab
+  summary: A queue grows when more cases arrive than staff can close.
+  details:
+    question: How much capacity clears a backlog, and how long does it take?
+    assumptions:
+    - Arrivals are counted before work starts.
+    - Cases are interchangeable and take equal effort.
+    - Staff cannot close more cases than are waiting.
+    limits:
+    - Synthetic data only. Results do not predict a real service.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - RELATED_TO service:benefits-intake
+  last_verified: null
+- slug: budget-execution
+  name: Budget execution
+  category: Teaching lab
+  summary: Follow authority, obligations and outlays as payments are delayed.
+  details:
+    question: Does a payment delay change how much was obligated?
+    assumptions:
+    - One award in one fiscal year, with no opening balance.
+    - Payments are equal and two months apart.
+    - Amounts match the fictional grant in Follow a public dollar.
+    limits:
+    - Synthetic data only. Results do not predict a real service.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - RELATED_TO service:grant-application-administration
+  last_verified: null
+- slug: accessible-channels
+  name: Accessible service channels
+  category: Teaching lab
+  summary: Move delayed online requests to other channels without losing anyone.
+  details:
+    question: Who is still waiting when a channel is interrupted?
+    assumptions:
+    - Each request is counted once.
+    - A transfer needs consent and an accessible alternative.
+    - Telephone is tried before in-person service.
+    limits:
+    - Synthetic data only. Results do not predict a real service.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - RELATED_TO service:nonemergency-311
+  last_verified: null
+- slug: learning-continuity
+  name: Learning continuity
+  category: Teaching lab
+  summary: Count students reached by online and printed materials without double counting.
+  details:
+    question: What can be said when the overlap is unknown?
+    assumptions:
+    - The cohort is fictional and has no student records.
+    - Reach means access to materials, not learning.
+    limits:
+    - Synthetic data only. Results do not predict a real service.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - RELATED_TO service:student-support-services
+  last_verified: null
+- slug: preventive-maintenance
+  name: Preventive maintenance
+  category: Teaching lab
+  summary: Compare labor-hours with calendar days for planned and reactive work.
+  details:
+    question: When does planned work finish, and how does reactive work compare?
+    assumptions:
+    - Work can be split across days.
+    - The reactive multiplier is a teaching assumption.
+    limits:
+    - Synthetic data only. Results do not predict a real service.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - RELATED_TO service:facility-maintenance-request
+  last_verified: null
+- slug: service-network
+  name: Synthetic service network
+  category: Teaching lab
+  summary: Measure how much demand an abstract service chain meets as it recovers.
+  details:
+    question: How much of the total demand was served?
+    assumptions:
+    - The network has four abstract categories.
+    - Outages in random mode are independent.
+    - It cannot import a real network.
+    limits:
+    - Synthetic data only. Results do not predict a real service.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - RELATED_TO topic:continuity
+  last_verified: null

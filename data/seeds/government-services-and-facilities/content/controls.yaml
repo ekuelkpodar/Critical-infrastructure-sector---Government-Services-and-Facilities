@@ -1,0 +1,2252 @@
+table: security_controls
+sources: []
+items:
+  - slug: governance-roles
+    name: Named roles and decision rights
+    category: Govern
+    summary: Write down who decides, who does the work and who checks it, so responsibility does not vanish when
+      a person leaves.
+    topics:
+      - institutions
+      - roles
+      - workforce
+    details:
+      csf_function: Govern
+      objective: Every important risk and service decision has one accountable role and a backup.
+      owner_role: Agency head or city, county or district manager
+      relevant_services:
+        - benefits-intake
+        - court-filing-administration
+      implementation_checklist:
+        - List the decisions that matter most, such as accepting a risk, closing an office or approving an emergency
+          purchase.
+        - Assign one accountable role and one backup role to each decision.
+        - Record the legal source or delegation letter behind each authority.
+        - Separate the people who run a control from the people who review it.
+        - Confirm assignments again whenever someone in a listed role leaves.
+      evidence:
+        - Signed decision-rights table with role titles
+        - Current delegation letters
+        - Minutes showing the group that reviews risk decisions
+      review_frequency: Every year and within 30 days of a leadership change
+      effectiveness_measure: Percentage of listed decisions with both a current accountable role holder and a named
+        backup, out of all listed decisions. Target 100 percent.
+      limitations: A chart shows who should decide. It does not prove they have the time, skill or budget, and it
+        cannot override authority set by charter or statute.
+      linked_exercise: 'Tabletop: the top official is unreachable for 24 hours and a service center must close.
+        Participants show who may decide and where that authority is written.'
+    sources:
+      - applied-insight-editorial
+      - nist-csf
+    related:
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:court-filing-administration
+      - EVIDENCED_BY regulation:nist-csf-2
+      - EVIDENCED_BY regulation:fcd-1
+    last_verified: null
+  - slug: risk-register
+    name: Shared risk register
+    category: Govern
+    summary: Keep one ranked list of risks to services, records, money and buildings, with an owner and next step
+      for each.
+    topics:
+      - service-performance
+      - operations
+    details:
+      csf_function: Govern
+      objective: Leaders compare different kinds of risk side by side and can see which ones they have chosen to
+        accept.
+      owner_role: Risk manager or deputy administrator
+      relevant_services:
+        - benefits-intake
+        - facility-maintenance-request
+      implementation_checklist:
+        - Describe each risk as a cause, an event and an effect on a service.
+        - Score likelihood and impact on one scale used by every department.
+        - Name an owner, a planned treatment and a due date.
+        - Record accepted risks with the approver's role and an expiry date.
+        - Bring the top risks and overdue actions to leadership each quarter.
+      evidence:
+        - Dated register with version history
+        - Quarterly leadership review notes
+        - Risk acceptance forms with expiry dates
+      review_frequency: Quarterly, and after a serious incident
+      effectiveness_measure: Percentage of high-rated risks whose next action is on time, out of all high-rated
+        risks on the register, measured quarterly.
+      limitations: Scores are judgments and can look more exact than they are. A register does not reduce risk until
+        someone funds and completes the work.
+      linked_exercise: 'Tabletop: three departments each present one top risk and compete for the same limited fund.
+        The group ranks them and records why.'
+    sources:
+      - applied-insight-editorial
+      - nist-csf
+    related:
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:facility-maintenance-request
+      - EVIDENCED_BY regulation:nist-csf-2
+      - EVIDENCED_BY regulation:fisma-2014
+    last_verified: null
+  - slug: policy-lifecycle
+    name: Policy lifecycle management
+    category: Govern
+    summary: Give every policy an owner, a review date and a retirement step so staff are not following rules that
+      no longer apply.
+    topics:
+      - institutions
+      - records
+    details:
+      csf_function: Govern
+      objective: Staff can find the current policy quickly, and outdated versions are withdrawn but preserved as
+        records.
+      owner_role: Policy coordinator or clerk
+      relevant_services:
+        - public-meeting-notice
+        - student-enrollment
+      implementation_checklist:
+        - Create an index of policies with owner, approval date and next review date.
+        - Use a standard template with purpose, scope, duties and exceptions.
+        - Ask the staff who carry out the policy to test a draft before approval.
+        - Publish the current version in one place and remove duplicate copies.
+        - Keep superseded versions according to the retention schedule.
+      evidence:
+        - Policy index
+        - Approval records for the current version
+        - Exception log
+      review_frequency: Index twice a year; each policy at least every three years
+      effectiveness_measure: Percentage of policies reviewed by their due date, out of all active policies in the
+        index.
+      limitations: A current policy is not the same as a followed policy. Practice has to be checked separately,
+        and some rules can be changed only by a governing board or legislature.
+      linked_exercise: 'Tabletop: a front counter receives two conflicting versions of a fee waiver policy. Staff
+        find the valid one and trace who approved it.'
+    sources:
+      - applied-insight-editorial
+      - nist-csf
+    related:
+      - SUPPORTS service:public-meeting-notice
+      - SUPPORTS service:student-enrollment
+      - EVIDENCED_BY regulation:federal-records-act
+      - EVIDENCED_BY regulation:state-public-records-laws
+    last_verified: null
+  - slug: legal-applicability-register
+    name: Legal applicability register
+    category: Govern
+    summary: List which laws, regulations and grant terms apply to each service, and which commonly cited ones do
+      not.
+    topics:
+      - jurisdictions
+      - institutions
+    details:
+      csf_function: Govern
+      objective: The organization can show why a rule applies, who confirmed it and what duty follows from it.
+      owner_role: General counsel or compliance officer
+      relevant_services:
+        - public-records-request
+        - disability-accommodation-request
+        - grant-application-administration
+      implementation_checklist:
+        - List services and note jurisdiction, funding source and type of organization.
+        - For each service, record the governing federal, state, tribal and local rules.
+        - Write down rules often assumed to apply that do not, such as federal FOIA for a city record.
+        - Link each duty to an owner, a deadline and a source page.
+        - Have counsel confirm entries and note the date checked.
+      evidence:
+        - Register with source links and dates checked
+        - Counsel confirmation notes
+        - Change log for new laws and grant terms
+      review_frequency: Every six months and when a new grant, law or service starts
+      effectiveness_measure: Percentage of services with an entry confirmed by counsel in the past 12 months, out
+        of all services in the service inventory.
+      limitations: The register is a planning tool and not legal advice. Laws change between reviews, and close
+        questions still need a lawyer.
+      linked_exercise: 'Tabletop: a new federal grant supports a city program. The team lists which terms now apply,
+        which do not and who will track the reports.'
+    sources:
+      - applied-insight-editorial
+      - applied-insight-synthetic
+    related:
+      - SUPPORTS service:public-records-request
+      - SUPPORTS service:disability-accommodation-request
+      - SUPPORTS service:grant-application-administration
+      - EVIDENCED_BY regulation:ada-title-ii
+      - EVIDENCED_BY regulation:uniform-guidance-2cfr200
+      - EVIDENCED_BY regulation:state-public-records-laws
+    last_verified: null
+  - slug: service-inventory-ownership
+    name: Service inventory with owners
+    category: Govern
+    summary: Keep a plain list of every public service, who owns it, how people reach it and what it depends on.
+    topics:
+      - service-performance
+      - digital-services
+    details:
+      csf_function: Govern
+      objective: No service is unowned, and changes or outages can be traced to a responsible person.
+      owner_role: Service performance manager or chief operating officer
+      relevant_services:
+        - nonemergency-311
+        - business-license
+        - public-records-request
+      implementation_checklist:
+        - List services by the name the public uses, not by department name.
+        - Record an owner, legal authority, channels, languages and hours.
+        - Note volume, promised response time and actual response time.
+        - Link the systems, records, vendors and buildings each service needs.
+        - Compare the list with the website and phone menu to find gaps.
+      evidence:
+        - Published service list
+        - Owner sign-off for each entry
+        - Reconciliation notes against web and phone listings
+      review_frequency: Twice a year
+      effectiveness_measure: Percentage of services with a confirmed owner and a response-time figure updated in
+        the past 12 months, out of all listed services.
+      limitations: An inventory goes stale quickly without someone paid to maintain it. It also says little about
+        quality unless measures are attached.
+      linked_exercise: 'Tabletop: a resident asks for a service no one recognizes. Participants use the inventory
+        to find the owner within ten minutes.'
+    sources:
+      - applied-insight-editorial
+      - digital-gov
+    related:
+      - SUPPORTS service:nonemergency-311
+      - SUPPORTS service:business-license
+      - SUPPORTS service:public-records-request
+      - EVIDENCED_BY regulation:idea
+      - EVIDENCED_BY regulation:evidence-act
+    last_verified: null
+  - slug: third-party-assurance
+    name: Third-party assurance
+    category: Govern
+    summary: Check that vendors and grant partners can protect information and keep a service running, before the
+      agreement and during it.
+    topics:
+      - procurement
+      - grants
+      - cloud
+    details:
+      csf_function: Govern
+      objective: The agency knows which outside parties are critical, what evidence supports trust in them and what
+        happens if they fail.
+      owner_role: Vendor risk lead with the contracting officer
+      relevant_services:
+        - vendor-registration
+        - school-meals
+        - payment-processing-refunds
+      implementation_checklist:
+        - Rank suppliers by the harm a failure would cause to people or services.
+        - Ask for evidence matched to the rank, such as an independent audit or recovery test result.
+        - Write notice, access, data return and exit duties into the agreement.
+        - Track open findings with a due date and a contact.
+        - Rehearse replacing at least one critical supplier.
+      evidence:
+        - Ranked supplier list
+        - Assurance reports with reviewer notes
+        - Tracking sheet for open findings
+        - Exit plan for each critical supplier
+      review_frequency: Yearly for critical suppliers; at renewal for others
+      effectiveness_measure: Percentage of critical suppliers with evidence reviewed in the past 12 months and no
+        overdue high-rated finding, out of all critical suppliers.
+      limitations: Reports describe a past period and may leave out the service you use. Small local suppliers may
+        need a simpler check than a formal audit.
+      linked_exercise: 'Tabletop: a payment vendor announces it will stop service in ten days. The team uses the
+        exit plan to protect data and keep payments moving.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-161
+    related:
+      - SUPPORTS service:vendor-registration
+      - SUPPORTS service:school-meals
+      - SUPPORTS service:payment-processing-refunds
+      - EVIDENCED_BY regulation:nist-sp-800-161
+      - EVIDENCED_BY regulation:uniform-guidance-2cfr200
+      - EVIDENCED_BY regulation:single-audit-act
+    last_verified: null
+  - slug: secure-procurement
+    name: Security and accessibility in procurement
+    category: Govern
+    summary: Put security, accessibility, privacy and exit needs into the solicitation, where they can still affect
+      price and choice.
+    topics:
+      - procurement
+      - accessibility
+    details:
+      csf_function: Govern
+      objective: Purchased products meet stated needs that were scored before award and checked before acceptance.
+      owner_role: Contracting officer with IT and accessibility reviewers
+      relevant_services:
+        - procurement-solicitation
+        - vendor-registration
+      implementation_checklist:
+        - Keep a short menu of standard requirements scaled to risk and cost.
+        - Bring security, privacy, records and accessibility staff in before the solicitation is posted.
+        - Ask bidders to demonstrate key requirements and not only assert them.
+        - Score the answers and keep the scoring sheets.
+        - Test the delivered product against the requirements before final payment.
+      evidence:
+        - Solicitation with requirement language
+        - Evaluation score sheets
+        - Acceptance test results
+      review_frequency: Standard language yearly; each purchase at planning, evaluation and acceptance
+      effectiveness_measure: Percentage of technology purchases above the local threshold accepted with completed
+        security and accessibility tests, out of all such purchases in the year.
+      limitations: Strict language can shrink the bidder pool or raise prices. Purchases on small-dollar cards may
+        skip this step unless they are sampled separately.
+      linked_exercise: 'Tabletop: the lowest bidder cannot show keyboard access to its product. The panel applies
+        the published criteria and documents the decision.'
+    sources:
+      - applied-insight-editorial
+      - section508
+      - acquisition-gov
+    related:
+      - SUPPORTS service:procurement-solicitation
+      - SUPPORTS service:vendor-registration
+      - SUBJECT_TO regulation:far
+      - EVIDENCED_BY regulation:section-508
+      - EVIDENCED_BY regulation:nist-sp-800-161
+    last_verified: null
+  - slug: responsible-ai-governance
+    name: Responsible AI governance
+    category: Govern
+    summary: Decide who may use AI tools, for what, with which safeguards, and how a person can question the result.
+    topics:
+      - responsible-ai
+      - privacy
+      - service-performance
+    details:
+      csf_function: Govern
+      objective: AI use is known, justified and reviewed, and people keep a clear path to a human decision.
+      owner_role: Chief AI officer or designated AI review group
+      relevant_services:
+        - benefits-intake
+        - language-access-support
+        - nonemergency-311
+      implementation_checklist:
+        - Keep an inventory of AI uses, including features switched on inside existing products.
+        - Rate each use by its possible effect on rights, benefits, safety and access.
+        - Test accuracy and error patterns on local cases before launch, including for different groups of users.
+        - Tell people when AI materially shapes an interaction or decision, and offer human review.
+        - Set limits on entering personal or confidential data.
+        - Define the conditions for pausing or ending a use.
+      evidence:
+        - AI use inventory
+        - Pre-launch test report
+        - Records of human reviews and overturned results
+      review_frequency: Quarterly inventory check; yearly for high-impact uses
+      effectiveness_measure: Percentage of high-impact AI uses with a completed pre-launch test and a human review
+        route, out of all high-impact uses in the inventory.
+      limitations: Tests on past cases may miss new conditions, and staff can lean too heavily on a confident answer.
+        Some uses are unsuitable even when accurate.
+      linked_exercise: 'Tabletop: a translation assistant gives a wrong deadline to many applicants. The group decides
+        on a pause, corrected notices and how to find those affected.'
+    sources:
+      - applied-insight-editorial
+      - nist-ai-rmf
+    related:
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:language-access-support
+      - SUPPORTS service:nonemergency-311
+      - EVIDENCED_BY regulation:nist-ai-rmf
+      - EVIDENCED_BY regulation:privacy-act
+    last_verified: null
+  - slug: cloud-governance
+    name: Cloud service governance
+    category: Govern
+    summary: Control who can start cloud services, which data may go there and who is responsible for each setting.
+    topics:
+      - cloud
+      - procurement
+      - data-governance
+    details:
+      csf_function: Govern
+      objective: Every cloud service has an owner, an approved data level, a cost limit and a way out.
+      owner_role: Chief information officer
+      relevant_services:
+        - open-data-publication
+        - library-digital-access
+      implementation_checklist:
+        - List all cloud accounts, including free trials and department purchases.
+        - Write a shared responsibility sheet for each service.
+        - Approve the types of data each service may hold.
+        - Set spending alerts and a named budget owner.
+        - Test exporting data in a usable format before relying on the service.
+      evidence:
+        - Cloud account inventory
+        - Shared responsibility sheets
+        - Export test record
+        - Monthly cost report
+      review_frequency: Quarterly
+      effectiveness_measure: Percentage of cloud services with an approved data level and a data export test in
+        the past 12 months, out of all cloud services found.
+      limitations: Central approval can push staff toward unapproved tools if it is slow. A provider's certification
+        covers the provider's part and not the customer's settings.
+      linked_exercise: 'Tabletop: a department''s card pays for an unknown file-sharing service that holds resident
+        data. The team brings it under control or closes it safely.'
+    sources:
+      - applied-insight-editorial
+      - fedramp
+    related:
+      - SUPPORTS service:open-data-publication
+      - SUPPORTS service:library-digital-access
+      - EVIDENCED_BY regulation:fedramp-authorization-act
+      - EVIDENCED_BY regulation:nist-sp-800-161
+    last_verified: null
+  - slug: asset-inventory
+    name: Hardware, software and equipment inventory
+    category: Identify
+    summary: Know what devices, software and building systems exist, who owns them and when support ends.
+    topics:
+      - digital-services
+      - ownership
+    details:
+      csf_function: Identify
+      objective: The organization can find any asset that supports a service and see whether it is still supported.
+      owner_role: IT asset manager with the facilities lead
+      relevant_services:
+        - facility-maintenance-request
+        - library-digital-access
+      implementation_checklist:
+        - Combine purchase, network and facilities lists into one record.
+        - Give each item an owner, a location type and a linked service.
+        - Record support end dates and replacement plans.
+        - Check a random sample in person against the list.
+        - Update the list when items are bought, moved, loaned or retired.
+      evidence:
+        - Inventory export with dates
+        - Sample check results
+        - Replacement plan for unsupported items
+      review_frequency: Monthly automated update; physical sample twice a year
+      effectiveness_measure: Percentage of sampled items found in the inventory with correct owner and status, out
+        of all items in the random sample.
+      limitations: Discovery tools miss equipment that is off, remote or on a separate network. A detailed inventory
+        is sensitive and should not be public.
+      linked_exercise: 'Tabletop: a maker announces the end of support for a common device. The team counts affected
+        units and services in one hour.'
+    sources:
+      - applied-insight-editorial
+      - nist-csf
+      - nist-800-53
+    related:
+      - SUPPORTS service:facility-maintenance-request
+      - SUPPORTS service:library-digital-access
+      - SUBJECT_TO regulation:fisma-2014
+      - EVIDENCED_BY regulation:nist-csf-2
+      - EVIDENCED_BY regulation:federal-property-act
+    last_verified: null
+  - slug: data-inventory-classification
+    name: Data inventory and classification
+    category: Identify
+    summary: List the main data sets, how sensitive they are, why they are held and who may share them.
+    topics:
+      - data-governance
+      - privacy
+    details:
+      csf_function: Identify
+      objective: Staff can tell public data from restricted data and handle each properly.
+      owner_role: Chief data officer or records officer
+      relevant_services:
+        - open-data-publication
+        - student-enrollment
+        - vital-records-certificate
+      implementation_checklist:
+        - List data sets by service, with source, purpose and steward.
+        - Use three or four sensitivity levels with plain examples.
+        - Note legal limits, sharing agreements and retention.
+        - Label files and reports where the tools allow it.
+        - Review a data set for identifying details before publishing it.
+      evidence:
+        - Data inventory
+        - Classification guide with examples
+        - Pre-publication review record
+      review_frequency: Yearly, and when a system or sharing agreement is added
+      effectiveness_measure: Percentage of listed data sets with a steward, sensitivity level and retention rule,
+        out of all listed data sets.
+      limitations: Labels depend on people applying them. Data that seem harmless alone can identify someone when
+        combined with other data.
+      linked_exercise: 'Tabletop: a team wants to publish service request data. Participants decide which columns
+        to remove, group or withhold and explain why.'
+    sources:
+      - applied-insight-editorial
+      - nist-privacy
+    related:
+      - SUPPORTS service:open-data-publication
+      - SUPPORTS service:student-enrollment
+      - SUPPORTS service:vital-records-certificate
+      - EVIDENCED_BY regulation:evidence-act
+      - EVIDENCED_BY regulation:nist-privacy-framework
+      - EVIDENCED_BY regulation:ferpa
+    last_verified: null
+  - slug: business-impact-analysis
+    name: Business impact analysis
+    category: Identify
+    summary: Work out how quickly each service must return and what harm grows while it is down.
+    topics:
+      - continuity
+      - service-performance
+    details:
+      csf_function: Identify
+      objective: Recovery priorities rest on the effect on people and legal deadlines, not on which department speaks
+        loudest.
+      owner_role: Continuity coordinator
+      relevant_services:
+        - benefits-intake
+        - school-meals
+        - payment-processing-refunds
+      implementation_checklist:
+        - Interview service owners about harm after one hour, one day, one week and one month.
+        - Mark dates when an outage would hurt more, such as payroll or enrollment.
+        - Set a maximum tolerable downtime and an acceptable amount of lost data.
+        - List the minimum staff, records, systems and space needed.
+        - Have leadership settle conflicts and approve the ranking.
+      evidence:
+        - Completed impact worksheets
+        - Approved recovery ranking
+        - Seasonal calendar of critical dates
+      review_frequency: Every two years and after major service changes
+      effectiveness_measure: Percentage of priority services whose tested recovery time is within the approved maximum
+        downtime, out of all priority services tested.
+      limitations: Owners tend to rate their own service as most urgent. Estimates of harm are uncertain, and people
+        with the least voice may be missed unless they are asked about directly.
+      linked_exercise: 'Tabletop: power is out in one building on the day before benefit payments. The group applies
+        the ranking and records where it does not fit.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-34
+      - fema-continuity
+    related:
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:school-meals
+      - SUPPORTS service:payment-processing-refunds
+      - EVIDENCED_BY regulation:fcd-1
+      - EVIDENCED_BY regulation:nist-sp-800-34
+    last_verified: null
+  - slug: essential-records-identification
+    name: Essential records identification
+    category: Identify
+    summary: Pick out the small share of records needed to keep operating or to protect people's legal rights.
+    topics:
+      - records
+      - continuity
+    details:
+      csf_function: Identify
+      objective: Essential records can be reached during a disruption, from another place, by people with authority
+        to use them.
+      owner_role: Records officer
+      relevant_services:
+        - vital-records-certificate
+        - archives-research-request
+        - court-filing-administration
+      implementation_checklist:
+        - Ask each priority service which records it could not work without for 30 days.
+        - Separate records needed to operate from records that protect rights, such as titles and payroll.
+        - Note format, location, custodian and how often each changes.
+        - Keep a protected copy away from the original.
+        - Practice retrieving a sample without the primary building or system.
+      evidence:
+        - Essential records list approved by service owners
+        - Location and update schedule for protected copies
+        - Retrieval test results
+      review_frequency: Yearly
+      effectiveness_measure: Percentage of sampled essential records retrieved from the protected copy within the
+        target time, out of all records sampled.
+      limitations: Labeling too much as essential makes the list useless. Paper-only records may take years to copy,
+        so interim protection matters.
+      linked_exercise: 'Recovery exercise: retrieve ten essential records using only the alternate location and
+        staff on the backup roster.'
+    sources:
+      - applied-insight-editorial
+      - nara-essential
+      - nara-records
+    related:
+      - SUPPORTS service:vital-records-certificate
+      - SUPPORTS service:archives-research-request
+      - SUPPORTS service:court-filing-administration
+      - EVIDENCED_BY regulation:federal-records-act
+      - EVIDENCED_BY regulation:fcd-1
+    last_verified: null
+  - slug: dependency-mapping
+    name: Dependency mapping
+    category: Identify
+    summary: Show which utilities, networks, vendors, staff skills and other agencies each service relies on.
+    topics:
+      - ecosystem
+      - continuity
+    details:
+      csf_function: Identify
+      objective: Shared points of failure are known before they stop several services at once.
+      owner_role: Continuity coordinator with IT operations
+      relevant_services:
+        - nonemergency-311
+        - school-meals
+        - payment-processing-refunds
+      implementation_checklist:
+        - Start with one priority service and list what it needs to complete one request.
+        - Include power, water, phone, internet, identity, payments, suppliers and other agencies.
+        - Mark items that have no substitute.
+        - Ask outside providers about their own restoration priority and contacts.
+        - Store the map as sensitive and share only what partners need.
+      evidence:
+        - Dependency map for each priority service
+        - List of single points of failure with treatment
+        - Provider contact sheet checked in the past year
+      review_frequency: Yearly and after a disruption shows a missing link
+      effectiveness_measure: Percentage of identified single points of failure with a documented substitute or accepted
+        risk, out of all those identified for priority services.
+      limitations: Maps simplify real conditions, and vendors may not disclose their own suppliers. A public or
+        widely shared map can create risk.
+      linked_exercise: 'Tabletop: phone service fails across a region. Teams trace which services stop, which slow
+        and which can move to another channel.'
+    sources:
+      - applied-insight-editorial
+      - cisa-gsf-sector
+      - nist-800-34
+    related:
+      - SUPPORTS service:nonemergency-311
+      - SUPPORTS service:school-meals
+      - SUPPORTS service:payment-processing-refunds
+      - EVIDENCED_BY regulation:nsm-22
+      - EVIDENCED_BY regulation:nist-sp-800-34
+    last_verified: null
+  - slug: privacy-impact-assessment
+    name: Privacy impact assessment
+    category: Identify
+    summary: Before collecting or reusing personal information, ask whether it is needed, lawful, expected and protected.
+    topics:
+      - privacy
+      - data-governance
+    details:
+      csf_function: Identify
+      objective: Privacy risks are found and reduced while a project can still change.
+      owner_role: Privacy officer
+      relevant_services:
+        - benefits-intake
+        - student-support-services
+      implementation_checklist:
+        - Screen every new form, system or data share with a short set of questions.
+        - Describe what is collected, why, from whom, and who will see it.
+        - Consider harm to individuals, including stigma, denial of service and unwanted contact.
+        - Record changes made to reduce those harms.
+        - Publish a plain summary where law or policy calls for it.
+      evidence:
+        - Completed screening forms
+        - Assessment with decisions and sign-off
+        - Published summary or reason for withholding
+      review_frequency: Before launch or a major change; recheck every three years
+      effectiveness_measure: Percentage of new or changed systems with personal data that had an approved assessment
+        before launch, out of all such launches in the year.
+      limitations: A form filled in at the end of a project changes little. Legal requirements differ by level of
+        government, so a federal template may not fit a local duty.
+      linked_exercise: 'Tabletop: a school support program proposes a new data share. The team finds two fields
+        that are not needed and rewrites the notice.'
+    sources:
+      - applied-insight-editorial
+      - nist-privacy
+    related:
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:student-support-services
+      - SUBJECT_TO regulation:e-government-act
+      - EVIDENCED_BY regulation:privacy-act
+      - EVIDENCED_BY regulation:nist-privacy-framework
+    last_verified: null
+  - slug: accessibility-conformance-review
+    name: Accessibility conformance review
+    category: Identify
+    summary: Test websites, documents, counters and routes against accessibility standards and with disabled users.
+    topics:
+      - accessibility
+      - digital-services
+    details:
+      csf_function: Identify
+      objective: Barriers are found by planned testing and fixed in order of their effect on people.
+      owner_role: Accessibility coordinator
+      relevant_services:
+        - accessible-document-request
+        - disability-accommodation-request
+        - voter-information-publication
+      implementation_checklist:
+        - Rank services and pages by use and consequence.
+        - Combine automated checks with manual keyboard, zoom and screen reader tests.
+        - Invite people with different disabilities to try real tasks, and pay them.
+        - Check the physical route, signs, counter height and assistive listening for in-person services.
+        - Log barriers with severity, owner and due date, and offer an interim alternative.
+      evidence:
+        - Test reports with method and date
+        - Barrier log with closure evidence
+        - Notes from sessions with disabled users
+      review_frequency: Yearly for priority services and before each major release
+      effectiveness_measure: Percentage of high-severity barriers fixed by their due date, out of all high-severity
+        barriers logged in the past 12 months.
+      limitations: Automated tools find only part of the problem. A pass on a technical standard does not prove
+        a service is easy to use, and one tester cannot speak for everyone.
+      linked_exercise: 'Tabletop: a permit form fails with a screen reader on the last day to apply. Staff offer
+        an equal route and extend the time where policy allows.'
+    sources:
+      - applied-insight-editorial
+      - ada-gov
+      - section508
+      - access-board
+    related:
+      - SUPPORTS service:accessible-document-request
+      - SUPPORTS service:disability-accommodation-request
+      - SUPPORTS service:voter-information-publication
+      - SUBJECT_TO regulation:ada-title-ii-web-rule
+      - SUBJECT_TO regulation:section-508
+      - EVIDENCED_BY regulation:help-america-vote-access
+    last_verified: null
+  - slug: facility-condition-assessment
+    name: Facility condition assessment
+    category: Identify
+    summary: Inspect buildings on a schedule, rate their condition the same way each time, and estimate the cost
+      of repair.
+    topics:
+      - maintenance
+      - ownership
+      - heritage
+    details:
+      csf_function: Identify
+      objective: Repair money goes to the building problems that most affect safety and service.
+      owner_role: Facilities director or property manager
+      relevant_services:
+        - facility-maintenance-request
+        - visitor-information
+      implementation_checklist:
+        - Define building systems and a common rating scale.
+        - Inspect on a cycle, with safety systems and heavily used sites first.
+        - Record photos, date, inspector and cost basis for each deficiency.
+        - Set rules for when a repair becomes deferred maintenance and when it is closed.
+        - For historic sites, bring in preservation staff before planning work.
+      evidence:
+        - Inspection reports
+        - Deficiency list with cost basis and date
+        - Quality check of a sample of closed items
+      review_frequency: Every three to five years for each building; yearly for safety items
+      effectiveness_measure: Percentage of building floor area assessed within the planned cycle, out of total owned
+        or maintained floor area.
+      limitations: Visual inspection misses hidden defects. Cost estimates age fast, and a single condition score
+        can hide one dangerous problem in an otherwise good building.
+      linked_exercise: 'Tabletop: funds cover only three of eight urgent repairs. Participants rank them by safety,
+        service effect and cost of delay.'
+    sources:
+      - applied-insight-editorial
+      - gsa-frpp
+      - nps-visits
+    related:
+      - SUPPORTS service:facility-maintenance-request
+      - SUPPORTS service:visitor-information
+      - EVIDENCED_BY regulation:federal-property-act
+      - EVIDENCED_BY regulation:nhpa
+      - EVIDENCED_BY regulation:isc-risk-management
+    last_verified: null
+  - slug: identity-lifecycle
+    name: Identity lifecycle management
+    category: Protect
+    summary: Create, change and remove accounts as people join, move and leave.
+    topics:
+      - identity
+      - workforce
+    details:
+      csf_function: Protect
+      objective: Only current people with a current need have an account, and each account belongs to someone.
+      owner_role: Identity manager with human resources
+      relevant_services:
+        - student-enrollment
+        - court-filing-administration
+      implementation_checklist:
+        - Use the personnel record as the trigger for new, changed and ended access.
+        - Include contractors, volunteers, interns and board members.
+        - Set an end date on temporary accounts.
+        - Remove access on the last working day, faster for a contested departure.
+        - Review shared and service accounts and name an owner.
+      evidence:
+        - Account list matched to the personnel roster
+        - Timed records of access removal
+        - Owner list for shared accounts
+      review_frequency: Monthly match; full review twice a year
+      effectiveness_measure: Median and 95th percentile hours from separation to account removal, across all separations
+        in the quarter.
+      limitations: The match is only as good as the personnel data. Accounts inside vendor systems are often missed
+        and need their own check.
+      linked_exercise: 'Tabletop: a contractor''s project ended two months ago and an account is still active. The
+        team traces why and checks for similar cases.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-63
+      - nist-800-53
+    related:
+      - SUPPORTS service:student-enrollment
+      - SUPPORTS service:court-filing-administration
+      - SUBJECT_TO regulation:fisma-2014
+      - EVIDENCED_BY regulation:nist-sp-800-63
+    last_verified: null
+  - slug: least-privilege
+    name: Least privilege access
+    category: Protect
+    summary: Give people the access their job needs, for as long as they need it, and no more.
+    topics:
+      - identity
+      - privacy
+    details:
+      csf_function: Protect
+      objective: One mistake or stolen account cannot reach everything.
+      owner_role: System owners with the chief information security officer
+      relevant_services:
+        - student-support-services
+        - benefits-intake
+        - vital-records-certificate
+      implementation_checklist:
+        - Define roles by task instead of copying another person's access.
+        - Keep administrator accounts separate from everyday accounts.
+        - Require approval and an expiry date for elevated access.
+        - Have supervisors confirm access lists for sensitive systems.
+        - Remove unused permissions after a set number of days.
+      evidence:
+        - Role and permission matrix
+        - Signed access reviews
+        - Log of temporary elevated access
+      review_frequency: Quarterly for sensitive systems; yearly for others
+      effectiveness_measure: Percentage of reviewed permissions confirmed as needed or removed within 10 business
+        days, out of all permissions flagged in the review.
+      limitations: Reviews turn into rubber stamps when lists are long or unclear. Very tight access can delay urgent
+        service unless there is a monitored emergency path.
+      linked_exercise: 'Tabletop: a case reviewer moves to another program. Staff remove old access and check whether
+        any past viewing was outside the job.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-53
+    related:
+      - SUPPORTS service:student-support-services
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:vital-records-certificate
+      - EVIDENCED_BY regulation:nist-sp-800-53
+      - EVIDENCED_BY regulation:ferpa
+      - EVIDENCED_BY regulation:privacy-act
+    last_verified: null
+  - slug: phishing-resistant-mfa
+    name: Phishing-resistant multifactor authentication
+    category: Protect
+    summary: Use sign-in methods that do not work on a fake website, starting with administrators and staff who
+      handle money or sensitive data.
+    topics:
+      - identity
+    details:
+      csf_function: Protect
+      objective: A stolen password alone does not give access.
+      owner_role: Chief information security officer
+      relevant_services:
+        - payment-processing-refunds
+        - court-filing-administration
+      implementation_checklist:
+        - List systems and accounts by the harm a takeover would cause.
+        - Move administrators, finance and remote access first to passkeys or security keys.
+        - Issue a second authenticator to each person so a loss does not lock them out.
+        - Verify identity carefully before resetting a sign-in method.
+        - Retire weaker methods on a published schedule.
+      evidence:
+        - Enrollment report by group
+        - Reset procedure and sampled reset records
+        - Exception list with end dates
+      review_frequency: Monthly until rollout ends, then quarterly
+      effectiveness_measure: Percentage of administrator and finance accounts using only phishing-resistant sign-in,
+        out of all such accounts.
+      limitations: It does not stop misuse by someone already signed in, and older systems may not support it. Some
+        staff need alternatives because of disability, religious dress or work without personal phones.
+      linked_exercise: 'Tabletop: an employee loses the only security key while traveling. The help desk restores
+        access without weakening identity checks.'
+    sources:
+      - applied-insight-editorial
+      - cisa-mfa
+      - nist-800-63
+    related:
+      - SUPPORTS service:payment-processing-refunds
+      - SUPPORTS service:court-filing-administration
+      - SUBJECT_TO regulation:fisma-2014
+      - EVIDENCED_BY regulation:nist-sp-800-63
+    last_verified: null
+  - slug: accessible-authentication
+    name: Accessible authentication
+    category: Protect
+    summary: Let people prove who they are online without puzzles, memory tests or devices they cannot use, and
+      keep a non-digital route.
+    topics:
+      - identity
+      - accessibility
+    details:
+      csf_function: Protect
+      objective: Security checks do not shut out disabled people, older adults or people without a smartphone.
+      owner_role: Digital service lead with the accessibility coordinator
+      relevant_services:
+        - benefits-intake
+        - library-digital-access
+        - student-enrollment
+      implementation_checklist:
+        - Allow password managers and pasting in sign-in fields.
+        - Offer at least two sign-in methods that use different abilities or devices.
+        - Avoid puzzles that rely on sight, hearing or memory alone, or provide an equal alternative.
+        - Allow extra time and save progress when a session ends.
+        - Provide staffed help by phone and in person, with the same safeguards.
+      evidence:
+        - Test results with assistive technology
+        - Completion rates by sign-in method
+        - Script for assisted sign-in
+      review_frequency: Twice a year and before changing sign-in
+      effectiveness_measure: Percentage of sign-in attempts completed without staff help, by method, out of all
+        attempts started in the month. Watch for gaps between methods.
+      limitations: Completion data cannot show who gave up before starting. Easier recovery steps can be abused,
+        so they need fraud checks that do not single out disabled users.
+      linked_exercise: 'Tabletop: a new sign-in step triples calls from screen reader users. The team rolls it back
+        or adds a route within a day.'
+    sources:
+      - applied-insight-editorial
+      - section508
+      - nist-800-63
+    related:
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:library-digital-access
+      - SUPPORTS service:student-enrollment
+      - SUBJECT_TO regulation:section-508
+      - EVIDENCED_BY regulation:ada-title-ii-web-rule
+      - EVIDENCED_BY regulation:nist-sp-800-63
+    last_verified: null
+  - slug: data-minimization
+    name: Data minimization
+    category: Protect
+    summary: Collect only what a service needs, and stop holding it when the need and the retention period end.
+    topics:
+      - privacy
+      - data-governance
+    details:
+      csf_function: Protect
+      objective: There is less personal information to protect, correct, search or lose.
+      owner_role: Privacy officer with form owners
+      relevant_services:
+        - benefits-intake
+        - special-event-permit
+        - library-lending
+      implementation_checklist:
+        - Go through each form field and state the decision it supports.
+        - Remove fields that support no decision or legal duty.
+        - Accept proof by viewing a document where a copy is not required.
+        - Limit exports and free-text notes that invite extra detail.
+        - Set deletion dates that follow the approved retention schedule.
+      evidence:
+        - Field-by-field review sheet
+        - Before and after versions of forms
+        - Deletion log tied to the schedule
+      review_frequency: Yearly for high-volume forms and at each redesign
+      effectiveness_measure: Number of personal data fields with no documented purpose, as a percentage of all personal
+        data fields on reviewed forms. Target zero.
+      limitations: Some data must be kept by law or for later appeals. Collecting too little can force repeat contact
+        or hide unequal outcomes.
+      linked_exercise: 'Tabletop: a permit form asks for a full birth date. The team checks whether an age confirmation
+        would do and what rule applies.'
+    sources:
+      - applied-insight-editorial
+      - nist-privacy
+      - digital-gov
+    related:
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:special-event-permit
+      - SUPPORTS service:library-lending
+      - EVIDENCED_BY regulation:privacy-act
+      - EVIDENCED_BY regulation:pra-paperwork
+      - EVIDENCED_BY regulation:nist-privacy-framework
+    last_verified: null
+  - slug: encryption-in-transit-and-rest
+    name: Encryption in transit and at rest
+    category: Protect
+    summary: Scramble sensitive data while it moves and while it is stored, and look after the keys.
+    topics:
+      - digital-services
+      - privacy
+    details:
+      csf_function: Protect
+      objective: Lost devices, copied files or intercepted traffic do not reveal readable personal information.
+      owner_role: Chief information security officer
+      relevant_services:
+        - payment-processing-refunds
+        - vital-records-certificate
+      implementation_checklist:
+        - Require current secure connections on public sites and between internal systems.
+        - Turn on full-device encryption for laptops, phones and portable media.
+        - Encrypt sensitive databases, backups and file stores.
+        - Keep keys apart from the data and limit who can manage them.
+        - Test that data can still be decrypted after a key change or staff departure.
+      evidence:
+        - Configuration report for connections and devices
+        - Key inventory with custodians
+        - Decryption test record
+      review_frequency: Quarterly report; yearly key review
+      effectiveness_measure: Percentage of laptops and portable devices reporting active encryption, out of all
+        such devices in the inventory.
+      limitations: Encryption does not protect against someone using a valid account. If the only key is lost, the
+        data are lost too.
+      linked_exercise: 'Recovery exercise: restore an encrypted backup with the usual key custodian absent, using
+        the documented backup custodian.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-53
+    related:
+      - SUPPORTS service:payment-processing-refunds
+      - SUPPORTS service:vital-records-certificate
+      - SUBJECT_TO regulation:fisma-2014
+      - EVIDENCED_BY regulation:nist-sp-800-53
+    last_verified: null
+  - slug: approval-separation
+    name: Separation of approvals
+    category: Protect
+    summary: Make sure no one person can request, approve and pay for the same thing.
+    topics:
+      - finance
+      - spending
+    details:
+      csf_function: Protect
+      objective: Errors and fraud need more than one person to go unnoticed.
+      owner_role: Finance director or comptroller
+      relevant_services:
+        - payment-processing-refunds
+        - procurement-solicitation
+        - grant-application-administration
+      implementation_checklist:
+        - Map each money process from request to reconciliation.
+        - Mark the steps that must be done by different people.
+        - Enforce the split in the system where possible.
+        - In small offices, add an outside or supervisor review in place of a full split.
+        - Sample transactions for conflicts and overrides.
+      evidence:
+        - Process map with roles
+        - System report of role conflicts
+        - Signed monthly reconciliation
+      review_frequency: Quarterly conflict report; yearly process review
+      effectiveness_measure: Number of transactions where the same person requested and approved, per 1,000 transactions
+        tested.
+      limitations: People can cooperate to get around it. Tiny offices may lack enough staff, so detective checks
+        matter more there.
+      linked_exercise: 'Tabletop: the only approver is on leave when an urgent refund arrives. Staff use the backup
+        approver and avoid sharing a login.'
+    sources:
+      - applied-insight-editorial
+      - gao-green-book
+    related:
+      - SUPPORTS service:payment-processing-refunds
+      - SUPPORTS service:procurement-solicitation
+      - SUPPORTS service:grant-application-administration
+      - EVIDENCED_BY regulation:uniform-guidance-2cfr200
+      - EVIDENCED_BY regulation:anti-deficiency-act
+      - EVIDENCED_BY regulation:single-audit-act
+    last_verified: null
+  - slug: secure-configuration
+    name: Secure configuration baselines
+    category: Protect
+    summary: Start every device and service from an approved setup, and notice when settings drift.
+    topics:
+      - digital-services
+      - cloud
+    details:
+      csf_function: Protect
+      objective: Known unsafe default settings are removed before use and stay removed.
+      owner_role: IT operations manager
+      relevant_services:
+        - library-digital-access
+        - open-data-publication
+      implementation_checklist:
+        - Pick a recognized baseline for each common platform.
+        - Remove default accounts and features nobody needs.
+        - Record approved exceptions with a reason and an end date.
+        - Test the baseline with assistive technology and key applications.
+        - Compare live settings with the baseline automatically and fix differences.
+      evidence:
+        - Baseline documents with version
+        - Drift report
+        - Exception register
+      review_frequency: Monthly drift check; baseline reviewed yearly
+      effectiveness_measure: Percentage of managed systems that match the approved baseline or have a current exception,
+        out of all managed systems.
+      limitations: Baselines can break older applications. Scans cover only managed systems, so unknown devices
+        stay invisible.
+      linked_exercise: 'Tabletop: a new cloud storage area is found open to the public. The team corrects it, checks
+        what was exposed and updates the baseline.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-53
+      - nist-csf
+    related:
+      - SUPPORTS service:library-digital-access
+      - SUPPORTS service:open-data-publication
+      - EVIDENCED_BY regulation:nist-sp-800-53
+      - EVIDENCED_BY regulation:fedramp-authorization-act
+    last_verified: null
+  - slug: vulnerability-and-patch-management
+    name: Vulnerability and patch management
+    category: Protect
+    summary: Find known weaknesses and fix the ones most likely to cause harm first, within set times.
+    topics:
+      - digital-services
+      - maintenance
+    details:
+      csf_function: Protect
+      objective: Known weaknesses on exposed or important systems do not stay open past agreed limits.
+      owner_role: IT operations manager with the security lead
+      relevant_services:
+        - payment-processing-refunds
+        - court-filing-administration
+      implementation_checklist:
+        - Scan managed systems on a schedule and match results to the inventory.
+        - Rank by exposure, evidence of active misuse and service importance.
+        - Set fix times for each rank and get leadership approval.
+        - Test and schedule updates around service peaks such as tax or enrollment dates.
+        - Record a temporary safeguard and end date when a fix must wait.
+      evidence:
+        - Scan coverage report
+        - Aging report for open items
+        - Approved deferrals
+      review_frequency: Weekly triage; monthly leadership report
+      effectiveness_measure: Percentage of top-ranked weaknesses fixed within the approved time, out of all top-ranked
+        weaknesses found in the period.
+      limitations: Scanners miss custom code and give false alarms. Unsupported systems may have no fix, so replacement
+        or isolation is needed.
+      linked_exercise: 'Tabletop: an urgent update is released on the busiest filing day. Leaders weigh a short
+        planned outage against waiting.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-53
+      - cisa-stopransomware
+    related:
+      - SUPPORTS service:payment-processing-refunds
+      - SUPPORTS service:court-filing-administration
+      - SUBJECT_TO regulation:fisma-2014
+      - EVIDENCED_BY regulation:nist-sp-800-53
+    last_verified: null
+  - slug: offline-backups
+    name: Offline and protected backups
+    category: Protect
+    summary: Keep copies of important data that cannot be changed or deleted from the everyday network.
+    topics:
+      - continuity
+      - records
+    details:
+      csf_function: Protect
+      objective: Data can be restored even if the main systems and online copies are damaged.
+      owner_role: IT operations manager
+      relevant_services:
+        - student-enrollment
+        - property-tax-billing
+        - court-filing-administration
+      implementation_checklist:
+        - List the data each priority service must be able to restore, including payroll and settings.
+        - Keep several copies in more than one place, with at least one offline or locked against change.
+        - Use separate accounts to manage backups.
+        - Set backup intervals from the amount of data loss each service can accept.
+        - Watch for failed or shrinking backup jobs and follow up within a day.
+      evidence:
+        - Backup schedule by service
+        - Job success and failure report
+        - Record of the offline or locked copy
+      review_frequency: Daily job check; quarterly coverage review
+      effectiveness_measure: Percentage of priority data sets with a successful protected copy inside the approved
+        interval, out of all priority data sets.
+      limitations: A completed job does not prove the data can be read. Only a restore test does that. Backups also
+        hold personal data and need protection and deletion rules.
+      linked_exercise: 'Recovery exercise: rebuild one payroll file from the protected copy only and compare totals
+        with the last approved run.'
+    sources:
+      - applied-insight-editorial
+      - cisa-stopransomware
+      - nist-800-34
+    related:
+      - SUPPORTS service:student-enrollment
+      - SUPPORTS service:property-tax-billing
+      - SUPPORTS service:court-filing-administration
+      - EVIDENCED_BY regulation:nist-sp-800-34
+      - EVIDENCED_BY regulation:nist-csf-2
+    last_verified: null
+  - slug: staff-training
+    name: Role-based staff training
+    category: Protect
+    summary: Teach people the specific steps their job needs, then check whether practice changes.
+    topics:
+      - workforce
+      - accessibility
+    details:
+      csf_function: Protect
+      objective: Staff know what to do in the situations they actually face, and feel safe asking for help.
+      owner_role: Human resources or training lead
+      relevant_services:
+        - nonemergency-311
+        - language-access-support
+        - disability-accommodation-request
+      implementation_checklist:
+        - List the few situations each role must handle well.
+        - Build short sessions with real, anonymized examples.
+        - Include accommodation, language access, privacy and reporting of mistakes.
+        - Provide training in accessible formats and on paid time, including for contractors and temporary staff.
+        - Observe practice or run a short scenario a month later.
+      evidence:
+        - Training matrix by role
+        - Completion records
+        - Follow-up scenario results
+      review_frequency: At hire, yearly, and when a process changes
+      effectiveness_measure: Average share of steps done correctly in a follow-up scenario 30 to 60 days after training,
+        by role, among staff tested.
+      limitations: Attendance does not equal skill. Training cannot make up for a confusing form, too few staff
+        or a poor tool.
+      linked_exercise: 'Tabletop: a visitor who is deaf arrives without an appointment. Front counter staff show
+        how they communicate and arrange an interpreter.'
+    sources:
+      - applied-insight-editorial
+      - ada-gov
+      - cisa-k12
+    related:
+      - SUPPORTS service:nonemergency-311
+      - SUPPORTS service:language-access-support
+      - SUPPORTS service:disability-accommodation-request
+      - EVIDENCED_BY regulation:ada-title-ii
+      - EVIDENCED_BY regulation:plain-writing-act
+    last_verified: null
+  - slug: records-retention-scheduling
+    name: Records retention scheduling
+    category: Protect
+    summary: Decide how long each type of record is kept and who may approve its destruction, before anyone needs
+      to know.
+    topics:
+      - records
+    details:
+      csf_function: Protect
+      objective: Records are kept as long as law and use require, then transferred or destroyed on purpose.
+      owner_role: Records officer
+      relevant_services:
+        - public-records-request
+        - public-meeting-notice
+        - court-filing-administration
+      implementation_checklist:
+        - Match record types to the schedule approved by the right archives authority.
+        - Cover email, chat, texts, video and data in business systems.
+        - Build retention into systems instead of relying on personal folders.
+        - Pause destruction when a legal hold, audit or request applies.
+        - Transfer permanent records in a format the archives can accept.
+      evidence:
+        - Approved schedule
+        - List of active legal holds
+        - Transfer and destruction records
+      review_frequency: Yearly, and when a new system or record type appears
+      effectiveness_measure: Percentage of active record systems with an approved retention rule applied, out of
+        all record systems in the inventory.
+      limitations: Schedules differ by state and level of government, so copying one is risky. Keeping everything
+        forever raises cost, search time and privacy risk.
+      linked_exercise: 'Tabletop: staff discover project decisions made in a chat tool. The team decides whether
+        they are records and how to keep them.'
+    sources:
+      - applied-insight-editorial
+      - nara-records
+    related:
+      - SUPPORTS service:public-records-request
+      - SUPPORTS service:public-meeting-notice
+      - SUPPORTS service:court-filing-administration
+      - SUBJECT_TO regulation:federal-records-act
+      - SUBJECT_TO regulation:state-public-records-laws
+      - EVIDENCED_BY regulation:foia
+    last_verified: null
+  - slug: records-integrity-checks
+    name: Records integrity checks
+    category: Protect
+    summary: Confirm that official records remain complete, readable and unchanged, and that changes are explained.
+    topics:
+      - records
+      - data-governance
+    details:
+      csf_function: Protect
+      objective: A record can be trusted as evidence years after it was made.
+      owner_role: Records officer with system owners
+      relevant_services:
+        - vital-records-certificate
+        - archives-research-request
+        - property-tax-billing
+      implementation_checklist:
+        - Limit who can edit official records and keep the earlier version.
+        - Store a digital fingerprint for files of lasting value.
+        - Compare a sample of digital copies with the paper originals.
+        - Reconcile record counts before and after each system move.
+        - Check that old file formats still open.
+      evidence:
+        - Fixity or checksum report
+        - Sample comparison sheet
+        - Migration reconciliation signed by the owner
+      review_frequency: Quarterly sample; full count at every migration
+      effectiveness_measure: Percentage of sampled records that are complete, readable and match the original or
+        stored fingerprint, out of all records sampled.
+      limitations: A matching fingerprint shows a file has not changed, not that it was right in the first place.
+        Samples can miss rare damage.
+      linked_exercise: 'Recovery exercise: after a simulated system move, find and explain every missing record
+        in a test batch of 500.'
+    sources:
+      - applied-insight-editorial
+      - nara-records
+      - nist-800-53
+    related:
+      - SUPPORTS service:vital-records-certificate
+      - SUPPORTS service:archives-research-request
+      - SUPPORTS service:property-tax-billing
+      - EVIDENCED_BY regulation:federal-records-act
+      - EVIDENCED_BY regulation:single-audit-act
+    last_verified: null
+  - slug: accessible-content-publishing
+    name: Accessible content publishing
+    category: Protect
+    summary: Make web pages, documents, videos and social posts usable by everyone before they go live.
+    topics:
+      - accessibility
+      - digital-services
+    details:
+      csf_function: Protect
+      objective: Accessibility is a normal publishing step, so barriers are not created and then repaired.
+      owner_role: Web content manager with the accessibility coordinator
+      relevant_services:
+        - accessible-document-request
+        - public-meeting-notice
+        - voter-information-publication
+      implementation_checklist:
+        - Publish as a web page first and use a document only when there is a reason.
+        - Provide templates with real headings, labels, contrast and table structure.
+        - Write link text and image descriptions that make sense alone.
+        - Caption video and supply transcripts.
+        - Add a pre-publish check and name who can stop a release.
+      evidence:
+        - Approved templates
+        - Pre-publish checklist samples
+        - Log of accessibility complaints and fixes
+      review_frequency: Every item before release; monthly sample of published items
+      effectiveness_measure: Percentage of sampled new items with no high-severity accessibility barrier, out of
+        all items sampled that month.
+      limitations: Old documents and content from vendors may remain a problem. Plain wording takes editing time
+        that an automated check cannot replace.
+      linked_exercise: 'Tabletop: an urgent notice arrives as a scanned image an hour before release. Staff publish
+        an accessible version on time.'
+    sources:
+      - applied-insight-editorial
+      - section508
+      - ada-gov
+      - plainlanguage
+    related:
+      - SUPPORTS service:accessible-document-request
+      - SUPPORTS service:public-meeting-notice
+      - SUPPORTS service:voter-information-publication
+      - SUBJECT_TO regulation:section-508
+      - SUBJECT_TO regulation:ada-title-ii-web-rule
+      - EVIDENCED_BY regulation:plain-writing-act
+      - EVIDENCED_BY regulation:idea
+    last_verified: null
+  - slug: building-technology-maintenance
+    name: Building technology maintenance
+    category: Protect
+    summary: Keep heating, cooling, lighting, elevator and access systems supported, documented and safe to operate.
+    topics:
+      - building-technology
+      - maintenance
+      - energy
+    details:
+      csf_function: Protect
+      objective: Building systems work reliably and can be run by hand when their software is not available.
+      owner_role: Facilities technician lead with IT
+      relevant_services:
+        - facility-maintenance-request
+        - school-meals
+      implementation_checklist:
+        - List building systems with maker, support status and service contract.
+        - Follow the maker's maintenance schedule and record the work.
+        - Agree with IT and the vendor on how updates are tested and scheduled.
+        - Save settings and control sequences after each approved change.
+        - Keep printed manual operation steps with trained staff.
+      evidence:
+        - Maintenance log
+        - Support status list
+        - Saved settings with date
+        - Manual operation drill record
+      review_frequency: Monthly tasks; full review every year
+      effectiveness_measure: Percentage of preventive maintenance tasks completed on schedule, out of all tasks
+        due in the quarter.
+      limitations: Some systems can be serviced only by one vendor. Updates may affect safety functions, so they
+        should never be applied without the qualified contractor.
+      linked_exercise: 'Tabletop: the building control screen goes blank on a very cold morning. Staff hold safe
+        temperatures by hand and decide whether to open.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-82
+      - energy-star-pm
+    related:
+      - SUPPORTS service:facility-maintenance-request
+      - SUPPORTS service:school-meals
+      - EVIDENCED_BY regulation:nist-sp-800-82
+      - EVIDENCED_BY regulation:nhpa
+    last_verified: null
+  - slug: building-network-separation
+    name: Building network separation
+    category: Protect
+    summary: Keep building control equipment on its own protected network, apart from office computers and public
+      Wi-Fi.
+    topics:
+      - building-technology
+      - digital-services
+    details:
+      csf_function: Protect
+      objective: Trouble in an office or guest network does not spread to the systems that run the building.
+      owner_role: Network manager with the facilities lead
+      relevant_services:
+        - facility-maintenance-request
+        - library-digital-access
+      implementation_checklist:
+        - Identify which devices control physical equipment.
+        - Place them on a separate network with only documented connections.
+        - Route vendor access through an approved, time-limited method with a named sponsor.
+        - Remove direct internet exposure.
+        - Confirm that the building still runs safely if the connection between networks is cut.
+      evidence:
+        - Approved connection list
+        - Vendor access log
+        - Annual separation test result
+      review_frequency: Quarterly connection review; yearly test
+      effectiveness_measure: Percentage of building control devices on the separated network with only approved
+        connections, out of all such devices in the inventory.
+      limitations: Separation can weaken over time as exceptions pile up. Network diagrams are sensitive and should
+        be shared only with people who need them.
+      linked_exercise: 'Tabletop: office IT must isolate its network for a day. Facilities staff show that building
+        systems continue under local control.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-82
+    related:
+      - SUPPORTS service:facility-maintenance-request
+      - SUPPORTS service:library-digital-access
+      - EVIDENCED_BY regulation:nist-sp-800-82
+      - EVIDENCED_BY regulation:nist-csf-2
+    last_verified: null
+  - slug: visitor-management
+    name: Visitor management
+    category: Protect
+    summary: Welcome the public, guide people to the right place and limit access to staff areas, with as little
+      personal data as possible.
+    topics:
+      - physical-safety
+      - accessibility
+    details:
+      csf_function: Protect
+      objective: People can reach services easily while restricted areas stay restricted.
+      owner_role: Building manager with the front desk supervisor
+      relevant_services:
+        - visitor-information
+        - jury-service-administration
+        - library-lending
+      implementation_checklist:
+        - Decide which areas are open, escorted or staff only.
+        - Post clear, multilingual and accessible directions at the entrance.
+        - Collect visitor details only where there is a stated reason, and set a deletion date.
+        - Offer an equal process for visitors with disabilities and visitors without a government ID.
+        - Train staff in respectful, consistent treatment and in calling for help.
+      evidence:
+        - Written visitor procedure
+        - Sign-in retention rule
+        - Complaint and incident summary
+      review_frequency: Yearly and after an incident or layout change
+      effectiveness_measure: Median minutes from arrival to reaching the right service point, for a sample of visitors,
+        with accommodation requests reported separately.
+      limitations: Screening can discourage people from using a public service. Legal limits on identification and
+        searches vary and need counsel's advice.
+      linked_exercise: 'Tabletop: a crowd arrives for a public meeting that exceeds room capacity. Staff offer overflow
+        space and remote access.'
+    sources:
+      - applied-insight-editorial
+      - isc
+      - ada-gov
+    related:
+      - SUPPORTS service:visitor-information
+      - SUPPORTS service:jury-service-administration
+      - SUPPORTS service:library-lending
+      - EVIDENCED_BY regulation:isc-risk-management
+      - EVIDENCED_BY regulation:ada-title-ii
+    last_verified: null
+  - slug: life-safety-maintenance
+    name: Life safety system maintenance
+    category: Protect
+    summary: Inspect, test and repair alarms, sprinklers, exits, emergency lights and evacuation aids on schedule.
+    topics:
+      - physical-safety
+      - maintenance
+    details:
+      csf_function: Protect
+      objective: Everyone, including people with disabilities, can be warned and can leave or shelter safely.
+      owner_role: Facilities director with the local fire authority
+      relevant_services:
+        - facility-maintenance-request
+        - student-enrollment
+        - visitor-information
+      implementation_checklist:
+        - List required inspections with the authority and due date for each.
+        - Use qualified people for testing and keep their reports.
+        - Set immediate interim measures when a system is out of service.
+        - Check exits, evacuation chairs, visual alarms and areas of refuge.
+        - Include visitors and people with disabilities in drill planning.
+      evidence:
+        - Inspection certificates
+        - Impairment log with start and end times
+        - Drill report with corrective actions
+      review_frequency: As the applicable code requires; monthly walk-through
+      effectiveness_measure: Percentage of required life safety inspections completed by the due date with no overdue
+        critical defect, out of all required inspections.
+      limitations: Codes differ by state, locality and building type. A passed inspection covers one day, and blocked
+        exits can appear the next morning.
+      linked_exercise: 'Drill: hold an evacuation with one exit closed and at least one person needing assistance,
+        then time and discuss it.'
+    sources:
+      - applied-insight-editorial
+      - isc
+      - access-board
+    related:
+      - SUPPORTS service:facility-maintenance-request
+      - SUPPORTS service:student-enrollment
+      - SUPPORTS service:visitor-information
+      - EVIDENCED_BY regulation:isc-risk-management
+      - EVIDENCED_BY regulation:ada-title-ii
+      - EVIDENCED_BY regulation:nist-sp-800-82
+    last_verified: null
+  - slug: secure-disposal
+    name: Secure disposal
+    category: Protect
+    summary: Remove data from equipment, media and paper before they leave the organization's control.
+    topics:
+      - records
+      - privacy
+      - ownership
+    details:
+      csf_function: Protect
+      objective: Surplus property and discarded records do not reveal private information.
+      owner_role: Property manager with the records officer
+      relevant_services:
+        - library-lending
+        - property-tax-billing
+      implementation_checklist:
+        - Confirm the retention period has ended and no hold applies.
+        - Choose a wipe or destruction method suited to the device and data.
+        - Include copiers, phones, medical devices and building controllers with storage.
+        - Keep items locked until they are processed.
+        - Get a certificate from the vendor and check a sample yourself.
+      evidence:
+        - Disposal log by serial number
+        - Vendor destruction certificates
+        - Results of sample checks
+      review_frequency: Each disposal; yearly review of the vendor
+      effectiveness_measure: Percentage of disposed storage devices with a recorded method, date and verification,
+        out of all storage devices removed from the inventory.
+      limitations: Certificates rely on the vendor's honesty. Cloud data need a different process, and copies may
+        remain in backups until they expire.
+      linked_exercise: 'Tabletop: surplus laptops are sold before anyone checks the drives. The team traces serial
+        numbers and decides on notices.'
+    sources:
+      - applied-insight-editorial
+      - nara-records
+      - nist-800-53
+    related:
+      - SUPPORTS service:library-lending
+      - SUPPORTS service:property-tax-billing
+      - EVIDENCED_BY regulation:federal-property-act
+      - EVIDENCED_BY regulation:federal-records-act
+      - EVIDENCED_BY regulation:state-public-records-laws
+    last_verified: null
+  - slug: payment-change-verification
+    name: Payment change verification
+    category: Protect
+    summary: Confirm any request to change bank or payment details through a contact already on file.
+    topics:
+      - finance
+      - spending
+    details:
+      csf_function: Protect
+      objective: Public money goes to the right party even when an email or call looks convincing.
+      owner_role: Accounts payable manager
+      relevant_services:
+        - payment-processing-refunds
+        - vendor-registration
+        - grant-application-administration
+      implementation_checklist:
+        - Treat every change of bank details as high risk.
+        - Call a number already on file, never one supplied in the request.
+        - Require a second person to approve the change.
+        - Hold the first payment after a change for a short review.
+        - Tell vendors and payroll staff about the rule so a delay is expected.
+      evidence:
+        - Change request form with callback record
+        - Second approval in the system
+        - Monthly sample of changes
+      review_frequency: Every change; monthly sample review
+      effectiveness_measure: Percentage of payment detail changes with a recorded callback and second approval,
+        out of all changes made in the month.
+      limitations: It slows real changes and depends on contact records being right. It does not catch fraud by
+        an insider who controls both steps.
+      linked_exercise: 'Tabletop: a contractor''s email asks for new bank details the day before a large payment.
+        Staff follow the callback rule despite pressure.'
+    sources:
+      - applied-insight-editorial
+      - gao-green-book
+    related:
+      - SUPPORTS service:payment-processing-refunds
+      - SUPPORTS service:vendor-registration
+      - SUPPORTS service:grant-application-administration
+      - EVIDENCED_BY regulation:uniform-guidance-2cfr200
+      - EVIDENCED_BY regulation:nist-csf-2
+    last_verified: null
+  - slug: audit-logging
+    name: Audit logging
+    category: Detect
+    summary: Record who did what in important systems, protect those records and keep them long enough to be useful.
+    topics:
+      - digital-services
+      - records
+    details:
+      csf_function: Detect
+      objective: Staff can reconstruct an event and answer questions about access with evidence.
+      owner_role: Chief information security officer
+      relevant_services:
+        - vital-records-certificate
+        - benefits-intake
+        - payment-processing-refunds
+      implementation_checklist:
+        - Choose the events that matter, such as sign-ins, record views, changes, exports and permission changes.
+        - Use one time source for all systems.
+        - Send logs to a place that system administrators cannot alter.
+        - Set retention to meet investigation and records needs.
+        - Limit personal details in logs and restrict who can read them.
+      evidence:
+        - Logging standard by system
+        - Proof that logs arrive in the protected store
+        - Retention setting and access list
+      review_frequency: Monthly completeness check; yearly review of events
+      effectiveness_measure: Percentage of priority systems sending complete logs on at least 99 percent of days
+        in the quarter, out of all priority systems.
+      limitations: Logs are not useful if nobody looks at them. They can become a privacy risk themselves, and storage
+        costs may force choices about detail.
+      linked_exercise: 'Tabletop: a resident asks who viewed their file last spring. The team answers from logs
+        or finds the gap.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-53
+    related:
+      - SUPPORTS service:vital-records-certificate
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:payment-processing-refunds
+      - SUBJECT_TO regulation:fisma-2014
+      - EVIDENCED_BY regulation:nist-sp-800-53
+      - EVIDENCED_BY regulation:privacy-act
+    last_verified: null
+  - slug: anomaly-monitoring
+    name: Anomaly monitoring
+    category: Detect
+    summary: Watch for activity that does not fit normal patterns and have a person look into it promptly.
+    topics:
+      - digital-services
+    details:
+      csf_function: Detect
+      objective: Unusual access, payments or system behavior is noticed early enough to limit harm.
+      owner_role: Security operations lead or managed service provider
+      relevant_services:
+        - payment-processing-refunds
+        - court-filing-administration
+      implementation_checklist:
+        - Learn what normal looks like for each priority system, including seasonal peaks.
+        - Start with a few alerts tied to real harm, such as bulk downloads or odd payment timing.
+        - Name who responds during and outside office hours.
+        - Tune or retire alerts that never lead to action.
+        - Tell staff and unions what is monitored and why, as policy requires.
+      evidence:
+        - Alert list with purpose and owner
+        - Triage notes for closed alerts
+        - Monthly tuning record
+      review_frequency: Daily triage; monthly tuning
+      effectiveness_measure: Median hours from alert to a recorded human decision, across all high-priority alerts
+        in the month.
+      limitations: Too many alerts lead to missed ones. Unusual is not the same as wrong, so staff should not be
+        accused on the basis of an alert alone.
+      linked_exercise: 'Tabletop: a large export runs at 2 a.m. The on-call person decides whether it is a scheduled
+        job, a mistake or an incident.'
+    sources:
+      - applied-insight-editorial
+      - nist-csf
+      - nist-800-61
+    related:
+      - SUPPORTS service:payment-processing-refunds
+      - SUPPORTS service:court-filing-administration
+      - EVIDENCED_BY regulation:nist-sp-800-61
+      - EVIDENCED_BY regulation:nist-csf-2
+    last_verified: null
+  - slug: integrity-monitoring
+    name: Integrity monitoring
+    category: Detect
+    summary: Detect unexpected changes to public web pages, key files, system settings and reference data.
+    topics:
+      - digital-services
+      - data-governance
+    details:
+      csf_function: Detect
+      objective: Wrong or altered official information is caught quickly and replaced with the approved version.
+      owner_role: Web and systems administrator with content owners
+      relevant_services:
+        - voter-information-publication
+        - open-data-publication
+        - public-meeting-notice
+      implementation_checklist:
+        - Choose pages, files and tables where a silent change would mislead people or break a service.
+        - Store an approved copy or fingerprint of each.
+        - Compare on a schedule and alert the content owner to differences.
+        - Link every approved change to a ticket so the rest stand out.
+        - Keep a tested way to put the approved version back.
+      evidence:
+        - Watch list with owners
+        - Change alerts matched to approved tickets
+        - Record of a restore of approved content
+      review_frequency: Daily for public information; weekly for settings
+      effectiveness_measure: Median minutes from an unapproved change to restoration of the approved version, across
+        all test and real events in the quarter.
+      limitations: It shows that something changed, not who did it or why. Pages that update constantly produce
+        noise unless rules are narrow.
+      linked_exercise: 'Tabletop: office hours on an official page change overnight without a ticket. The team restores
+        the page, checks others and tells the public.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-53
+    related:
+      - SUPPORTS service:voter-information-publication
+      - SUPPORTS service:open-data-publication
+      - SUPPORTS service:public-meeting-notice
+      - EVIDENCED_BY regulation:nist-sp-800-53
+      - EVIDENCED_BY regulation:nist-csf-2
+    last_verified: null
+  - slug: service-health-monitoring
+    name: Service health monitoring
+    category: Detect
+    summary: Track whether people can actually complete a service, across web, phone, mail and counter.
+    topics:
+      - service-performance
+      - operations
+    details:
+      csf_function: Detect
+      objective: Delays and outages are seen from the user's point of view before complaints pile up.
+      owner_role: Service owner with IT operations
+      relevant_services:
+        - nonemergency-311
+        - benefits-intake
+        - public-records-request
+      implementation_checklist:
+        - Choose a few measures per service, such as completion, wait time, age of open requests and error rate.
+        - Test key online steps automatically from outside the network.
+        - Set levels that trigger a review or extra staff.
+        - Report the oldest waiting cases as well as the average.
+        - Share results with frontline staff and publish a simple status page.
+      evidence:
+        - Dashboard with definitions
+        - Threshold alerts and responses
+        - Monthly backlog age report
+      review_frequency: Daily for priority services; monthly for others
+      effectiveness_measure: Percentage of requests completed within the published time, out of all requests due
+        in the month, reported by channel.
+      limitations: Averages hide people who wait longest, and targets can encourage closing cases early. People
+        who never got through are not counted.
+      linked_exercise: 'Tabletop: online completions fall by half while the site appears to be up. Teams work out
+        which step is failing and for whom.'
+    sources:
+      - applied-insight-editorial
+      - digital-gov
+      - foia-gov
+    related:
+      - SUPPORTS service:nonemergency-311
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:public-records-request
+      - EVIDENCED_BY regulation:foia
+      - EVIDENCED_BY regulation:idea
+      - EVIDENCED_BY regulation:evidence-act
+    last_verified: null
+  - slug: public-reporting-channel
+    name: Public reporting channel
+    category: Detect
+    summary: Give people an easy way to report a hazard, barrier, error or security concern, and tell them what
+      happened.
+    topics:
+      - accessibility
+      - service-performance
+      - physical-safety
+    details:
+      csf_function: Detect
+      objective: Problems seen by the public reach someone who can act.
+      owner_role: Customer service manager
+      relevant_services:
+        - nonemergency-311
+        - facility-maintenance-request
+        - disability-accommodation-request
+      implementation_checklist:
+        - Offer phone, online, mail and in-person reporting, in the languages the community uses.
+        - Allow anonymous reports where law permits.
+        - Sort reports by urgency and route safety issues at once.
+        - Send an acknowledgment and an outcome in plain words.
+        - Publish how to report a website security problem in good faith.
+        - Look for repeat reports about the same place or service.
+      evidence:
+        - Published reporting page and phone number
+        - Routing rules with urgency levels
+        - Log showing acknowledgment and closure
+      review_frequency: Monthly review of themes; yearly test of every channel
+      effectiveness_measure: Median business days from report to outcome message, by category, across all reports
+        closed in the month.
+      limitations: Report counts reflect who knows about the channel and trusts it. Emergencies still belong with
+        emergency numbers, and the page should say so.
+      linked_exercise: 'Tabletop: five people report the same broken door opener through different channels. Staff
+        link the reports and fix the barrier.'
+    sources:
+      - applied-insight-editorial
+      - usa-gov
+      - ada-gov
+    related:
+      - SUPPORTS service:nonemergency-311
+      - SUPPORTS service:facility-maintenance-request
+      - SUPPORTS service:disability-accommodation-request
+      - EVIDENCED_BY regulation:ada-title-ii
+      - EVIDENCED_BY regulation:help-america-vote-access
+      - EVIDENCED_BY regulation:foia
+    last_verified: null
+  - slug: incident-response-plan
+    name: Incident response plan
+    category: Respond
+    summary: Agree in advance on who leads, who is called and what is decided in the first hours of an incident.
+    topics:
+      - continuity
+      - digital-services
+    details:
+      csf_function: Respond
+      objective: The first response is calm, lawful and documented, and essential services stay in view.
+      owner_role: Incident manager with the chief information security officer
+      relevant_services:
+        - benefits-intake
+        - court-filing-administration
+        - nonemergency-311
+      implementation_checklist:
+        - Define what counts as an incident and set severity levels.
+        - Name an incident lead, a deputy, and legal, privacy, records, communications and service contacts.
+        - Keep contact lists and the plan on paper and off the main network.
+        - List decisions that need leadership, such as taking a service offline.
+        - Preserve evidence and keep a time-stamped decision log.
+        - Set up outside help and insurance contacts beforehand.
+      evidence:
+        - Approved plan with date
+        - Printed contact list checked this quarter
+        - Exercise report and action list
+      review_frequency: Contacts quarterly; plan yearly and after each incident
+      effectiveness_measure: Minutes from declaring an incident to the first full coordination call, compared with
+        the target, for each exercise and real event.
+      limitations: No plan fits every event. A long document that staff have not practiced is of little help, and
+        legal reporting duties differ by jurisdiction.
+      linked_exercise: 'Tabletop: staff cannot open shared files on a Monday morning. Teams declare a severity level,
+        assign roles and set the next update time.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-61
+      - cisa-stopransomware
+    related:
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:court-filing-administration
+      - SUPPORTS service:nonemergency-311
+      - SUBJECT_TO regulation:fisma-2014
+      - EVIDENCED_BY regulation:nist-sp-800-61
+      - EVIDENCED_BY regulation:nist-csf-2
+    last_verified: null
+  - slug: breach-notification-process
+    name: Breach notification process
+    category: Respond
+    summary: Work out whose information was affected, which notice rules apply and how to tell people clearly.
+    topics:
+      - privacy
+      - records
+    details:
+      csf_function: Respond
+      objective: Affected people get accurate, useful notice in time to protect themselves.
+      owner_role: Privacy officer with general counsel
+      relevant_services:
+        - student-support-services
+        - vital-records-certificate
+        - benefits-intake
+      implementation_checklist:
+        - List the state, federal, contract and grant notice rules that could apply.
+        - Set steps for deciding what data and which people were involved.
+        - Prepare plain letters in several languages and accessible formats.
+        - Arrange call support before letters go out.
+        - Record the reasons for each decision, including a decision not to notify.
+      evidence:
+        - Notice rule table with source and date checked
+        - Decision record
+        - Letter templates tested for reading ease
+      review_frequency: Yearly and after a law or contract changes
+      effectiveness_measure: Calendar days from confirming affected people to sending notices, compared with the
+        shortest legal or contract deadline, for each event.
+      limitations: Early facts are often wrong, and a rushed letter may need correcting. This control does not decide
+        what the law requires, so counsel must confirm.
+      linked_exercise: 'Tabletop: a lost laptop held records of students who now live in three states. The team
+        lists the notice duties and drafts one letter.'
+    sources:
+      - applied-insight-editorial
+      - nist-privacy
+      - nist-800-61
+      - ed-ferpa
+    related:
+      - SUPPORTS service:student-support-services
+      - SUPPORTS service:vital-records-certificate
+      - SUPPORTS service:benefits-intake
+      - EVIDENCED_BY regulation:privacy-act
+      - EVIDENCED_BY regulation:ferpa
+      - EVIDENCED_BY regulation:nist-sp-800-61
+    last_verified: null
+  - slug: public-communications-plan
+    name: Public communications plan
+    category: Respond
+    summary: Prepare who speaks, where official updates appear and how to say what is not yet known.
+    topics:
+      - service-performance
+      - accessibility
+    details:
+      csf_function: Respond
+      objective: People get timely, consistent and accessible information and know what to do next.
+      owner_role: Communications lead
+      relevant_services:
+        - voter-information-publication
+        - visitor-information
+        - public-meeting-notice
+      implementation_checklist:
+        - Name spokespeople and a backup, and set approval times measured in minutes.
+        - Pick one official page as the source and point every other channel to it.
+        - Draft holding statements for closures, delays and data incidents.
+        - Provide captioning, sign language, plain language and translation.
+        - Say what is known, what is unknown and when the next update will come.
+        - Correct errors openly and keep a copy of each message.
+      evidence:
+        - Approved templates
+        - Channel and login custodian list
+        - Archive of messages from the last event or drill
+      review_frequency: Twice a year
+      effectiveness_measure: Minutes from decision to first accessible public update on the official page, for each
+        drill or event.
+      limitations: Not everyone follows official channels. Speed can conflict with accuracy, and some facts cannot
+        be released during an investigation.
+      linked_exercise: 'Tabletop: a false notice about an office closure spreads online. The team posts a correction,
+        briefs phone staff and informs partners.'
+    sources:
+      - applied-insight-editorial
+      - plainlanguage
+      - eac-home
+      - digital-gov
+    related:
+      - SUPPORTS service:voter-information-publication
+      - SUPPORTS service:visitor-information
+      - SUPPORTS service:public-meeting-notice
+      - EVIDENCED_BY regulation:plain-writing-act
+      - EVIDENCED_BY regulation:ada-title-ii
+      - EVIDENCED_BY regulation:hava
+    last_verified: null
+  - slug: service-desk-continuity
+    name: Service desk continuity
+    category: Respond
+    summary: Keep phones and counters answered when volume jumps or the normal system is down.
+    topics:
+      - continuity
+      - workforce
+      - service-performance
+    details:
+      csf_function: Respond
+      objective: People can still reach a person, get a true answer and keep their place in line.
+      owner_role: Contact center manager
+      relevant_services:
+        - nonemergency-311
+        - benefits-intake
+        - language-access-support
+      implementation_checklist:
+        - Set volume levels that trigger extra help.
+        - Cross-train a reserve group and give them limited system access in advance.
+        - Write short scripts for the ten most common questions during an outage.
+        - Offer callbacks and a recorded message with a realistic wait time.
+        - Track reasons for calls so the cause can be fixed.
+        - Protect breaks and support for staff during long surges.
+      evidence:
+        - Surge plan with triggers
+        - Reserve roster and access check
+        - Call reason report
+      review_frequency: Twice a year and before known peak seasons
+      effectiveness_measure: Percentage of callers whose issue was resolved in one contact during a surge, out of
+        all answered calls sampled, reported next to the percentage of calls answered.
+      limitations: New staff cannot settle complex cases on day one. If the underlying delay remains, more agents
+        only answer the same question more often.
+      linked_exercise: 'Tabletop: calls triple the morning after a confusing notice is mailed. The team triggers
+        the plan and fixes the notice.'
+    sources:
+      - applied-insight-editorial
+      - fema-continuity
+    related:
+      - SUPPORTS service:nonemergency-311
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:language-access-support
+      - EVIDENCED_BY regulation:idea
+      - EVIDENCED_BY regulation:ada-title-ii
+    last_verified: null
+  - slug: alternate-channel-activation
+    name: Alternate channel activation
+    category: Respond
+    summary: Switch people to phone, mail, counter or a partner site when the main way in is closed.
+    topics:
+      - continuity
+      - accessibility
+    details:
+      csf_function: Respond
+      objective: No one loses access or misses a deadline because one channel failed.
+      owner_role: Service owner with the continuity coordinator
+      relevant_services:
+        - benefits-intake
+        - payment-processing-refunds
+        - court-filing-administration
+      implementation_checklist:
+        - For each priority service, name the backup channel and its daily capacity.
+        - Estimate how much demand will move, and set staff and supplies to match.
+        - Agree in advance who may extend deadlines, and how.
+        - Check that the backup works for people with disabilities, language needs or no internet.
+        - Log the date received on every channel so people are treated equally.
+        - Say clearly when the backup starts and ends.
+      evidence:
+        - Channel plan with capacity figures
+        - Signed partner agreements
+        - Activation drill notes
+      review_frequency: Yearly drill for each priority service
+      effectiveness_measure: Percentage of normal daily volume handled through the backup channel during a drill
+        or event, out of average daily volume.
+      limitations: Backup channels are usually slower and may cost more. Mail and paper bring their own risks, such
+        as lost original documents.
+      linked_exercise: 'Drill: turn off the online form for two hours for a small volunteer group and process their
+        requests by phone and counter.'
+    sources:
+      - applied-insight-editorial
+      - fema-continuity
+      - ada-gov
+    related:
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:payment-processing-refunds
+      - SUPPORTS service:court-filing-administration
+      - EVIDENCED_BY regulation:ada-title-ii
+      - EVIDENCED_BY regulation:fcd-1
+    last_verified: null
+  - slug: manual-workaround-procedures
+    name: Manual workaround procedures
+    category: Respond
+    summary: Prepare paper forms and steps so priority work can continue without the usual system.
+    topics:
+      - continuity
+      - records
+      - operations
+    details:
+      csf_function: Respond
+      objective: Staff can deliver a basic version of the service by hand and later enter it without losing or duplicating
+        records.
+      owner_role: Service owner with frontline supervisors
+      relevant_services:
+        - court-filing-administration
+        - building-permit
+        - library-lending
+      implementation_checklist:
+        - Pick the few transactions that cannot wait.
+        - Print forms with the same fields and a unique number series.
+        - Write short steps, including how to check eligibility without the system.
+        - Keep a kit with forms, stamps, contact lists and secure storage.
+        - Plan who will enter the paper records later and who will check them.
+        - Protect paper with personal information from the moment it is created.
+      evidence:
+        - Printed kit with contents list
+        - Procedure tested by staff who do not normally do the task
+        - Reconciliation sheet from the last drill
+      review_frequency: Yearly drill; kit checked every six months
+      effectiveness_measure: Percentage of paper transactions entered correctly on the first try after a drill,
+        out of all paper transactions created.
+      limitations: Paper capacity is far below system capacity, so priorities must be set. Newer staff may never
+        have done the task by hand.
+      linked_exercise: 'Drill: one counter runs on paper for 90 minutes, then enters and reconciles every form by
+        the end of the day.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-34
+      - fema-continuity
+    related:
+      - SUPPORTS service:court-filing-administration
+      - SUPPORTS service:building-permit
+      - SUPPORTS service:library-lending
+      - EVIDENCED_BY regulation:fcd-1
+      - EVIDENCED_BY regulation:federal-records-act
+    last_verified: null
+  - slug: recovery-testing
+    name: Recovery testing
+    category: Recover
+    summary: Prove that data, systems and people can bring a service back, by actually doing it.
+    topics:
+      - continuity
+      - digital-services
+    details:
+      csf_function: Recover
+      objective: Recovery times are based on test results and not on hopes.
+      owner_role: Continuity coordinator with IT operations
+      relevant_services:
+        - property-tax-billing
+        - student-enrollment
+        - payment-processing-refunds
+      implementation_checklist:
+        - Choose a different priority service for each test and include payroll at least once a year.
+        - Restore from the protected copy to a separate environment.
+        - Have the service owner complete real tasks on the restored system.
+        - Time each stage and record what was missing.
+        - Assign fixes and test the same service again if it failed.
+      evidence:
+        - Test plan and timed log
+        - Service owner's acceptance
+        - Fix list with retest date
+      review_frequency: Quarterly, with each priority service tested at least every 12 to 18 months
+      effectiveness_measure: Percentage of tests in which the service was usable within its approved recovery time,
+        out of all tests in the past 12 months.
+      limitations: A planned test with experts present is kinder than a real event. Tests can disrupt live services
+        if they are not isolated.
+      linked_exercise: 'Recovery exercise: restore last week''s enrollment data to a test system, then let school
+        staff find and update five sample records.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-34
+      - fema-hseep
+    related:
+      - SUPPORTS service:property-tax-billing
+      - SUPPORTS service:student-enrollment
+      - SUPPORTS service:payment-processing-refunds
+      - EVIDENCED_BY regulation:nist-sp-800-34
+      - EVIDENCED_BY regulation:fcd-1
+      - EVIDENCED_BY regulation:fisma-2014
+    last_verified: null
+  - slug: prioritized-restoration
+    name: Prioritized restoration
+    category: Recover
+    summary: Bring services back in an agreed order that reflects harm, legal duties and technical dependencies.
+    topics:
+      - continuity
+      - service-performance
+    details:
+      csf_function: Recover
+      objective: Limited recovery staff work on the services people need most, and everyone knows the order.
+      owner_role: Incident lead with service owners
+      relevant_services:
+        - benefits-intake
+        - school-meals
+        - nonemergency-311
+      implementation_checklist:
+        - Start from the approved business impact ranking.
+        - Place shared needs, such as identity and network, ahead of the services that depend on them.
+        - Set clear conditions for saying a service is restored.
+        - Adjust for the calendar, such as a filing deadline or a holiday closure.
+        - Publish expected dates and explain changes to the order.
+      evidence:
+        - Restoration order approved by leadership
+        - Dependency check for each step
+        - Daily status record during recovery
+      review_frequency: Yearly and after every recovery test
+      effectiveness_measure: Percentage of services restored in the planned order and within the approved time,
+        out of all services affected in the event or exercise.
+      limitations: A fixed list can be wrong for the day at hand. Political or vendor pressure may push for a different
+        order, so exceptions should be recorded with reasons.
+      linked_exercise: 'Tabletop: only two of six services can return today. Participants choose, write the reasons
+        and draft the public message.'
+    sources:
+      - applied-insight-editorial
+      - nist-800-34
+    related:
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:school-meals
+      - SUPPORTS service:nonemergency-311
+      - EVIDENCED_BY regulation:nist-sp-800-34
+      - EVIDENCED_BY regulation:nist-csf-2
+    last_verified: null
+  - slug: safe-reopening
+    name: Safe reopening
+    category: Recover
+    summary: Check that a building or system is safe, clean, accessible and staffed before inviting people back.
+    topics:
+      - physical-safety
+      - accessibility
+      - operations
+    details:
+      csf_function: Recover
+      objective: Reopening does not create a new hazard or shut out people who need accommodations.
+      owner_role: Building manager with the service owner
+      relevant_services:
+        - library-lending
+        - visitor-information
+        - student-enrollment
+      implementation_checklist:
+        - List who must sign off, such as fire, health, structural and IT reviewers.
+        - Check exits, alarms, water, air, elevators and accessible routes.
+        - For systems, confirm the cause is removed and access has been reset.
+        - Open in stages with enough staff and a way to pause.
+        - Tell people what has changed, including any service still unavailable.
+        - Keep alternate channels running until volume settles.
+      evidence:
+        - Signed reopening checklist
+        - Results from qualified inspectors
+        - Notes from the first week of operation
+      review_frequency: Every reopening; checklist reviewed yearly
+      effectiveness_measure: Number of reopened sites or services closed again within 14 days for a problem on the
+        checklist, as a percentage of all reopenings in the year.
+      limitations: General checklists do not replace the judgment of licensed inspectors or local health authorities.
+        Delay also harms people who need the service.
+      linked_exercise: 'Tabletop: a branch library dries out after a pipe leak, but the elevator is still down.
+        The group decides what can open and how to serve everyone.'
+    sources:
+      - applied-insight-editorial
+      - fema-continuity
+      - ada-gov
+    related:
+      - SUPPORTS service:library-lending
+      - SUPPORTS service:visitor-information
+      - SUPPORTS service:student-enrollment
+      - EVIDENCED_BY regulation:ada-title-ii
+      - EVIDENCED_BY regulation:isc-risk-management
+    last_verified: null
+  - slug: after-action-improvement
+    name: After-action improvement
+    category: Recover
+    summary: Review what happened without blame, choose a few fixes and follow them until they are done.
+    topics:
+      - continuity
+      - service-performance
+    details:
+      csf_function: Recover
+      objective: The same problem does not cause harm twice.
+      owner_role: Continuity coordinator with an executive sponsor
+      relevant_services:
+        - nonemergency-311
+        - grant-application-administration
+      implementation_checklist:
+        - Hold a short review within two weeks, while memory is fresh.
+        - Include frontline staff, partners and people who use the service.
+        - Separate confirmed facts from opinions and open questions.
+        - Pick a limited number of actions with owners, funding and dates.
+        - Report progress to leadership until each action is verified as working.
+        - Publish a summary where it is safe and lawful.
+      evidence:
+        - After-action report
+        - Action tracker with verification notes
+        - Leadership progress reports
+      review_frequency: After every exercise and incident; tracker reviewed monthly
+      effectiveness_measure: Percentage of actions verified as effective by their due date, out of all actions agreed
+        in the past 12 months.
+      limitations: Reports can be shaped by who is in the room. Legal or investigation limits may restrict what
+        is written or released.
+      linked_exercise: 'Exercise: pull an after-action report from two years ago and test whether three of its fixes
+        still work today.'
+    sources:
+      - applied-insight-editorial
+      - fema-hseep
+      - nist-800-61
+    related:
+      - SUPPORTS service:nonemergency-311
+      - SUPPORTS service:grant-application-administration
+      - EVIDENCED_BY regulation:nist-sp-800-61
+      - EVIDENCED_BY regulation:single-audit-act
+      - EVIDENCED_BY regulation:nist-csf-2
+    last_verified: null

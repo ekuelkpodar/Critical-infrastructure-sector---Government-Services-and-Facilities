@@ -1,0 +1,1917 @@
+table: concepts
+items:
+  - slug: federal-government
+    name: Federal government
+    kind: unit
+    category: Government units
+    summary: The national government, with legislative, executive and judicial branches acting under the Constitution.
+    topics:
+      - jurisdictions
+      - institutions
+    details:
+      definition: The national government, with legislative, executive and judicial branches acting under the Constitution.
+      distinguish_from: The federal executive branch is only one part. "The government" in news coverage may mean
+        something narrower.
+      examples:
+        - Congress
+        - An executive department
+        - A federal court
+      limitations: One label hides very different legal duties; many information laws reach executive agencies but
+        not Congress or courts.
+    sources:
+      - usa-gov
+    related:
+      - AUTHORIZES program:grant-program
+      - FUNDS program:grant-program
+      - SUBJECT_TO regulation:nsm-22
+    last_verified: null
+  - slug: state-government
+    name: State government
+    kind: unit
+    category: Government units
+    summary: A government with its own constitution, branches, taxing powers and agencies within the federal system.
+    topics:
+      - jurisdictions
+      - institutions
+    details:
+      definition: A government with its own constitution, branches, taxing powers and agencies within the federal
+        system.
+      distinguish_from: A regional office of a federal agency is federal, even when it sits in a state capital.
+      examples:
+        - A state legislature
+        - A state revenue department
+      limitations: Structures and agency names differ, so one state's arrangement is not a national model.
+    sources:
+      - census-cog
+    related:
+      - AUTHORIZES program:benefits-program
+      - ADMINISTERS service:professional-license
+      - SUBJECT_TO regulation:state-public-records-laws
+    last_verified: null
+  - slug: county-government
+    name: County government
+    kind: unit
+    category: Government units
+    summary: A general-purpose local government covering a county or its equivalent, usually carrying out both state-assigned
+      and local functions.
+    topics:
+      - jurisdictions
+      - institutions
+    details:
+      definition: A general-purpose local government covering a county or its equivalent, usually carrying out both
+        state-assigned and local functions.
+      distinguish_from: A county as a map area is not always an active county government.
+      examples:
+        - A county commission
+        - A parish or borough performing county functions
+      limitations: Some county areas have no organized county government, and city-county consolidations blur the
+        boundary.
+    sources:
+      - census-cog
+    related:
+      - DELIVERS service:property-tax-billing
+      - DELIVERS service:benefits-intake
+      - RELATED_TO jurisdiction:local
+    last_verified: null
+  - slug: municipal-government
+    name: Municipal government
+    kind: unit
+    category: Government units
+    summary: A city, town, village or similar incorporated government providing general local services to a defined
+      place.
+    topics:
+      - jurisdictions
+      - institutions
+    details:
+      definition: A city, town, village or similar incorporated government providing general local services to a
+        defined place.
+      distinguish_from: A census place or mailing city is a geographic label, not proof of incorporation.
+      examples:
+        - A city council government
+        - An incorporated village
+      limitations: Powers come from state law and local charters, so two cities may have quite different duties.
+    sources:
+      - census-cog
+    related:
+      - DELIVERS service:building-permit
+      - DELIVERS service:nonemergency-311
+      - DELIVERS service:business-license
+    last_verified: null
+  - slug: township-government
+    name: Township government
+    kind: unit
+    category: Government units
+    summary: A local government organized for a town or township area, found in some states only.
+    topics:
+      - jurisdictions
+      - institutions
+    details:
+      definition: A local government organized for a town or township area, found in some states only.
+      distinguish_from: A survey township is a land-mapping unit and may have no government.
+      examples:
+        - A New England town
+        - A Midwestern civil township
+      limitations: Responsibilities range from full municipal service to a few functions such as local roads.
+    sources:
+      - census-cog
+    related:
+      - RELATED_TO unit:municipal-government
+      - DELIVERS service:public-meeting-notice
+      - RELATED_TO jurisdiction:local
+    last_verified: null
+  - slug: special-district
+    name: Special district government
+    kind: unit
+    category: Government units
+    summary: An independent limited-purpose government created to provide one or several related functions.
+    topics:
+      - jurisdictions
+      - finance
+    details:
+      definition: An independent limited-purpose government created to provide one or several related functions.
+      distinguish_from: A special taxing zone run wholly by a city may be an area, not a separate government.
+      examples:
+        - A library district
+        - A water district
+      limitations: Boundaries can overlap many counties and cities, making simple jurisdiction totals misleading.
+    sources:
+      - census-cog
+    related:
+      - DELIVERS service:library-lending
+      - MEASURED_BY source:census-cog
+      - RELATED_TO account:own-source-revenue
+    last_verified: null
+  - slug: independent-school-district
+    name: Independent school district
+    kind: unit
+    category: Government units
+    summary: A school government with enough administrative and fiscal independence to count separately from a city,
+      county or state.
+    topics:
+      - education
+      - jurisdictions
+    details:
+      definition: A school government with enough administrative and fiscal independence to count separately from
+        a city, county or state.
+      distinguish_from: A dependent school system is an agency of another government; a school is an operating unit
+        within a district.
+      examples:
+        - A district with an elected board and its own levy
+      limitations: Independence is a Census classification. State usage of the same phrase can differ.
+    sources:
+      - census-cog
+      - nces-ccd
+    related:
+      - ADMINISTERS program:school-support-program
+      - DELIVERS service:student-support-services
+      - DELIVERS service:student-enrollment
+      - OCCUPIES_TYPE archetype:district-office
+    last_verified: null
+  - slug: dependent-agency
+    name: Dependent agency
+    kind: unit
+    category: Government units
+    summary: An agency, board or system that lacks the independence needed to count as a separate government.
+    topics:
+      - institutions
+      - finance
+    details:
+      definition: An agency, board or system that lacks the independence needed to count as a separate government.
+      distinguish_from: A special district may look similar but controls its own budget and administration.
+      examples:
+        - A city library department
+        - A county-run school system
+      limitations: An appointed board or separate name does not settle dependency; financial control must be examined.
+    sources:
+      - census-cog
+    related:
+      - PART_OF unit:municipal-government
+      - DELIVERS service:library-lending
+      - RELATED_TO unit:special-district
+    last_verified: null
+  - slug: tribal-government
+    name: Tribal government
+    kind: unit
+    category: Government units
+    summary: The government of a Tribal nation, exercising inherent sovereignty and operating through its own law
+      and institutions.
+    topics:
+      - jurisdictions
+      - institutions
+    details:
+      definition: The government of a Tribal nation, exercising inherent sovereignty and operating through its own
+        law and institutions.
+      distinguish_from: It is not a county, municipality or branch of state government. A Bureau of Indian Affairs
+        office is federal.
+      examples:
+        - A Tribal council
+        - A Tribal court
+        - A Tribal education department
+      limitations: Each nation is distinct. Federal, state and Tribal authority in a place requires specific legal
+        sources.
+    sources:
+      - bia
+    related:
+      - ADMINISTERS program:preservation-program
+      - DELIVERS service:visitor-information
+      - RELATED_TO jurisdiction:tribal
+    last_verified: null
+  - slug: territorial-government
+    name: Territorial government
+    kind: unit
+    category: Government units
+    summary: The government of a U.S. territory, operating under federal law and its own governing arrangements.
+    topics:
+      - jurisdictions
+      - institutions
+    details:
+      definition: The government of a U.S. territory, operating under federal law and its own governing arrangements.
+      distinguish_from: A territory is not a state, and territories do not all have the same status.
+      examples:
+        - An island legislature
+        - A territorial health agency
+      limitations: National datasets often omit territories, so a missing value should not be read as zero.
+    sources:
+      - usa-gov
+    related:
+      - DELIVERS service:vital-records-certificate
+      - RELATED_TO jurisdiction:territorial
+      - ADMINISTERS program:benefits-program
+    last_verified: null
+  - slug: interstate-compact
+    name: Interstate compact body
+    kind: unit
+    category: Government units
+    summary: An organization or arrangement created by agreement between states to handle a common matter.
+    topics:
+      - jurisdictions
+      - institutions
+    details:
+      definition: An organization or arrangement created by agreement between states to handle a common matter.
+      distinguish_from: A meeting of governors or an informal purchasing group is not necessarily a compact.
+      examples:
+        - A multistate transport authority
+        - A licensing compact commission
+      limitations: Congressional consent may be needed for some compacts, and powers depend on the agreement.
+    sources:
+      - applied-insight-editorial
+    related:
+      - SUPPORTS service:professional-license
+      - ADMINISTERS program:shared-services-program
+      - RELATED_TO unit:state-government
+    last_verified: null
+  - slug: federal
+    name: Federal jurisdiction
+    kind: jurisdiction
+    category: Jurisdictions
+    summary: Authority exercised under national law over a person, activity, property or dispute.
+    topics:
+      - jurisdictions
+    details:
+      definition: Authority exercised under national law over a person, activity, property or dispute.
+      distinguish_from: Federal funding alone does not turn a state or local program into a federal agency.
+      examples:
+        - Federal records duties
+        - Conditions attached to a federal award
+      limitations: Federal and other authority can apply together, and property ownership does not answer every
+        question.
+    sources:
+      - usa-gov
+    related:
+      - SUBJECT_TO regulation:foia
+      - SUBJECT_TO regulation:privacy-act
+      - RELATED_TO unit:federal-government
+    last_verified: null
+  - slug: state
+    name: State jurisdiction
+    kind: jurisdiction
+    category: Jurisdictions
+    summary: Authority derived from a state constitution and state law within applicable federal limits.
+    topics:
+      - jurisdictions
+    details:
+      definition: Authority derived from a state constitution and state law within applicable federal limits.
+      distinguish_from: Being located in a state does not place every activity under a state agency.
+      examples:
+        - State licensing rules
+        - State open-records law
+      limitations: Names, deadlines and exceptions vary from state to state.
+    sources:
+      - usa-gov
+    related:
+      - SUBJECT_TO regulation:state-public-records-laws
+      - AUTHORIZES service:professional-license
+      - RELATED_TO unit:state-government
+    last_verified: null
+  - slug: local
+    name: Local jurisdiction
+    kind: jurisdiction
+    category: Jurisdictions
+    summary: Powers used by counties, municipalities, townships, school districts or special districts under state
+      law.
+    topics:
+      - jurisdictions
+    details:
+      definition: Powers used by counties, municipalities, townships, school districts or special districts under
+        state law.
+      distinguish_from: A ZIP Code or neighborhood does not define legal authority.
+      examples:
+        - A city code
+        - A school district boundary
+      limitations: Several local governments can cover the same address for different purposes.
+    sources:
+      - census-cog
+    related:
+      - AUTHORIZES service:building-permit
+      - RELATED_TO unit:special-district
+      - RELATED_TO unit:municipal-government
+    last_verified: null
+  - slug: tribal
+    name: Tribal jurisdiction
+    kind: jurisdiction
+    category: Jurisdictions
+    summary: Authority of a Tribal nation rooted in inherent sovereignty and shaped by treaties, statutes and court
+      decisions.
+    topics:
+      - jurisdictions
+      - heritage
+    details:
+      definition: Authority of a Tribal nation rooted in inherent sovereignty and shaped by treaties, statutes and
+        court decisions.
+      distinguish_from: It is not delegated county power and should not be nested beneath state or local units.
+      examples:
+        - A Tribal court code
+        - A Tribal records rule
+      limitations: Its reach depends on people, land, subject and governing law. This atlas makes no jurisdictional
+        determination.
+    sources:
+      - bia
+    related:
+      - RELATED_TO unit:tribal-government
+      - AUTHORIZES program:preservation-program
+      - RELATED_TO topic:jurisdictions
+    last_verified: null
+  - slug: territorial
+    name: Territorial jurisdiction
+    kind: jurisdiction
+    category: Jurisdictions
+    summary: Authority exercised by a U.S. territory within the framework set by federal law.
+    topics:
+      - jurisdictions
+    details:
+      definition: Authority exercised by a U.S. territory within the framework set by federal law.
+      distinguish_from: State law is not a substitute for territorial law.
+      examples:
+        - A territorial licensing code
+        - An island court system
+      limitations: Federal statutes may define "state" differently, so territorial coverage needs checking program
+        by program.
+    sources:
+      - usa-gov
+    related:
+      - RELATED_TO unit:territorial-government
+      - AUTHORIZES service:vital-records-certificate
+      - RELATED_TO jurisdiction:federal
+    last_verified: null
+  - slug: district-of-columbia
+    name: District of Columbia jurisdiction
+    kind: jurisdiction
+    category: Jurisdictions
+    summary: The local authority of the District of Columbia, which has an elected government and a special relationship
+      with Congress.
+    topics:
+      - jurisdictions
+      - institutions
+    details:
+      definition: The local authority of the District of Columbia, which has an elected government and a special
+        relationship with Congress.
+      distinguish_from: It is neither a state nor simply another federal department.
+      examples:
+        - A District licensing office
+        - The Council of the District of Columbia
+      limitations: Statistical tables may treat it as a state equivalent even though its legal position differs.
+    sources:
+      - usa-gov
+    related:
+      - RELATED_TO unit:municipal-government
+      - RELATED_TO jurisdiction:federal
+      - AUTHORIZES service:business-license
+    last_verified: null
+  - slug: authorizing-body
+    name: Authorizing body
+    kind: role
+    category: Agency roles
+    summary: The legislature, board or official that creates a program or gives an office legal power to act.
+    topics:
+      - roles
+      - institutions
+    details:
+      definition: The legislature, board or official that creates a program or gives an office legal power to act.
+      distinguish_from: Authorization permits or requires activity; it may not provide any money.
+      examples:
+        - A legislature enacting a program
+        - A board adopting local policy
+      limitations: Authority can be spread across several laws and later narrowed by courts or amendments.
+    sources:
+      - usa-gov
+    related:
+      - AUTHORIZES program:benefits-program
+      - AUTHORIZES program:grant-program
+      - RELATED_TO role:funding-agency
+    last_verified: null
+  - slug: funding-agency
+    name: Funding agency
+    kind: role
+    category: Agency roles
+    summary: The organization that provides money for a program through an appropriation, award or transfer.
+    topics:
+      - roles
+      - finance
+      - grants
+    details:
+      definition: The organization that provides money for a program through an appropriation, award or transfer.
+      distinguish_from: It may never meet the customer; a recipient or delivery office can do the work.
+      examples:
+        - A federal awarding agency
+        - A state education department distributing aid
+      limitations: A program can have several funders with incompatible reporting dates and terms.
+    sources:
+      - usaspending
+    related:
+      - FUNDS program:grant-program
+      - FUNDS service:grant-application-administration
+      - FUNDS program:school-support-program
+    last_verified: null
+  - slug: administering-agency
+    name: Administering agency
+    kind: role
+    category: Agency roles
+    summary: The agency that sets operating rules, oversees performance and carries responsibility for a program.
+    topics:
+      - roles
+      - institutions
+    details:
+      definition: The agency that sets operating rules, oversees performance and carries responsibility for a program.
+      distinguish_from: It may contract delivery out while keeping legal accountability.
+      examples:
+        - A state benefits department
+        - A city licensing office
+      limitations: '"Lead agency" in a press release may not match the responsibility assigned by law.'
+    sources:
+      - usa-gov
+    related:
+      - ADMINISTERS program:benefits-program
+      - ADMINISTERS service:benefits-intake
+      - ADMINISTERS program:public-records-program
+    last_verified: null
+  - slug: delivery-office
+    name: Delivery office
+    kind: role
+    category: Agency roles
+    summary: The team that directly provides a service, wherever its employees work.
+    topics:
+      - roles
+      - service-performance
+    details:
+      definition: The team that directly provides a service, wherever its employees work.
+      distinguish_from: It is an organization, while a counter or building is only one place it uses.
+      examples:
+        - A county intake team
+        - A mobile licensing crew
+      limitations: The local team may lack authority to change the rules it applies.
+    sources:
+      - applied-insight-editorial
+    related:
+      - DELIVERS service:benefits-intake
+      - DELIVERS service:business-license
+      - USES_CHANNEL channel:in-person-counter
+    last_verified: null
+  - slug: oversight-body
+    name: Oversight body
+    kind: role
+    category: Agency roles
+    summary: An audit, legislative, inspector general or similar body that examines performance, spending or compliance.
+    topics:
+      - roles
+      - finance
+    details:
+      definition: An audit, legislative, inspector general or similar body that examines performance, spending or
+        compliance.
+      distinguish_from: Oversight recommends or investigates; it normally does not manage daily operations.
+      examples:
+        - A state auditor
+        - An inspector general
+        - A legislative committee
+      limitations: A finding reflects its scope and evidence at a point in time and is not automatically a legal
+        ruling.
+    sources:
+      - oversight-gov
+      - gao
+    related:
+      - SUPPORTS program:grant-program
+      - SUPPORTS regulation:single-audit-act
+      - RELATED_TO role:administering-agency
+    last_verified: null
+  - slug: records-officer
+    name: Records officer
+    kind: role
+    category: Agency roles
+    summary: The person who coordinates records schedules, transfers, holds and advice for an organization.
+    topics:
+      - roles
+      - records
+    details:
+      definition: The person who coordinates records schedules, transfers, holds and advice for an organization.
+      distinguish_from: A records request specialist handles disclosure, though a small office may combine the jobs.
+      examples:
+        - A departmental records manager
+        - A municipal clerk serving as custodian
+      limitations: Program staff still have to create and file adequate records.
+    sources:
+      - nara-records
+    related:
+      - ADMINISTERS program:public-records-program
+      - ADMINISTERS service:public-records-request
+      - MAINTAINS recordclass:permanent-record
+      - MAINTAINS recordclass:temporary-record
+    last_verified: null
+  - slug: privacy-officer
+    name: Privacy officer
+    kind: role
+    category: Agency roles
+    summary: An official who advises on lawful, limited and transparent handling of personal information.
+    topics:
+      - roles
+      - privacy
+    details:
+      definition: An official who advises on lawful, limited and transparent handling of personal information.
+      distinguish_from: Security protects systems from harm; privacy also asks whether data should be collected
+        or used at all.
+      examples:
+        - A federal senior privacy official
+        - A county health privacy lead
+      limitations: The title does not guarantee independence or power to stop a project.
+    sources:
+      - nist-privacy
+    related:
+      - ADMINISTERS control:privacy-impact-assessment
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS regulation:privacy-act
+    last_verified: null
+  - slug: accessibility-coordinator
+    name: Accessibility coordinator
+    kind: role
+    category: Agency roles
+    summary: A named contact who helps remove barriers and coordinates accessibility requests or complaints.
+    topics:
+      - roles
+      - accessibility
+    details:
+      definition: A named contact who helps remove barriers and coordinates accessibility requests or complaints.
+      distinguish_from: This role does not make access solely one person's job.
+      examples:
+        - A local government ADA coordinator
+        - A Section 508 program manager
+      limitations: Job scope varies between buildings, digital content and employee matters.
+    sources:
+      - ada-gov
+      - section508
+    related:
+      - ADMINISTERS service:disability-accommodation-request
+      - ADMINISTERS service:accessible-document-request
+      - SUPPORTS regulation:ada-title-ii
+    last_verified: null
+  - slug: chief-information-security-officer
+    name: Chief information security officer
+    kind: role
+    category: Agency roles
+    summary: A senior official who leads the information security program and advises leaders on cyber risk.
+    topics:
+      - roles
+      - cloud
+    details:
+      definition: A senior official who leads the information security program and advises leaders on cyber risk.
+      distinguish_from: The CISO does not own every system or accept every business risk.
+      examples:
+        - A state CISO
+        - An agency security program head
+      limitations: Small governments may share or contract the role, which can leave authority unclear.
+    sources:
+      - nist-csf
+    related:
+      - ADMINISTERS control:incident-response-plan
+      - SUPPORTS regulation:fisma-2014
+      - SUPPORTS regulation:nist-csf-2
+    last_verified: null
+  - slug: property-manager
+    name: Property manager
+    kind: role
+    category: Agency roles
+    summary: The person or organization that oversees building condition, services, contracts and occupant needs.
+    topics:
+      - roles
+      - ownership
+      - maintenance
+    details:
+      definition: The person or organization that oversees building condition, services, contracts and occupant
+        needs.
+      distinguish_from: A manager may work for an owner, landlord or tenant and need not hold title.
+      examples:
+        - A facilities department
+        - A commercial manager of leased offices
+      limitations: Repair authority depends on the lease, budget and delegated limits.
+    sources:
+      - gsa-frpp
+    related:
+      - MAINTAINS archetype:government-office-building
+      - ADMINISTERS service:facility-maintenance-request
+      - MAINTAINS tech:building-automation
+    last_verified: null
+  - slug: contracting-officer
+    name: Contracting officer
+    kind: role
+    category: Agency roles
+    summary: In federal acquisition, an official with delegated authority to enter into, administer or end contracts
+      within stated limits.
+    topics:
+      - roles
+      - procurement
+    details:
+      definition: In federal acquisition, an official with delegated authority to enter into, administer or end
+        contracts within stated limits.
+      distinguish_from: A project manager or technical representative usually cannot change contract terms.
+      examples:
+        - A warranted federal contracting officer
+        - A comparable local purchasing agent
+      limitations: The federal title carries specific authority that similar state or local titles may not.
+    sources:
+      - acquisition-gov
+    related:
+      - ADMINISTERS award:contract
+      - ADMINISTERS service:procurement-solicitation
+      - SUPPORTS regulation:far
+    last_verified: null
+  - slug: grants-manager
+    name: Grants manager
+    kind: role
+    category: Agency roles
+    summary: A specialist who handles award terms, financial review, amendments and closeout.
+    topics:
+      - roles
+      - grants
+    details:
+      definition: A specialist who handles award terms, financial review, amendments and closeout.
+      distinguish_from: A program officer focuses more on technical progress and purpose.
+      examples:
+        - An agency grants officer
+        - A nonprofit's award administrator
+      limitations: The same title can belong to the funder or the recipient, whose duties differ.
+    sources:
+      - ecfr-2cfr200
+    related:
+      - ADMINISTERS service:grant-application-administration
+      - ADMINISTERS award:grant
+      - ADMINISTERS award:subaward
+      - SUPPORTS regulation:uniform-guidance-2cfr200
+    last_verified: null
+  - slug: election-administrator
+    name: Election administrator
+    kind: role
+    category: Agency roles
+    summary: A nonpartisan function responsible for organizing lawful registration, voting, counting or public information
+      tasks.
+    topics:
+      - roles
+      - elections
+    details:
+      definition: A nonpartisan function responsible for organizing lawful registration, voting, counting or public
+        information tasks.
+      distinguish_from: A candidate committee or political party does not administer the public election.
+      examples:
+        - A county clerk
+        - A municipal election commission
+      limitations: Officials may be elected or appointed, and duties can be split among several offices.
+    sources:
+      - eac-home
+    related:
+      - ADMINISTERS service:voter-information-publication
+      - MAINTAINS archetype:election-office
+      - SUPPORTS regulation:hava
+    last_verified: null
+  - slug: continuity-coordinator
+    name: Continuity coordinator
+    kind: role
+    category: Agency roles
+    summary: A planner who helps programs identify essential work, alternatives and recovery order.
+    topics:
+      - roles
+      - continuity
+    details:
+      definition: A planner who helps programs identify essential work, alternatives and recovery order.
+      distinguish_from: Emergency responders manage the immediate hazard; continuity keeps necessary functions going.
+      examples:
+        - A departmental continuity planner
+        - A city resilience staff member
+      limitations: A plan coordinator cannot supply missing staff or approve every program tradeoff.
+    sources:
+      - fema-continuity
+    related:
+      - ADMINISTERS control:business-impact-analysis
+      - ADMINISTERS control:recovery-testing
+      - SUPPORTS regulation:fcd-1
+    last_verified: null
+  - slug: communications-lead
+    name: Communications lead
+    kind: role
+    category: Agency roles
+    summary: The person who coordinates timely and consistent public messages about services or disruptions.
+    topics:
+      - roles
+      - digital-services
+    details:
+      definition: The person who coordinates timely and consistent public messages about services or disruptions.
+      distinguish_from: The subject expert remains responsible for technical accuracy.
+      examples:
+        - A city public information officer
+        - A school communications manager
+      limitations: One central voice can create delay unless urgent approval rules are set in advance.
+    sources:
+      - plainlanguage
+    related:
+      - ADMINISTERS control:public-communications-plan
+      - MAINTAINS tech:public-website
+      - SUPPORTS service:public-meeting-notice
+    last_verified: null
+  - slug: sector-risk-management-agency
+    name: Sector Risk Management Agency
+    kind: role
+    category: Agency roles
+    summary: A federal department or agency designated to coordinate risk work with a critical infrastructure sector.
+    topics:
+      - roles
+      - institutions
+    details:
+      definition: A federal department or agency designated to coordinate risk work with a critical infrastructure
+        sector.
+      distinguish_from: It is not automatically the regulator, owner or operator of the sector's assets.
+      examples:
+        - DHS and GSA as co-agencies for this sector in NSM-22
+      limitations: Designations can change. NSM-22, dated April 30, 2024, is the source checked for this entry.
+    sources:
+      - nsm-22
+    related:
+      - RELATED_TO topic:ecosystem
+      - SUPPORTS regulation:nsm-22
+      - RELATED_TO role:facility-security-committee
+    last_verified: 2026-12-23
+  - slug: facility-security-committee
+    name: Facility security committee
+    kind: role
+    category: Agency roles
+    summary: A committee of tenant representatives that makes certain security decisions for a multi-tenant federal
+      facility under the interagency process.
+    topics:
+      - roles
+      - physical-safety
+    details:
+      definition: A committee of tenant representatives that makes certain security decisions for a multi-tenant
+        federal facility under the interagency process.
+      distinguish_from: It differs from a school safety team or city building committee.
+      examples:
+        - Tenant agencies reviewing a proposed protective measure
+      limitations: This federal arrangement does not directly govern state, local or private buildings.
+    sources:
+      - isc
+    related:
+      - SUPPORTS regulation:isc-risk-management
+      - SUPPORTS archetype:government-office-building
+      - RELATED_TO control:visitor-management
+    last_verified: null
+  - slug: online-portal
+    name: Online portal
+    kind: channel
+    category: Delivery channels
+    summary: A web-based place to submit, track or receive a service, often after creating an account.
+    topics:
+      - digital-services
+      - accessibility
+    details:
+      definition: A web-based place to submit, track or receive a service, often after creating an account.
+      distinguish_from: It is a channel into a service and not the service, office or legal decision itself.
+      examples:
+        - A records request site
+        - A permit status page
+      limitations: High online completion can hide people who never managed to start.
+    sources:
+      - digital-gov
+    related:
+      - SUPPORTS service:public-records-request
+      - SUPPORTS service:grant-application-administration
+      - MITIGATED_BY control:accessible-authentication
+    last_verified: null
+  - slug: telephone
+    name: Telephone
+    kind: channel
+    category: Delivery channels
+    summary: Live or automated voice contact used for help, status and transactions.
+    topics:
+      - service-performance
+      - accessibility
+    details:
+      definition: Live or automated voice contact used for help, status and transactions.
+      distinguish_from: A call center is the team or workplace; the phone line is the channel.
+      examples:
+        - A 311 line
+        - An interpreter-assisted call
+      limitations: Hold time, hearing access and call cost can create barriers.
+    sources:
+      - digital-gov
+    related:
+      - SUPPORTS service:nonemergency-311
+      - SUPPORTS service:language-access-support
+      - RELATED_TO archetype:call-center
+    last_verified: null
+  - slug: in-person-counter
+    name: In-person counter
+    kind: channel
+    category: Delivery channels
+    summary: Face-to-face service at a scheduled or walk-in point.
+    topics:
+      - service-performance
+      - operations
+    details:
+      definition: Face-to-face service at a scheduled or walk-in point.
+      distinguish_from: The channel can move to another building while the program stays the same.
+      examples:
+        - A permit desk
+        - A clerk's window
+      limitations: Travel, hours and mobility can limit access even where the counter is well staffed.
+    sources:
+      - applied-insight-editorial
+    related:
+      - SUPPORTS service:building-permit
+      - OCCUPIES_TYPE archetype:public-service-counter
+      - RELATED_TO workforce:frontline-service-staff
+    last_verified: null
+  - slug: mail
+    name: Mail
+    kind: channel
+    category: Delivery channels
+    summary: Exchange of forms, notices, payments or certificates by postal delivery.
+    topics:
+      - operations
+      - records
+    details:
+      definition: Exchange of forms, notices, payments or certificates by postal delivery.
+      distinguish_from: A postmark, receipt date and processing date are three different events.
+      examples:
+        - A jury summons
+        - A certified birth record
+      limitations: Delivery problems and unstable addresses can cause missed deadlines.
+    sources:
+      - applied-insight-editorial
+    related:
+      - SUPPORTS service:vital-records-certificate
+      - SUPPORTS service:property-tax-billing
+      - MITIGATED_BY control:alternate-channel-activation
+    last_verified: null
+  - slug: mobile-outreach
+    name: Mobile outreach
+    kind: channel
+    category: Delivery channels
+    summary: Service brought temporarily to a community, home or event.
+    topics:
+      - service-performance
+      - accessibility
+    details:
+      definition: Service brought temporarily to a community, home or event.
+      distinguish_from: A mobile app is an online channel; outreach means staff or equipment travel.
+      examples:
+        - A bookmobile stop
+        - A pop-up application clinic
+      limitations: Coverage depends on routes, weather and the limited tasks staff can finish away from the office.
+    sources:
+      - applied-insight-editorial
+    related:
+      - SUPPORTS service:library-lending
+      - SUPPORTS service:benefits-intake
+      - OCCUPIES_TYPE archetype:mobile-service-unit
+    last_verified: null
+  - slug: accessible-format
+    name: Accessible format
+    kind: channel
+    category: Delivery channels
+    summary: A version of information that a person can perceive and use, matched to an access need.
+    topics:
+      - accessibility
+      - digital-services
+    details:
+      definition: A version of information that a person can perceive and use, matched to an access need.
+      distinguish_from: It must carry equivalent content, not a short substitute summary.
+      examples:
+        - Braille notice
+        - Tagged PDF
+        - Audio guide
+      limitations: No single format works for everyone, so an accessible web page does not end the need to ask.
+    sources:
+      - section508
+      - ada-gov
+    related:
+      - SUPPORTS service:accessible-document-request
+      - SUPPORTS service:voter-information-publication
+      - SUBJECT_TO regulation:section-508
+    last_verified: null
+  - slug: partner-site
+    name: Partner site
+    kind: channel
+    category: Delivery channels
+    summary: A trusted organization's place or website used to help people reach a government service.
+    topics:
+      - institutions
+      - service-performance
+    details:
+      definition: A trusted organization's place or website used to help people reach a government service.
+      distinguish_from: The partner does not gain authority to approve cases merely by providing access.
+      examples:
+        - A nonprofit helping with applications
+        - A library hosting information
+      limitations: Quality and privacy depend on training and written responsibilities.
+    sources:
+      - applied-insight-editorial
+    related:
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:visitor-information
+      - MITIGATED_BY control:third-party-assurance
+    last_verified: null
+  - slug: frontline-service-staff
+    name: Frontline service staff
+    kind: workforce
+    category: Workforce roles
+    summary: Employees or contractors who deal directly with people using a service.
+    topics:
+      - workforce
+      - service-performance
+    details:
+      definition: Employees or contractors who deal directly with people using a service.
+      distinguish_from: They may explain a decision without having made it.
+      examples:
+        - Counter clerk
+        - Contact center representative
+        - Outreach worker
+      limitations: Staff counts omit workload difficulty, vacancies and language skills.
+    sources:
+      - census-apes
+    related:
+      - DELIVERS service:nonemergency-311
+      - DELIVERS service:benefits-intake
+      - SUPPORTS archetype:public-service-counter
+    last_verified: null
+  - slug: case-reviewer
+    name: Case reviewer
+    kind: workforce
+    category: Workforce roles
+    summary: A trained worker who assesses evidence against program rules and prepares or makes a decision.
+    topics:
+      - workforce
+      - roles
+    details:
+      definition: A trained worker who assesses evidence against program rules and prepares or makes a decision.
+      distinguish_from: Intake checks completeness; case review considers whether the evidence meets the standard.
+      examples:
+        - Eligibility worker
+        - License evaluator
+      limitations: Decision authority must be defined, especially when software suggests an outcome.
+    sources:
+      - applied-insight-editorial
+    related:
+      - SUPPORTS program:benefits-program
+      - SUPPORTS service:professional-license
+      - MITIGATED_BY control:approval-separation
+    last_verified: null
+  - slug: records-analyst
+    name: Records analyst
+    kind: workforce
+    category: Workforce roles
+    summary: A specialist who organizes records, applies schedules and helps locate or review information.
+    topics:
+      - workforce
+      - records
+    details:
+      definition: A specialist who organizes records, applies schedules and helps locate or review information.
+      distinguish_from: An archivist concentrates on records of continuing value and their use.
+      examples:
+        - Municipal records analyst
+        - Agency disclosure analyst
+      limitations: One analyst cannot repair years of missing file structure without program help.
+    sources:
+      - nara-records
+    related:
+      - DELIVERS service:public-records-request
+      - SUPPORTS program:public-records-program
+      - MAINTAINS tech:records-repository
+    last_verified: null
+  - slug: facilities-technician
+    name: Facilities technician
+    kind: workforce
+    category: Workforce roles
+    summary: A skilled worker who inspects, repairs or operates building systems.
+    topics:
+      - workforce
+      - maintenance
+    details:
+      definition: A skilled worker who inspects, repairs or operates building systems.
+      distinguish_from: The technician performs work; an engineer or manager may approve design and spending.
+      examples:
+        - HVAC mechanic
+        - School maintenance worker
+      limitations: Licensing and permitted tasks vary, especially for fire, electrical and elevator systems.
+    sources:
+      - census-apes
+    related:
+      - DELIVERS service:facility-maintenance-request
+      - MAINTAINS tech:building-automation
+      - SUPPORTS archetype:maintenance-depot
+    last_verified: null
+  - slug: it-operations-staff
+    name: IT operations staff
+    kind: workforce
+    category: Workforce roles
+    summary: People who run networks, devices, applications and user support day to day.
+    topics:
+      - workforce
+      - cloud
+    details:
+      definition: People who run networks, devices, applications and user support day to day.
+      distinguish_from: Application owners decide business rules; operations staff keep the technology working.
+      examples:
+        - System administrator
+        - Service desk technician
+      limitations: Outsourcing changes who performs tasks but does not remove the government's need for technical
+        oversight.
+    sources:
+      - nist-800-34
+    related:
+      - MAINTAINS tech:cloud-hosting
+      - MAINTAINS tech:identity-service
+      - ADMINISTERS control:service-health-monitoring
+    last_verified: null
+  - slug: educator
+    name: Educator
+    kind: workforce
+    category: Workforce roles
+    summary: A person who teaches or directly supports learning in a school, college, library or community program.
+    topics:
+      - workforce
+      - education
+    details:
+      definition: A person who teaches or directly supports learning in a school, college, library or community
+        program.
+      distinguish_from: School employment also includes drivers, cooks, technicians and administrators.
+      examples:
+        - Classroom teacher
+        - Special education teacher
+        - College instructor
+      limitations: Teacher headcount and full-time equivalent are different measures.
+    sources:
+      - nces-ccd
+    related:
+      - DELIVERS service:student-support-services
+      - SUPPORTS archetype:elementary-secondary-school
+      - SUPPORTS program:school-support-program
+    last_verified: null
+  - slug: interpreter-translator
+    name: Interpreter or translator
+    kind: workforce
+    category: Workforce roles
+    summary: A language professional who conveys spoken or signed communication, or written text, between languages.
+    topics:
+      - workforce
+      - accessibility
+    details:
+      definition: A language professional who conveys spoken or signed communication, or written text, between languages.
+      distinguish_from: Interpreters work live; translators work with written material. A bilingual employee is
+        not automatically trained for either.
+      examples:
+        - Court interpreter
+        - Benefits notice translator
+      limitations: Subject knowledge and certification needs vary by setting.
+    sources:
+      - doj-lep
+    related:
+      - DELIVERS service:language-access-support
+      - SUPPORTS service:court-filing-administration
+      - SUPPORTS service:disability-accommodation-request
+    last_verified: null
+  - slug: budget-analyst
+    name: Budget analyst
+    kind: workforce
+    category: Workforce roles
+    summary: A finance worker who prepares, compares and monitors spending plans.
+    topics:
+      - workforce
+      - finance
+    details:
+      definition: A finance worker who prepares, compares and monitors spending plans.
+      distinguish_from: An accountant records completed transactions; an analyst also examines proposals and future
+        needs.
+      examples:
+        - City budget office analyst
+        - Agency program analyst
+      limitations: Analysis informs elected or executive decisions but does not replace them.
+    sources:
+      - census-gov-finances
+    related:
+      - SUPPORTS account:budget-authority
+      - SUPPORTS account:obligation
+      - SUPPORTS role:funding-agency
+    last_verified: null
+  - slug: permanent-record
+    name: Permanent record
+    kind: recordclass
+    category: Record classes
+    summary: Information approved for indefinite preservation because of its continuing legal, historical or administrative
+      value.
+    topics:
+      - records
+      - heritage
+    details:
+      definition: Information approved for indefinite preservation because of its continuing legal, historical or
+        administrative value.
+      distinguish_from: Old does not mean permanent, and saved forever by accident is not an archival decision.
+      examples:
+        - Adopted minutes
+        - Selected policy files
+      limitations: Federal, state and local authorities use different schedules and approval processes.
+    sources:
+      - nara-records
+    related:
+      - SUPPORTS service:archives-research-request
+      - OCCUPIES_TYPE archetype:archives-repository
+      - SUBJECT_TO regulation:federal-records-act
+    last_verified: null
+  - slug: temporary-record
+    name: Temporary record
+    kind: recordclass
+    category: Record classes
+    summary: Material kept for a scheduled period and then lawfully destroyed.
+    topics:
+      - records
+    details:
+      definition: Material kept for a scheduled period and then lawfully destroyed.
+      distinguish_from: Temporary does not mean unimportant or free to delete today.
+      examples:
+        - Routine invoices
+        - Closed low-value correspondence
+      limitations: A legal hold can suspend a normal disposal date.
+    sources:
+      - nara-records
+    related:
+      - MITIGATED_BY control:records-retention-scheduling
+      - OCCUPIES_TYPE archetype:records-center
+      - MITIGATED_BY control:secure-disposal
+    last_verified: null
+  - slug: essential-record
+    name: Essential record
+    kind: recordclass
+    category: Record classes
+    summary: Information needed to operate during an emergency or protect legal and financial rights afterward.
+    topics:
+      - records
+      - continuity
+    details:
+      definition: Information needed to operate during an emergency or protect legal and financial rights afterward.
+      distinguish_from: Essential status concerns access in a disruption; it does not set a permanent retention
+        period.
+      examples:
+        - Delegation order
+        - Current payroll file
+      limitations: Lists become dangerous when copies are stale or no one can open them.
+    sources:
+      - nara-essential
+    related:
+      - MITIGATED_BY control:essential-records-identification
+      - MITIGATED_BY control:offline-backups
+      - SUPPORTS role:continuity-coordinator
+    last_verified: null
+  - slug: education-record
+    name: Education record
+    kind: recordclass
+    category: Record classes
+    summary: Under FERPA, information directly related to a student and maintained by an educational agency or institution
+      or someone acting for it.
+    topics:
+      - records
+      - education
+      - privacy
+    details:
+      definition: Under FERPA, information directly related to a student and maintained by an educational agency
+        or institution or someone acting for it.
+      distinguish_from: Aggregate school statistics are different. Certain staff notes and law enforcement unit
+        files can fall outside the definition.
+      examples:
+        - Transcript
+        - Special education file
+      limitations: Coverage and exceptions depend on facts and current federal guidance.
+    sources:
+      - ed-ferpa
+    related:
+      - SUBJECT_TO regulation:ferpa
+      - RELATED_TO service:student-enrollment
+      - MITIGATED_BY control:least-privilege
+    last_verified: null
+  - slug: request-log
+    name: Request log
+    kind: recordclass
+    category: Record classes
+    summary: A list showing when requests arrived, where they went and how they closed.
+    topics:
+      - records
+      - service-performance
+    details:
+      definition: A list showing when requests arrived, where they went and how they closed.
+      distinguish_from: It tracks handling and does not contain every document released.
+      examples:
+        - Public records log
+        - Maintenance ticket list
+      limitations: Logs may reveal sensitive interests or addresses, so publication needs review.
+    sources:
+      - applied-insight-editorial
+    related:
+      - RELATED_TO service:public-records-request
+      - SUPPORTS program:public-records-program
+      - MITIGATED_BY control:audit-logging
+    last_verified: null
+  - slug: financial-record
+    name: Financial record
+    kind: recordclass
+    category: Record classes
+    summary: Evidence of budgets, commitments, receipts, payments or account balances.
+    topics:
+      - records
+      - finance
+    details:
+      definition: Evidence of budgets, commitments, receipts, payments or account balances.
+      distinguish_from: A budget proposal shows a plan; a ledger entry shows a recorded transaction.
+      examples:
+        - Grant drawdown record
+        - Tax receipt
+      limitations: Published totals may use a different accounting basis from the underlying ledger.
+    sources:
+      - gao-green-book
+    related:
+      - RECORDS account:obligation
+      - RECORDS account:outlay
+      - MITIGATED_BY control:records-integrity-checks
+    last_verified: null
+  - slug: personnel-record
+    name: Personnel record
+    kind: recordclass
+    category: Record classes
+    summary: Information about an individual's public employment, such as appointment, pay action or evaluation.
+    topics:
+      - records
+      - workforce
+      - privacy
+    details:
+      definition: Information about an individual's public employment, such as appointment, pay action or evaluation.
+      distinguish_from: Aggregate employment data do not identify a worker and should not be handled as an individual
+        file.
+      examples:
+        - Appointment form
+        - Training record
+      limitations: Some facts may be public while others stay confidential, depending on governing law.
+    sources:
+      - nara-records
+    related:
+      - MITIGATED_BY control:least-privilege
+      - RELATED_TO regulation:privacy-act
+      - RELATED_TO source:census-apes
+    last_verified: null
+  - slug: budget-authority
+    name: Budget authority
+    kind: account
+    category: Budget accounts
+    summary: Legal authority from Congress for federal agencies to enter obligations that will lead to outlays.
+    topics:
+      - finance
+      - spending
+    details:
+      definition: Legal authority from Congress for federal agencies to enter obligations that will lead to outlays.
+      distinguish_from: It is permission to commit funds, not cash already spent.
+      examples:
+        - An annual appropriation
+      limitations: This is federal terminology; state and local appropriation systems may label stages differently.
+    sources:
+      - usaspending
+      - treasury-fiscaldata
+    related:
+      - AUTHORIZES account:obligation
+      - FUNDS program:grant-program
+      - SUBJECT_TO regulation:anti-deficiency-act
+    last_verified: null
+  - slug: obligation
+    name: Obligation
+    kind: account
+    category: Budget accounts
+    summary: A legally binding commitment that will require payment now or later.
+    topics:
+      - finance
+      - spending
+      - grants
+    details:
+      definition: A legally binding commitment that will require payment now or later.
+      distinguish_from: An outlay occurs when money is paid. A planned award is not yet an obligation.
+      examples:
+        - Signed contract
+        - Issued grant award
+      limitations: Amounts can be increased or deobligated, so negative transactions are possible.
+    sources:
+      - usaspending
+    related:
+      - FUNDS award:grant
+      - FUNDS award:contract
+      - RELATED_TO account:outlay
+      - SUBJECT_TO regulation:anti-deficiency-act
+    last_verified: null
+  - slug: outlay
+    name: Outlay
+    kind: account
+    category: Budget accounts
+    summary: A payment made to settle an obligation, usually by electronic transfer or check.
+    topics:
+      - finance
+      - spending
+      - grants
+    details:
+      definition: A payment made to settle an obligation, usually by electronic transfer or check.
+      distinguish_from: An outlay can happen in a later year than the obligation it pays.
+      examples:
+        - Grant drawdown
+        - Contractor payment
+      limitations: Payment does not prove that a purpose or outcome was achieved.
+    sources:
+      - usaspending
+      - treasury-fiscaldata
+    related:
+      - FUNDS award:grant
+      - RELATED_TO account:obligation
+      - RELATED_TO service:payment-processing-refunds
+    last_verified: null
+  - slug: unobligated-balance
+    name: Unobligated balance
+    kind: account
+    category: Budget accounts
+    summary: Available federal budget authority that has not been committed.
+    topics:
+      - finance
+      - spending
+    details:
+      definition: Available federal budget authority that has not been committed.
+      distinguish_from: It is different from a bank balance and from funds obligated but unpaid.
+      examples:
+        - Multi-year program funds awaiting awards
+      limitations: Some balances expire for new commitments or are reserved, so the total is not freely spendable.
+    sources:
+      - usaspending
+    related:
+      - PART_OF account:budget-authority
+      - RELATED_TO account:obligation
+      - MEASURED_BY source:usaspending
+    last_verified: null
+  - slug: own-source-revenue
+    name: Own-source revenue
+    kind: account
+    category: Budget accounts
+    summary: Money a government raises through its own taxes, charges and similar sources.
+    topics:
+      - finance
+      - jurisdictions
+    details:
+      definition: Money a government raises through its own taxes, charges and similar sources.
+      distinguish_from: Aid received from another government belongs in intergovernmental revenue.
+      examples:
+        - Property tax
+        - Permit fee
+        - Utility charge in broad measures
+      limitations: Definitions may include or exclude utilities and other enterprises, so check the table notes.
+    sources:
+      - census-gov-finances
+    related:
+      - FUNDS unit:municipal-government
+      - RELATED_TO service:property-tax-billing
+      - MEASURED_BY source:census-gov-finances
+    last_verified: null
+  - slug: intergovernmental-revenue
+    name: Intergovernmental revenue
+    kind: account
+    category: Budget accounts
+    summary: Funds one government receives from another as aid, shared tax or reimbursement.
+    topics:
+      - finance
+      - grants
+    details:
+      definition: Funds one government receives from another as aid, shared tax or reimbursement.
+      distinguish_from: It is not newly raised by the receiver, so adding every level's gross spending can double
+        count.
+      examples:
+        - State school aid
+        - Federal grant received by a state
+      limitations: Program data and government finance surveys may classify the same transfer differently.
+    sources:
+      - census-gov-finances
+    related:
+      - FUNDS program:school-support-program
+      - RELATED_TO award:grant
+      - MEASURED_BY source:census-gov-finances
+    last_verified: null
+  - slug: contract
+    name: Contract
+    kind: award
+    category: Award categories
+    summary: A legally binding agreement used here mainly to buy goods or services for a government's direct benefit.
+    topics:
+      - procurement
+      - spending
+    details:
+      definition: A legally binding agreement used here mainly to buy goods or services for a government's direct
+        benefit.
+      distinguish_from: A grant supports a public purpose carried out by the recipient.
+      examples:
+        - Building maintenance contract
+        - Software subscription
+      limitations: The maximum contract value may never be ordered or paid.
+    sources:
+      - acquisition-gov
+      - usaspending
+    related:
+      - SUBJECT_TO regulation:far
+      - RELATED_TO service:procurement-solicitation
+      - RELATED_TO account:obligation
+    last_verified: null
+  - slug: grant
+    name: Grant
+    kind: award
+    category: Award categories
+    summary: Financial assistance given to carry out a public purpose without substantial involvement expected from
+      the federal awarding agency.
+    topics:
+      - grants
+      - spending
+    details:
+      definition: Financial assistance given to carry out a public purpose without substantial involvement expected
+        from the federal awarding agency.
+      distinguish_from: A cooperative agreement expects more agency involvement. A contract buys something for the
+        government.
+      examples:
+        - Library preservation grant
+        - School improvement award
+      limitations: State or private grants may use other terms, and an award announcement does not show cash paid.
+    sources:
+      - ecfr-2cfr200
+      - grants-gov
+    related:
+      - SUPPORTS program:grant-program
+      - SUBJECT_TO regulation:uniform-guidance-2cfr200
+      - RELATED_TO account:obligation
+      - RELATED_TO award:subaward
+    last_verified: null
+  - slug: cooperative-agreement
+    name: Cooperative agreement
+    kind: award
+    category: Award categories
+    summary: Federal assistance similar to a grant, but with substantial agency involvement expected during the
+      work.
+    topics:
+      - grants
+      - spending
+    details:
+      definition: Federal assistance similar to a grant, but with substantial agency involvement expected during
+        the work.
+      distinguish_from: It is not simply any agreement between cooperating offices.
+      examples:
+        - Joint research project
+        - Technical assistance center
+      limitations: The degree and type of involvement should be stated in the award.
+    sources:
+      - ecfr-2cfr200
+    related:
+      - PART_OF program:grant-program
+      - SUBJECT_TO regulation:uniform-guidance-2cfr200
+      - RELATED_TO award:grant
+    last_verified: null
+  - slug: direct-payment
+    name: Direct payment
+    kind: award
+    category: Award categories
+    summary: Federal assistance paid directly to an individual, private organization or other eligible recipient
+      under program rules.
+    topics:
+      - spending
+      - finance
+    details:
+      definition: Federal assistance paid directly to an individual, private organization or other eligible recipient
+        under program rules.
+      distinguish_from: It is not a contract purchase or a loan expected to be repaid.
+      examples:
+        - An eligible beneficiary payment
+      limitations: Public files may aggregate individual payments, limiting local detail for good privacy reasons.
+    sources:
+      - usaspending
+    related:
+      - SUPPORTS program:benefits-program
+      - RELATED_TO account:outlay
+      - MITIGATED_BY control:payment-change-verification
+    last_verified: null
+  - slug: loan
+    name: Loan
+    kind: award
+    category: Award categories
+    summary: Government credit that must be repaid under stated terms, or in related programs a private loan backed
+      by a guarantee.
+    topics:
+      - spending
+      - finance
+    details:
+      definition: Government credit that must be repaid under stated terms, or in related programs a private loan
+        backed by a guarantee.
+      distinguish_from: Face value differs from the government's estimated subsidy cost and from cash paid in a
+        year.
+      examples:
+        - Student loan
+        - Rural facility loan
+      limitations: Loan totals should not be added to grant totals as if both had equal public cost.
+    sources:
+      - usaspending
+    related:
+      - RELATED_TO account:budget-authority
+      - EVIDENCED_BY recordclass:financial-record
+      - RELATED_TO award:direct-payment
+    last_verified: null
+  - slug: subaward
+    name: Subaward
+    kind: award
+    category: Award categories
+    summary: Assistance passed by a direct recipient to a subrecipient that carries out part of the funded program.
+    topics:
+      - grants
+      - spending
+    details:
+      definition: Assistance passed by a direct recipient to a subrecipient that carries out part of the funded
+        program.
+      distinguish_from: Buying supplies from a contractor is not a subaward. The payment is part of, not extra to,
+        the prime award.
+      examples:
+        - State education agency award to a district
+        - Nonprofit partner agreement
+      limitations: Reporting thresholds and timing leave gaps in public subaward data.
+    sources:
+      - ecfr-2cfr200
+      - usaspending
+    related:
+      - PART_OF award:grant
+      - SUPPORTS program:school-support-program
+      - SUBJECT_TO regulation:single-audit-act
+      - MITIGATED_BY control:third-party-assurance
+    last_verified: null
+  - slug: case-management-system
+    name: Case management system
+    kind: tech
+    category: Technology classes
+    summary: Software that organizes applications, documents, tasks and decisions around a case.
+    topics:
+      - digital-services
+      - records
+    details:
+      definition: Software that organizes applications, documents, tasks and decisions around a case.
+      distinguish_from: It supports a decision workflow but is not the legal authority for the decision.
+      examples:
+        - Benefits case platform
+        - Permit tracking software
+      limitations: A closed screen status may not mean the person received the service.
+    sources:
+      - applied-insight-editorial
+    related:
+      - SUPPORTS service:benefits-intake
+      - SUPPORTS service:building-permit
+      - MITIGATED_BY control:audit-logging
+    last_verified: null
+  - slug: records-repository
+    name: Records repository
+    kind: tech
+    category: Technology classes
+    summary: A managed place for storing records with metadata, access rules and retention actions.
+    topics:
+      - records
+      - data-governance
+    details:
+      definition: A managed place for storing records with metadata, access rules and retention actions.
+      distinguish_from: A shared folder or backup alone usually lacks full records controls.
+      examples:
+        - Electronic records archive
+        - Contract file repository
+      limitations: Migration can preserve files while losing links, dates or context.
+    sources:
+      - nara-records
+    related:
+      - MAINTAINS recordclass:permanent-record
+      - SUPPORTS service:public-records-request
+      - MITIGATED_BY control:records-integrity-checks
+    last_verified: null
+  - slug: identity-service
+    name: Identity service
+    kind: tech
+    category: Technology classes
+    summary: Technology that manages accounts and helps confirm that a user is the person or role claimed.
+    topics:
+      - identity
+      - digital-services
+    details:
+      definition: Technology that manages accounts and helps confirm that a user is the person or role claimed.
+      distinguish_from: Proving identity does not prove eligibility for a benefit or permission to see every file.
+      examples:
+        - Employee single sign-on
+        - Public account sign-in
+      limitations: Strict proofing can exclude eligible people unless other routes exist.
+    sources:
+      - nist-800-63
+    related:
+      - SUBJECT_TO regulation:nist-sp-800-63
+      - MITIGATED_BY control:phishing-resistant-mfa
+      - SUPPORTS channel:online-portal
+    last_verified: null
+  - slug: public-website
+    name: Public website
+    kind: tech
+    category: Technology classes
+    summary: Web pages through which a government explains services, publishes notices or links to transactions.
+    topics:
+      - digital-services
+      - accessibility
+    details:
+      definition: Web pages through which a government explains services, publishes notices or links to transactions.
+      distinguish_from: A page describing a service is separate from the application system that processes it.
+      examples:
+        - City home page
+        - School closure page
+      limitations: Traffic figures do not reveal whether people understood or completed a task.
+    sources:
+      - digital-gov
+    related:
+      - SUPPORTS service:public-meeting-notice
+      - SUPPORTS service:voter-information-publication
+      - MITIGATED_BY control:integrity-monitoring
+    last_verified: null
+  - slug: cloud-hosting
+    name: Cloud hosting
+    kind: tech
+    category: Technology classes
+    summary: Computing capacity or software supplied over a network from a provider's shared facilities.
+    topics:
+      - cloud
+      - procurement
+    details:
+      definition: Computing capacity or software supplied over a network from a provider's shared facilities.
+      distinguish_from: Outsourced hosting does not transfer the government's responsibility for its data and configuration.
+      examples:
+        - Hosted website
+        - Software service
+      limitations: One provider outage can affect several services thought to be independent.
+    sources:
+      - fedramp
+    related:
+      - SUBJECT_TO regulation:fedramp-authorization-act
+      - MITIGATED_BY control:cloud-governance
+      - RELATED_TO archetype:data-processing-room
+    last_verified: null
+  - slug: building-automation
+    name: Building automation
+    kind: tech
+    category: Technology classes
+    summary: Connected controls that monitor or adjust heating, cooling, lighting and other building functions.
+    topics:
+      - building-technology
+      - energy
+    details:
+      definition: Connected controls that monitor or adjust heating, cooling, lighting and other building functions.
+      distinguish_from: It is operational technology, distinct from office software even when both share cabling.
+      examples:
+        - HVAC control system
+        - Lighting schedule controller
+      limitations: Remote convenience adds dependency, so trained manual operation still matters.
+    sources:
+      - nist-800-82
+    related:
+      - SUBJECT_TO regulation:nist-sp-800-82
+      - MITIGATED_BY control:building-network-separation
+      - SUPPORTS archetype:government-office-building
+    last_verified: null
+  - slug: access-control-system
+    name: Access control system
+    kind: tech
+    category: Technology classes
+    summary: Technology that grants or records entry to controlled spaces using credentials and rules.
+    topics:
+      - physical-safety
+      - building-technology
+    details:
+      definition: Technology that grants or records entry to controlled spaces using credentials and rules.
+      distinguish_from: Physical entry permission is different from a login to an information system.
+      examples:
+        - Employee badge system
+        - Visitor credential desk
+      limitations: Entry logs show credential use, not certain proof of a person's activities.
+    sources:
+      - isc
+    related:
+      - MITIGATED_BY control:visitor-management
+      - MITIGATED_BY control:identity-lifecycle
+      - SUPPORTS archetype:government-office-building
+    last_verified: null
+  - slug: collaboration-suite
+    name: Collaboration suite
+    kind: tech
+    category: Technology classes
+    summary: A group of tools for email, messages, meetings, calendars and shared documents.
+    topics:
+      - cloud
+      - records
+    details:
+      definition: A group of tools for email, messages, meetings, calendars and shared documents.
+      distinguish_from: A chat or shared file may still be a public record even though the tool feels informal.
+      examples:
+        - Shared document workspace
+        - Video meeting platform
+      limitations: Default sharing and retention settings may not fit public-sector duties.
+    sources:
+      - applied-insight-editorial
+    related:
+      - MITIGATED_BY control:secure-configuration
+      - MITIGATED_BY control:records-retention-scheduling
+      - SUPPORTS service:public-meeting-notice
+    last_verified: null
+  - slug: ai-assistant
+    name: AI assistant
+    kind: tech
+    category: Technology classes
+    summary: Software that generates or summarizes responses from prompts, sometimes using approved agency information.
+    topics:
+      - responsible-ai
+      - digital-services
+    details:
+      definition: Software that generates or summarizes responses from prompts, sometimes using approved agency
+        information.
+      distinguish_from: A search tool points to sources; an assistant can produce wording and mistakes not found
+        in them.
+      examples:
+        - Draft summary helper
+        - Website question assistant
+      limitations: Fluent output is not proof. Consequential decisions need accountable review and an appeal route.
+    sources:
+      - nist-ai-rmf
+    related:
+      - SUBJECT_TO regulation:nist-ai-rmf
+      - MITIGATED_BY control:responsible-ai-governance
+      - SUPPORTS workforce:records-analyst
+    last_verified: null
+  - slug: public-records-program
+    name: Public records program
+    kind: program
+    category: Programs
+    summary: The ongoing policies, staff and systems used to organize records and answer lawful access requests.
+    topics:
+      - records
+      - institutions
+    details:
+      definition: The ongoing policies, staff and systems used to organize records and answer lawful access requests.
+      distinguish_from: One request is a transaction; the program covers training, schedules, logs and improvement.
+      examples:
+        - City clerk records unit
+        - Federal agency FOIA office
+      limitations: Records management and disclosure may sit under different leaders and laws.
+    sources:
+      - nara-records
+      - foia-gov
+    related:
+      - ADMINISTERS service:public-records-request
+      - SUBJECT_TO regulation:foia
+      - SUBJECT_TO regulation:state-public-records-laws
+      - MITIGATED_BY control:records-retention-scheduling
+    last_verified: null
+  - slug: benefits-program
+    name: Benefits program
+    kind: program
+    category: Programs
+    summary: An authorized effort that provides money, food, care or another defined benefit to eligible people.
+    topics:
+      - service-performance
+      - finance
+    details:
+      definition: An authorized effort that provides money, food, care or another defined benefit to eligible people.
+      distinguish_from: The program is broader than the intake office, payment card or building used to deliver
+        it.
+      examples:
+        - State-administered food assistance
+        - Local emergency aid
+      limitations: Funding, eligibility and appeal rules must be checked for the exact program.
+    sources:
+      - applied-insight-editorial
+    related:
+      - USES_CHANNEL channel:online-portal
+      - RELATED_TO service:benefits-intake
+      - MEASURED_BY source:usaspending
+    last_verified: null
+  - slug: school-support-program
+    name: School support program
+    kind: program
+    category: Programs
+    summary: An organized set of resources that helps students learn, attend and participate.
+    topics:
+      - education
+      - grants
+    details:
+      definition: An organized set of resources that helps students learn, attend and participate.
+      distinguish_from: It is not a single service or a synonym for special education.
+      examples:
+        - Counseling and tutoring initiative
+        - Coordinated health and meals effort
+      limitations: Multiple funds can support one student, so adding participation across activities can duplicate
+        people.
+    sources:
+      - nces-ccd
+    related:
+      - DELIVERS service:student-support-services
+      - DELIVERS service:school-meals
+      - SUBJECT_TO regulation:uniform-guidance-2cfr200
+      - OCCUPIES_TYPE archetype:elementary-secondary-school
+      - RELATED_TO award:subaward
+    last_verified: null
+  - slug: grant-program
+    name: Grant program
+    kind: program
+    category: Programs
+    summary: An authorized funding effort with goals, eligibility rules and a process for multiple awards.
+    topics:
+      - grants
+      - finance
+    details:
+      definition: An authorized funding effort with goals, eligibility rules and a process for multiple awards.
+      distinguish_from: The program sets the framework; a grant is one award made within it.
+      examples:
+        - State library grant program
+        - Federal formula grant
+      limitations: Authorized, appropriated, obligated and paid amounts may all differ.
+    sources:
+      - grants-gov
+      - ecfr-2cfr200
+    related:
+      - USES_CHANNEL channel:online-portal
+      - FUNDS award:grant
+      - FUNDS program:school-support-program
+      - RELATED_TO service:grant-application-administration
+      - RELATED_TO account:outlay
+    last_verified: null
+  - slug: preservation-program
+    name: Preservation program
+    kind: program
+    category: Programs
+    summary: A continuing effort to protect significant records, collections, structures or places.
+    topics:
+      - heritage
+      - records
+    details:
+      definition: A continuing effort to protect significant records, collections, structures or places.
+      distinguish_from: Repair keeps an asset usable; preservation also protects historical character and evidence.
+      examples:
+        - State historic preservation program
+        - Archives conservation effort
+      limitations: Money must be prioritized, and stabilization may delay loss without restoring full access.
+    sources:
+      - nara-records
+      - nps-antiquities
+    related:
+      - SUPPORTS archetype:historic-monument-site
+      - SUPPORTS archetype:archives-repository
+      - SUBJECT_TO regulation:nhpa
+    last_verified: null
+  - slug: shared-services-program
+    name: Shared services program
+    kind: program
+    category: Programs
+    summary: An arrangement in which one provider performs common functions for several public organizations.
+    topics:
+      - institutions
+      - operations
+    details:
+      definition: An arrangement in which one provider performs common functions for several public organizations.
+      distinguish_from: Sharing a building is colocation and does not by itself combine services.
+      examples:
+        - Regional payroll office
+        - Cooperative technology help desk
+      limitations: Cost savings depend on standard processes, clear service terms and a workable exit plan.
+    sources:
+      - applied-insight-editorial
+    related:
+      - SUPPORTS service:payment-processing-refunds
+      - MITIGATED_BY control:governance-roles
+      - SUPPORTS archetype:call-center
+    last_verified: null

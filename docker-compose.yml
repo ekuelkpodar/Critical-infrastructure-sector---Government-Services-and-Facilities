@@ -1,0 +1,46 @@
+# Local stack: PostgreSQL + API + web. NOT a production deployment (no TLS, default development credentials).
+#   docker compose up --build        then open http://localhost:3000
+# Status: written but not exercised in the authoring environment (no Docker daemon available) - see IMPLEMENTATION_PLAN.md.
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: atlas
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-atlas-local-dev}
+      POSTGRES_DB: atlas
+    volumes: ["atlas-db:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U atlas -d atlas"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  api:
+    build: { context: ., dockerfile: infrastructure/docker/api.Dockerfile }
+    environment:
+      ATLAS_DATABASE_URL: postgresql://atlas:${POSTGRES_PASSWORD:-atlas-local-dev}@db:5432/atlas
+      ATLAS_CORS_ORIGINS: http://localhost:3000
+      ATLAS_SESSION_SECRET: ${ATLAS_SESSION_SECRET:-dev-only-change-me}
+      ATLAS_BOOTSTRAP_ADMIN_EMAIL: ${ATLAS_BOOTSTRAP_ADMIN_EMAIL:-}
+      ATLAS_ANTHROPIC_API_KEY: ${ATLAS_ANTHROPIC_API_KEY:-}
+      ATLAS_CENSUS_API_KEY: ${ATLAS_CENSUS_API_KEY:-}
+    depends_on: { db: { condition: service_healthy } }
+    # Migrate, load the committed seeds and snapshots (idempotent), then serve.
+    command: sh -c "atlas migrate && atlas seed --quiet && atlas serve --host 0.0.0.0 --port 8000"
+    ports: ["8000:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+
+  web:
+    build: { context: ., dockerfile: infrastructure/docker/web.Dockerfile }
+    environment:
+      ATLAS_API_URL: http://api:8000
+      ATLAS_PUBLIC_URL: http://localhost:3000
+    depends_on: { api: { condition: service_healthy } }
+    ports: ["3000:3000"]
+
+volumes:
+  atlas-db:

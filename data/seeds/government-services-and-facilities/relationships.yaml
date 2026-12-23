@@ -1,0 +1,166 @@
+relationships:
+- sector: chemical
+  strength: direct
+  direction: to_government
+  exchanged: Water-treatment, cleaning and laboratory chemicals
+  description: Public buildings and water utilities use treatment and cleaning products. Governments also regulate and inspect.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Keep approved substitute products and more than one supplier.
+  uncertainty: Volumes used by governments are not measured here.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
+- sector: commercial-facilities
+  strength: conditional
+  direction: mutual
+  exchanged: Shared venues and leased space
+  description: Governments lease offices and sometimes use private venues for meetings, temporary services or emergency shelters.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Agree on use terms before an event.
+  uncertainty: Depends on local agreements.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
+- sector: communications
+  strength: direct
+  direction: to_government
+  exchanged: Voice, data and broadcast service
+  description: Call centers, websites and public notices need carriers.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Publish notices in more than one channel and rehearse a telephone fallback.
+  uncertainty: Sector-level statement; no carrier or route is described.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
+- sector: critical-manufacturing
+  strength: indirect
+  direction: to_government
+  exchanged: Building equipment, vehicles and parts
+  description: Maintenance depends on parts for lifts, heating and vehicles.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Plan long-lead parts in the capital plan.
+  uncertainty: Lead times vary and are not measured here.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
+- sector: dams
+  strength: conditional
+  direction: mutual
+  exchanged: Water control and public ownership
+  description: Many dams are owned or regulated by governments; some provide water or power to public facilities.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Share public warning procedures.
+  uncertainty: Applies only where a dam serves the area.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
+- sector: defense-industrial-base
+  strength: conditional
+  direction: from_government
+  exchanged: Procurement and contracting
+  description: Defense contractors work under government contracts and rules.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Keep acquisition records and approvals available during an interruption.
+  uncertainty: Defense programs are outside the scope of this Atlas.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
+- sector: emergency-services
+  strength: direct
+  direction: mutual
+  exchanged: Public alerts, facilities and coordination
+  description: Governments operate most emergency services and rely on them for building safety.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Exercise accessible communication together.
+  uncertainty: Response capacity is not assessed here.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
+- sector: energy
+  strength: direct
+  direction: to_government
+  exchanged: Electricity and fuel
+  description: Offices, schools and data processing need power for lighting, heating and equipment.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Prioritize a few essential services and test the fallback.
+  uncertainty: No feeder, site or load data is used.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
+- sector: financial-services
+  strength: direct
+  direction: mutual
+  exchanged: Payments, collections and borrowing
+  description: Taxes, fees, payroll, grants and benefits move through banks.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Keep a documented manual payment procedure with approval separation.
+  uncertainty: Payment networks are not described.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
+- sector: food-and-agriculture
+  strength: conditional
+  direction: to_government
+  exchanged: Food for schools and public programs
+  description: School meals and food assistance depend on suppliers.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Keep a simplified menu and shelf-stable options that meet dietary needs.
+  uncertainty: Applies to services that provide meals.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
+- sector: healthcare-and-public-health
+  strength: direct
+  direction: mutual
+  exchanged: Public health programs and public hospitals
+  description: Governments run public health departments and some hospitals; health rules can change how facilities open.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Plan remote and home delivery of essential services.
+  uncertainty: Clinical care is outside the scope of this Atlas.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
+- sector: information-technology
+  strength: direct
+  direction: to_government
+  exchanged: Software, cloud and support
+  description: Case systems, websites and identity services depend on vendors.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Keep an exportable copy of essential records and an alternate process.
+  uncertainty: No vendor or product is assessed.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
+- sector: nuclear
+  strength: insufficient_evidence
+  direction: mutual
+  exchanged: Regulation and emergency planning
+  description: Governments license facilities and plan with nearby communities. The Atlas found no public evidence of a general service dependency.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Use published emergency planning information.
+  uncertainty: No dependency is claimed.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
+- sector: transportation-systems
+  strength: direct
+  direction: mutual
+  exchanged: Access to services and movement of staff
+  description: Residents and staff need roads and transit to reach in-person services; governments operate much of the system.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Offer mobile, telephone and mail options.
+  uncertainty: Travel demand is not modelled here.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
+- sector: water-and-wastewater
+  strength: direct
+  direction: mutual
+  exchanged: Water and sanitation
+  description: Buildings generally cannot stay open without water and sanitation, and many utilities are publicly owned.
+  scope: General relationship between sectors in the United States. Not a statement about a named place.
+  continuity_practice: Set closing and reopening criteria in advance.
+  uncertainty: Local rules decide when a building may open.
+  sources:
+  - cisa-sectors
+  - applied-insight-editorial
