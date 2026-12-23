@@ -834,8 +834,8 @@ items:
         voters is 1,200 divided by 2,000, or 60%. Adding the contest totals to claim that 3,150 people voted would
         be wrong.'
       guided_activity: Open the Elections topic page and list each measure it names. Beside each, write whether
-        it counts people, list entries, ballots or votes. Then open the glossary entries for ballots and for registered
-        voters and rewrite one careless headline, such as "3,150 voted," so that its unit is clear. Use only fictional
+        it counts people, list entries, ballots or votes. Then open the glossary entries for ballot and
+        vote and for registered voter and rewrite one careless headline, such as "3,150 voted," so that its unit is clear. Use only fictional
         or published aggregate numbers.
       further_reading:
         - 'Election Administration and Voting Survey, U.S. Election Assistance Commission: survey reports, data
@@ -1786,7 +1786,7 @@ items:
         gives $140 million, but $20 million was counted twice. The combined direct spending is $120 million. A headline
         that uses $140 million overstates the total even though each separate report is accurate.'
       guided_activity: Open the Follow a Dollar page and find the note about transfers and subawards. Then open
-        the glossary entries for fund and consolidation. Write a five-item checklist for a fiscal chart covering
+        the glossary entries for intergovernmental transfer and outlay. Write a five-item checklist for a fiscal chart covering
         reporting entity, period, basis, transfers and unit. Apply it to any chart in the app and record which items
         its source drawer answers.
       further_reading:
@@ -2250,7 +2250,8 @@ items:
         1,205. A clear note lists both changes: plus 40 for late reports, which is a revision, and minus 15 for
         duplicates, which is a correction. A reader can reconcile 1,180 + 40 - 15 = 1,205 and knows why each change
         occurred.'
-      guided_activity: Open Follow a Request and step to the correction branch. Compare the resident and administrator
+      guided_activity: Open Follow a Request, tick the box that adds a
+        correction, and step to the last events. Compare the resident and administrator
         views before and after the correction. Write down which earlier events remain visible, what the correction
         refers to and which current value changes. Then draft a one-sentence change note that a resident could understand.
       further_reading:
@@ -3333,8 +3334,8 @@ items:
         was a limit on capacity, not a prediction. Reporting 110 served, 90 waiting and the reasons for refusal
         shows where the plan needs work.'
       guided_activity: Run the accessible channel continuity exercise in the Simulation Lab. Start with 200 delayed
-        digital requests, 80 phone places and 70 in-person places, and confirm that 50 remain. Then turn on the
-        consent and accessibility limits. Record how many remain and write a two-sentence public notice that offers
+        digital requests, 80 phone places and 70 in-person places, and confirm that 50 remain. Then lower the
+        share who agree to another channel and the share for whom it is accessible. Record how many remain and write a two-sentence public notice that offers
         more than one way to get help.
       further_reading:
         - 'ADA.gov, U.S. Department of Justice: information on state and local government duties and effective communication.'
@@ -3650,9 +3651,10 @@ items:
         a day earlier but serves fewer people in total. Neither plan is best on every measure, so planners must
         state what they value.'
       guided_activity: Open the Simulation Lab and choose the synthetic service network. Run the baseline with 100
-        units demanded per day and 80, 90 and 100 served, and confirm 90% fulfillment. Add one generic backup, then
-        give it a shared cause with the main node. Compare the two recovery curves and write a sentence on why a
-        backup must be independent to help.
+        units demanded per day and 80, 90 and 100 served, and confirm 90% fulfillment. Then set random
+        variation to 0.3 in both plans and raise interchangeable providers from 1 to 2 in the changed plan. Compare
+        the two results. The model assumes the providers fail independently. Write a sentence on what would happen if
+        one cause could stop both.
       further_reading:
         - 'Critical Infrastructure Sectors, CISA: how sectors are defined and why they depend on one another.'
         - 'Government Services and Facilities Sector, CISA: the sector''s broad scope.'

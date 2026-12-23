@@ -14,5 +14,10 @@ $RUN atlas seed --quiet
 [ "${1:-}" = "--skip-install" ] && [ -d apps/web/.next ] || pnpm build
 $RUN atlas serve --port "$API_PORT" & API_PID=$!
 trap 'kill "$API_PID" 2>/dev/null || true' EXIT
+for _ in $(seq 1 60); do
+  node -e "fetch('$ATLAS_API_URL/api/health').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))" && break
+  kill -0 "$API_PID" 2>/dev/null || { echo "The API stopped. Is port $API_PORT already in use?"; exit 1; }
+  sleep 1
+done
 echo "Open $ATLAS_PUBLIC_URL"
 cd apps/web && node node_modules/next/dist/bin/next start -p "$WEB_PORT"
