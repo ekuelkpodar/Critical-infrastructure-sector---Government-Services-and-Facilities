@@ -27,7 +27,7 @@ export function Badge({ children, tone = "neutral", className, title }: { childr
 }
 
 export function SyntheticBadge({ label = "Synthetic data" }: { label?: string }) {
-  return <Badge tone="synthetic" title="Fictional, illustrative data. Not a statement about any real facility or organisation."><FlaskConical size={12} aria-hidden />{label}</Badge>;
+  return <Badge tone="synthetic" title="Fictional, illustrative data. Not a statement about any real place or organization."><FlaskConical size={12} aria-hidden />{label}</Badge>;
 }
 
 export function ClassificationBadge({ value }: { value: Classification | string }) {

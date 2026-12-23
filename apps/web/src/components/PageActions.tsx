@@ -3,11 +3,12 @@ import { useEffect, useState } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
 import { Bookmark, BookmarkCheck, Check, Link2, Printer, Quote } from "lucide-react";
 import { buttonClass } from "@atlas/ui";
+import { localPath } from "@/lib/nav";
 import { BOOKMARKS_KEY, type Bookmark as B, useLocal } from "@/lib/client";
 
 /** Bookmark (stored in this browser), copy a reproducible link, copy a citation, print / save as PDF. */
 export function PageActions({ title, path }: { title: string; path?: string }) {
-  const pathname = usePathname();
+  const pathname = localPath(usePathname());
   const params = useSearchParams();
   const current = path ?? (params.toString() ? `${pathname}?${params}` : pathname);
   const [bookmarks, setBookmarks] = useLocal<B[]>(BOOKMARKS_KEY, []);
@@ -16,7 +17,7 @@ export function PageActions({ title, path }: { title: string; path?: string }) {
   const saved = bookmarks.some((b) => b.path === current);
   const copy = async (what: string, text: string) => { try { await navigator.clipboard.writeText(text); setDone(what); } catch { setDone("failed"); } };
   const url = () => `${window.location.origin}${current}`;
-  const cite = () => `Applied Insight. “${title}.” Chemical Intelligence Atlas. ${url()} (accessed ${new Date().toISOString().slice(0, 10)}). Underlying sources are listed on the page.`;
+  const cite = () => `Applied Insight. “${title}.” Government Services and Facilities Intelligence Atlas. ${url()} (accessed ${new Date().toISOString().slice(0, 10)}). Underlying sources are listed on the page.`;
   const cls = buttonClass("secondary", "sm");
   return (
     <div className="no-print flex flex-wrap items-center gap-1.5">

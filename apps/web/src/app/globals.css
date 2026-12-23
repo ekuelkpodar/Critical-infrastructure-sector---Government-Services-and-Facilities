@@ -2,22 +2,22 @@
 @source "../../../../packages/ui/src";
 @source "../../../../packages/visualizations/src";
 
-/* Design tokens. Colour carries meaning: teal = positive, amber = caution, red = genuine warning. */
+/* Design tokens. Restrained civic palette: pine for actions, brass in the navigation only. Status colours always come with an icon or words. */
 :root {
   color-scheme: light;
-  --bg: #f4f6f9;
+  --bg: #f5f6f3;
   --surface: #ffffff;
-  --surface-2: #edf1f6;
-  --fg: #0f1b2d;
-  --muted: #4d5b73;
-  --line: #d6dde8;
-  --accent: #1757ac;
-  --accent-soft: #e3eefc;
+  --surface-2: #ecefe9;
+  --fg: #16211e;
+  --muted: #51605a;
+  --line: #d5dbd3;
+  --accent: #1d6354;
+  --accent-soft: #e0eee8;
   --accent-fg: #ffffff;
-  --nav: #0b1a30;
-  --nav-2: #13294a;
-  --nav-fg: #d6dfec;
-  --nav-muted: #93a3bd;
+  --nav: #10241f;
+  --nav-2: #1d3a32;
+  --nav-fg: #dbe5df;
+  --nav-muted: #9bb0a7;
   --positive: #04705a;
   --positive-soft: #dff5ee;
   --caution: #8a4b00;
@@ -26,28 +26,28 @@
   --danger-soft: #fde7e4;
   --synthetic: #5b3fc4;
   --synthetic-soft: #ece8fb;
-  /* chart roles (validated reference palette; see docs/DESIGN_SYSTEM.md) */
+  /* chart roles: checked for colour-vision separation on both surfaces; every chart also has a table */
   --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
   --series-5: #ee7fac; --series-6: #008a17; --series-7: #6a4ce2; --series-8: #ec4647;
   --seq-1: #cce3fd; --seq-2: #9dc8f7; --seq-3: #6aabf1; --seq-4: #338ced; --seq-5: #2370cd; --seq-6: #1757ac; --seq-7: #0e3d7e;
   --div-neg: #dc3c3d; --div-mid: #e9edf2; --div-pos: #257de0;
-  --missing: #c9d1dc;
+  --missing: #c8cec6;
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0a111e;
-  --surface: #111a2b;
-  --surface-2: #18243a;
-  --fg: #e7edf6;
-  --muted: #9dabc2;
-  --line: #27354f;
-  --accent: #84b9f3;
-  --accent-soft: #17305a;
-  --accent-fg: #06101f;
-  --nav: #070d18;
-  --nav-2: #101c31;
-  --nav-fg: #d6dfec;
-  --nav-muted: #8c9bb5;
+  --bg: #0d1412;
+  --surface: #141d1b;
+  --surface-2: #1d2926;
+  --fg: #e8eeea;
+  --muted: #a3b3ac;
+  --line: #2d3c37;
+  --accent: #84cdb8;
+  --accent-soft: #1b3d34;
+  --accent-fg: #08140f;
+  --nav: #0a120f;
+  --nav-2: #182a24;
+  --nav-fg: #dbe5df;
+  --nav-muted: #93a69d;
   --positive: #4fd1b0;
   --positive-soft: #0d3a31;
   --caution: #f5c063;
@@ -60,7 +60,7 @@
   --series-5: #e24d8b; --series-6: #0aac23; --series-7: #9887ef; --series-8: #eb6263;
   --seq-1: #12305c; --seq-2: #1757ac; --seq-3: #2370cd; --seq-4: #338ced; --seq-5: #6aabf1; --seq-6: #9dc8f7; --seq-7: #cce3fd;
   --div-neg: #eb6263; --div-mid: #2a3650; --div-pos: #338ced;
-  --missing: #05080f;
+  --missing: #3a4642;
 }
 
 @theme inline {
@@ -109,3 +109,8 @@ li > a.link, dd > a.link { display: inline-block; min-height: 24px; padding-bloc
   .print-break { break-before: page; }
 }
 .maplibregl-ctrl-attrib { font-size: 10px; }
+html, body { overflow-x: clip; }
+dialog.drawer { margin: 0 0 0 auto; height: 100dvh; max-height: 100dvh; width: min(460px, 100vw); max-width: 100vw; border: 0; border-left: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 0; }
+dialog.drawer::backdrop { background: rgb(0 0 0 / 0.45); }
+:target { scroll-margin-top: 5rem; }
+article:target, li:target { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }

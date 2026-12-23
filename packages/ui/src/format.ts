@@ -13,19 +13,21 @@ export function formatCompact(v: number): string {
 }
 
 /** Format a value with its unit. Missing values are rendered as an em dash - never as 0. */
-export function formatValue(v: number | null | undefined, unit?: string, opts: { compact?: boolean } = {}): string {
+export function formatValue(v: number | null | undefined, unit?: string, opts: { compact?: boolean; signed?: boolean } = {}): string {
   if (v === null || v === undefined) return "—";
   const compact = opts.compact ?? true;
   switch (unit) {
     case "USD": return `$${compact ? formatCompact(v) : nf0.format(v)}`;
-    case "percent": return `${v > 0 ? "+" : ""}${nf1.format(v)}%`;
+    case "percent": return `${opts.signed && v > 0 ? "+" : ""}${nf1.format(v)}%`;
     case "index": return nf1.format(v);
-    default: return compact && Math.abs(v) >= 1e6 ? formatCompact(v) : nf0.format(v);
+    case "USD per square foot": return `$${v.toFixed(2)}`;
+    default: if (!Number.isInteger(v) && Math.abs(v) < 1000) return nf1.format(v); return compact && Math.abs(v) >= 1e6 ? formatCompact(v) : nf0.format(v);
   }
 }
 
 export function unitLabel(unit?: string): string {
   if (!unit || unit === "USD" || unit === "percent") return "";
+  if (unit === "USD per square foot") return "per square foot";
   if (unit === "index") return "index";
   return unit;
 }
@@ -47,6 +49,9 @@ export function suppressionLabel(s: SuppressionStatus | string): string {
     case "suppressed_by_source": return "Withheld by the source";
     case "suppressed_by_platform": return "Suppressed by the Atlas (small cell)";
     case "not_available": return "Not available";
+    case "not_reported": return "Not reported";
+    case "not_applicable": return "Does not apply";
+    case "unreliable": return "Published as unreliable";
     default: return "";
   }
 }

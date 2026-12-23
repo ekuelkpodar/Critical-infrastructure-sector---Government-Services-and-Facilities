@@ -22,14 +22,14 @@ export function Assistant() {
     const text = question.trim();
     if (text.length < 3 || busy) return;
     setBusy(true); setError(null);
-    try { const a = await apiSend<Answer>("POST", "/assistant/ask", { question: text, mode }); setTurns((t) => [...t, a]); setQ(""); setTimeout(() => endRef.current?.scrollIntoView({ block: "nearest", behavior: "smooth" }), 50); }
+    try { const a = await apiSend<Answer>("POST", "/assistant/ask", { question: text, mode }); setTurns((t) => [...t, a]); setQ(""); setTimeout(() => endRef.current?.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }), 50); }
     catch (e: any) { setError(e.message); } finally { setBusy(false); }
   }
 
   return (
     <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_320px]">
       <div className="min-w-0 space-y-4">
-        {status.data && <Callout title={status.data.generative ? "AI-written answers, grounded in Atlas content" : "Retrieval mode (no AI model configured)"}>{status.data.description} {status.data.generative ? "Check the cited passages before relying on an answer." : "The platform is fully usable this way; an administrator can enable written answers by configuring an API key."}</Callout>}
+        {status.data && <Callout title={status.data.generative ? "Written answers from Atlas passages" : "Search-based answers, no AI model"}>{status.data.description}</Callout>}
         {status.error && <ErrorState message={status.error} onRetry={status.reload} />}
         {turns.length === 0 && !busy && status.data && (
           <Card>
@@ -43,7 +43,7 @@ export function Assistant() {
               <p className="ml-auto w-fit max-w-[85%] rounded-xl rounded-br-sm bg-accent px-4 py-2 text-sm text-accent-fg">{t.question}</p>
               <Card className={cx(t.declined && "!border-caution")}>
                 <div className="mb-2 flex flex-wrap items-center gap-1.5">
-                  {t.declined ? <Badge tone="caution">Outside what the assistant can help with</Badge> : <><Badge tone={t.generated ? "accent" : "neutral"}>{t.generated ? "AI-written from Atlas passages" : "Retrieved Atlas passages"}</Badge><Badge tone={t.confidence === "well covered" ? "positive" : "caution"}>Coverage: {t.confidence}</Badge></>}
+                  {t.declined ? <Badge tone="caution">Outside what the assistant can help with</Badge> : <><Badge tone={t.generated ? "accent" : "neutral"}>{t.generated ? "AI-written from Atlas passages" : "From Atlas records"}</Badge><Badge tone={t.confidence === "well covered" ? "positive" : "caution"}>Coverage: {t.confidence}</Badge></>}
                 </div>
                 <div className="max-w-[75ch] space-y-2 text-[0.95rem] leading-relaxed">{t.answer.split(/\n{2,}/).map((p, k) => <p key={k}>{p}</p>)}</div>
                 {t.passages.length > 0 && (
@@ -65,7 +65,7 @@ export function Assistant() {
         </div>
         <form className="no-print sticky bottom-3 flex items-end gap-2 rounded-xl border border-line bg-surface p-2 shadow-lg" onSubmit={(e) => { e.preventDefault(); ask(q); }}>
           <label className="flex-1"><span className="sr-only">Your question</span>
-            <textarea rows={2} maxLength={600} value={q} onChange={(e) => setQ(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(q); } }} placeholder="Ask about the chemical sector, its industries, safety, security or regulations…" className="w-full resize-none bg-transparent px-2 py-1 text-sm outline-none placeholder:text-muted" /></label>
+            <textarea rows={2} maxLength={600} value={q} onChange={(e) => setQ(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(q); } }} placeholder="Ask about services, records, budgets, rules or continuity. Do not enter personal details." className="w-full resize-none bg-transparent px-2 py-1 text-sm outline-none placeholder:text-muted" /></label>
           <Button type="submit" variant="primary" disabled={busy || q.trim().length < 3} aria-label="Ask"><Send size={15} aria-hidden />Ask</Button>
         </form>
       </div>
@@ -80,11 +80,11 @@ export function Assistant() {
         <Card>
           <h2 className="text-base font-semibold">What it will not do</h2>
           <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-muted">
-            <li>Give instructions for making or combining hazardous substances, or for attacking or sabotaging systems or facilities</li>
-            <li>Locate, profile or assess real facilities or organisations</li>
-            <li>Use private assessments or unpublished records</li>
-            <li>Give legal, safety or compliance advice</li>
-            <li>Invent citations: if the Atlas does not cover a topic, it says so</li>
+            <li>Decide eligibility, enforcement, election, purchasing or legal questions</li>
+            <li>Submit a form, change a record or control a system</li>
+            <li>Look up a person, a voter record or a private assessment</li>
+            <li>Assess the security of a real building, system or organization</li>
+            <li>Guess when the Atlas has no evidence</li>
           </ul>
         </Card>
         {turns.length > 0 && <Button onClick={() => setTurns([])}>Clear conversation</Button>}

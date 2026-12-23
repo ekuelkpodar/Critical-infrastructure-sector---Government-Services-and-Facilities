@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import { NAV, findModule } from "@/lib/nav";
+import { findModule } from "@/lib/nav";
 import { PageActions } from "./PageActions";
 
 export type Crumb = { href?: string; label: string };
@@ -10,11 +10,10 @@ export type Crumb = { href?: string; label: string };
 export function crumbsFor(href: string, leaf?: string): Crumb[] {
   const m = findModule(href);
   const out: Crumb[] = [{ href: "/", label: "Home" }];
-  if (m) { out.push({ href: `/browse/${m.group.key}`, label: m.group.title }); out.push(leaf ? { href: m.module.href, label: m.module.title } : { label: m.module.title }); }
+  if (m) { out.push({ href: `/#${m.group.key}`, label: m.group.title }); out.push(leaf ? { href: m.module.href, label: m.module.title } : { label: m.module.title }); }
   if (leaf) out.push({ label: leaf });
   return out;
 }
-export const groupOf = (key: string) => NAV.find((g) => g.key === key);
 
 export function PageHeader({ title, description, crumbs, badges, children, path, actions = true }: {
   title: string; description?: ReactNode; crumbs: Crumb[]; badges?: ReactNode; children?: ReactNode; path?: string; actions?: boolean;

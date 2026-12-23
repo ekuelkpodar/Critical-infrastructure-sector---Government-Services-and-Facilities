@@ -3,6 +3,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { CheckCircle2, Circle, XCircle } from "lucide-react";
 import { Button, Card, cx } from "@atlas/ui";
+import { useApp } from "@/components/Providers";
 import { apiSend, useLocal } from "@/lib/client";
 import { PROGRESS_KEY, type Progress } from "../CourseGrid";
 
@@ -20,14 +21,17 @@ export function CoursePlayer({ slug, name, modules, quiz }: { slug: string; name
   const [error, setError] = useState<string | null>(null);
   const isQuiz = step === modules.length;
   const lesson = modules[step];
+  const { me } = useApp();
+  const signed = !!me?.authenticated;
+  const save = (p: { lessons: string[]; quiz?: { correct: number; total: number } }) => { if (signed) apiSend("PUT", `/me/progress/${slug}`, { lessons: p.lessons, correct: p.quiz?.correct ?? null, total: p.quiz?.total ?? null }).catch(() => {}); };
   const markRead = (s: string) => setProgress((p) => ({ ...p, [slug]: { ...(p[slug] ?? { lessons: [] }), lessons: Array.from(new Set([...(p[slug]?.lessons ?? []), s])) } }));
-  const go = (n: number) => { if (!isQuiz && lesson) markRead(lesson.slug); setStep(n); document.getElementById("course-top")?.scrollIntoView({ block: "start" }); };
+  const go = (n: number) => { if (!isQuiz && lesson) { markRead(lesson.slug); save({ lessons: Array.from(new Set([...mine.lessons, lesson.slug])), quiz: mine.quiz }); } setStep(n); document.getElementById("course-top")?.scrollIntoView({ block: "start" }); };
 
   async function submit() {
     setBusy(true); setError(null);
     try {
       const r = await apiSend<Check>("POST", `/courses/${slug}/check`, answers);
-      setCheck(r);
+      setCheck(r); save({ lessons: mine.lessons, quiz: r });
       setProgress((p) => ({ ...p, [slug]: { lessons: p[slug]?.lessons ?? [], quiz: { correct: r.correct, total: r.total, passed: r.passed || !!p[slug]?.quiz?.passed, at: new Date().toISOString() } } }));
     } catch (e: any) { setError(e.message); } finally { setBusy(false); }
   }
@@ -53,7 +57,7 @@ export function CoursePlayer({ slug, name, modules, quiz }: { slug: string; name
           {lesson.see_also?.length > 0 && <p className="mt-4 text-sm">Explore in the Atlas: {lesson.see_also.map((h, i) => <span key={h}>{i > 0 && " · "}<Link className="link" href={h}>{h.replace(/^\//, "").replace(/[-/]/g, " ")}</Link></span>)}</p>}
           <div className="no-print mt-5 flex justify-between gap-2">
             <Button disabled={step === 0} onClick={() => go(step - 1)}>Previous</Button>
-            <Button variant="primary" onClick={() => go(step + 1)}>{step < modules.length - 1 ? "Mark as read and continue" : quiz.length ? "Mark as read and take the quiz" : "Mark as read"}</Button>
+            <Button variant="primary" disabled={step === modules.length - 1 && !quiz.length} onClick={() => go(step + 1)}>{step < modules.length - 1 ? "Mark as read and continue" : quiz.length ? "Mark as read and take the quiz" : "Mark as read"}</Button>
           </div>
         </Card>
       )}
@@ -61,7 +65,7 @@ export function CoursePlayer({ slug, name, modules, quiz }: { slug: string; name
       {isQuiz && (
         <Card>
           <h2 className="text-xl font-semibold">Check your understanding</h2>
-          <p className="mt-1 text-sm text-muted">{quiz.length} questions. 70% or more completes the course. You can retry as often as you like; only the result is saved, in this browser.</p>
+          <p className="mt-1 text-sm text-muted">{quiz.length} questions. 70% or more completes the course. You can retry as often as you like; only your result is saved.</p>
           <form className="mt-4 space-y-5" onSubmit={(e) => { e.preventDefault(); submit(); }}>
             {quiz.map((q, n) => {
               const res = check?.results.find((r) => r.id === q.id);
@@ -87,9 +91,9 @@ export function CoursePlayer({ slug, name, modules, quiz }: { slug: string; name
             {error && <p role="alert" className="text-sm text-danger">{error}</p>}
             {!check ? <Button type="submit" variant="primary" disabled={busy || Object.keys(answers).length < quiz.length}>{busy ? "Checking…" : Object.keys(answers).length < quiz.length ? `Answer all ${quiz.length} questions to submit` : "Submit answers"}</Button> : (
               <div role="status" className={cx("rounded-lg p-4", check.passed ? "bg-positive-soft" : "bg-caution-soft")}>
-                <p className="text-lg font-semibold">{check.correct} of {check.total} correct — {check.passed ? "course completed" : "not yet at 70%"}</p>
-                <p className="mt-1 text-sm">{check.passed ? `You have completed “${name}”. This is a record of self-study in your browser, not a certificate or professional qualification.` : "Review the explanations above, reread a lesson if it helps, and try again."}</p>
-                <div className="no-print mt-3 flex flex-wrap gap-2"><Button onClick={() => { setCheck(null); setAnswers({}); }}>Try again</Button><Link href="/academy" className="rounded-md border border-line bg-surface px-3 py-1.5 text-sm font-medium">Back to all courses</Link>{check.passed && <Button onClick={() => window.print()}>Print record</Button>}</div>
+                <p className="text-lg font-semibold">{check.correct} of {check.total} correct. {check.passed ? "Course completed." : "Not yet at 70%."}</p>
+                <p className="mt-1 text-sm">{check.passed ? `You have completed “${name}”. This is a record of self-study, not a certificate or a professional qualification.` : "Review the explanations above, reread a lesson if it helps, and try again."}</p>
+                <div className="no-print mt-3 flex flex-wrap gap-2"><Button onClick={() => { setCheck(null); setAnswers({}); }}>Try again</Button><Link href="/academy" className="rounded-md border border-line bg-surface px-3 py-1.5 text-sm font-medium">Back to all courses</Link>{check.passed && <Button onClick={() => window.print()}>Print summary</Button>}</div>
               </div>
             )}
           </form>

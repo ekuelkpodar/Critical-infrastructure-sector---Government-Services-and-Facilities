@@ -8,10 +8,10 @@ export type ChartTheme = {
 };
 
 const FALLBACK: ChartTheme = {
-  mode: "light", surface: "#ffffff", fg: "#0f1b2d", muted: "#4d5b73", line: "#d6dde8", accent: "#1757ac",
+  mode: "light", surface: "#ffffff", fg: "#16211e", muted: "#51605a", line: "#d5dbd3", accent: "#1d6354",
   series: ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"],
   seq: ["#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"],
-  divNeg: "#dc3c3d", divMid: "#e9edf2", divPos: "#257de0", missing: "#c9d1dc",
+  divNeg: "#dc3c3d", divMid: "#e9edf2", divPos: "#257de0", missing: "#c8cec6",
   positive: "#04705a", caution: "#8a4b00", danger: "#b42318", synthetic: "#5b3fc4",
 };
 
@@ -50,7 +50,8 @@ export function downloadBlob(name: string, blob: Blob) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
+/** Cells that a spreadsheet would run as a formula are prefixed with an apostrophe. */
 export function toCsv(columns: string[], rows: (string | number | null | undefined)[][]): string {
-  const esc = (v: string | number | null | undefined) => { const s = v === null || v === undefined ? "" : String(v); return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+  const esc = (v: string | number | null | undefined) => { let s = v === null || v === undefined ? "" : String(v); if (typeof v === "string" && /^[=+\-@\t\r]/.test(s)) s = `'${s}`; return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
   return [columns, ...rows].map((r) => r.map(esc).join(",")).join("\n");
 }

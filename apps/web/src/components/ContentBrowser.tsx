@@ -3,23 +3,32 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { Search } from "lucide-react";
 import type { ContentListItem } from "@atlas/types";
+import { useUrlState } from "@/lib/urlstate";
 import { Badge, EmptyState, cx, inputClass } from "@atlas/ui";
 
 export type Facet = { key: string; label: string; values?: { value: string; label: string }[] };
 
+const NONE: Record<string, string> = {};
+const CATEGORY: Facet[] = [{ key: "category", label: "Category" }];
+
 /** Searchable, filterable card grid for a content library. Filtering happens in the browser on published records only. */
-export function ContentBrowser({ items, facets = [{ key: "category", label: "Category" }], initial = {}, metaKeys = [], noun = "records", columns = 3 }: {
+export function ContentBrowser({ items, facets = CATEGORY, initial = NONE, metaKeys = [], noun = "records", columns = 3 }: {
   items: ContentListItem[]; facets?: Facet[]; initial?: Record<string, string>; metaKeys?: { key: string; label?: string; tone?: "accent" | "neutral" | "caution" }[]; noun?: string; columns?: 2 | 3;
 }) {
-  const [q, setQ] = useState("");
-  const [sel, setSel] = useState<Record<string, string>>(initial);
+  // The filter text and choices stay in the address, so a view can be shared and survives Back.
+  const defaults = useMemo(() => ({ q: "", ...Object.fromEntries(facets.map((f) => [f.key, initial[f.key] ?? ""])) }), [facets, initial]);
+  const [state, setState] = useUrlState<Record<string, string>>(defaults);
+  const [q, setLocal] = useState(state.q);
+  const setQ = (v: string) => { setLocal(v); setState({ q: v }); };
+  const sel = state;
+  const setSel = (f: (s: Record<string, string>) => Record<string, string>) => setState(f(state));
   const options = useMemo(() => facets.map((f) => ({ ...f, values: f.values ?? Array.from(new Set(items.flatMap((i) => { const v = (i as any)[f.key]; return Array.isArray(v) ? v : v ? [v] : []; }))).map((v) => ({ value: String(v), label: String(v) })) })), [facets, items]);
   const shown = useMemo(() => {
     const ql = q.trim().toLowerCase();
     return items.filter((i) => {
       for (const f of facets) { const want = sel[f.key]; if (!want) continue; const v = (i as any)[f.key]; if (Array.isArray(v) ? !v.includes(want) : String(v ?? "") !== want) return false; }
       if (!ql) return true;
-      return `${i.name} ${i.summary ?? ""} ${i.category ?? ""} ${(i as any).cas ?? ""} ${(i as any).molecular_formula ?? ""} ${((i as any).synonyms ?? []).join(" ")}`.toLowerCase().includes(ql);
+      return `${i.name} ${i.summary ?? ""} ${i.category ?? ""} ${(i.topics ?? []).join(" ")}`.toLowerCase().includes(ql);
     });
   }, [items, q, sel, facets]);
   return (

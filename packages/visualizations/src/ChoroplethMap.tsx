@@ -119,13 +119,13 @@ export function ChoroplethMap({ rows, unit, title, diverging = false, selected, 
         {hover && (
           <div className="pointer-events-none absolute z-10 max-w-56 rounded-md border border-line bg-surface px-2.5 py-1.5 text-xs shadow-md" style={{ left: Math.min(hover.x + 12, (el.current?.clientWidth ?? 300) - 190), top: hover.y + 12 }}>
             <p className="font-semibold">{hover.row.name}</p>
-            <p className="num">{hover.row.value === null ? <span className="text-muted">{hover.row.suppression_status === "suppressed_by_platform" ? "Suppressed (small cell)" : hover.row.suppression_status === "suppressed_by_source" ? "Withheld by the source" : "No data"}</span> : `${fmt(hover.row.value, unit)}${unit !== "USD" && unit !== "percent" ? ` ${unit}` : ""}`}</p>
+            <p className="num">{hover.row.value === null ? <span className="text-muted">{hover.row.suppression_status === "suppressed_by_platform" ? "Suppressed (small cell)" : hover.row.suppression_status === "suppressed_by_source" ? "Withheld by the source" : hover.row.suppression_status === "not_reported" ? "Not reported" : "No data"}</span> : `${fmt(hover.row.value, unit)}${unit !== "USD" && unit !== "percent" ? ` ${unit}` : ""}`}</p>
           </div>
         )}
       </div>
       <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted" aria-label="Map legend">
         {palette.map((c, i) => labels[i] !== undefined && <span key={i} className="inline-flex items-center gap-1.5"><span aria-hidden className="inline-block h-3 w-5 rounded-sm border border-line" style={{ background: c }} />{labels[i]}</span>)}
-        <span className="inline-flex items-center gap-1.5"><span aria-hidden className="inline-block h-3 w-5 rounded-sm border border-line" style={{ background: theme.missing }} />Suppressed or not available</span>
+        <span className="inline-flex items-center gap-1.5"><span aria-hidden className="inline-block h-3 w-5 rounded-sm border border-line" style={{ background: theme.missing }} />No published value</span>
       </div>
     </div>
   );

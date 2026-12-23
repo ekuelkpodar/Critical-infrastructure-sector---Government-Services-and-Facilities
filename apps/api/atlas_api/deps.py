@@ -131,7 +131,11 @@ limiter = SlidingWindow()
 
 
 def client_ip(request: Request) -> str:
-    return request.client.host if request.client else "unknown"
+    """Peer address. X-Forwarded-For is ignored unless the peer is a configured proxy, because a visitor can forge it."""
+    peer = request.client.host if request.client else "unknown"
+    trusted = {x.strip() for x in get_settings().trusted_proxies.split(",") if x.strip()}
+    forwarded = request.headers.get("x-forwarded-for", "")
+    return forwarded.split(",")[-1].strip() if peer in trusted and forwarded else peer
 
 
 def strict_limit(bucket: str, per_minute: int | None = None):

@@ -6,7 +6,7 @@ import { ConfirmButton } from "@/components/ConfirmButton";
 import { type Me, useApp } from "@/components/Providers";
 import { apiSend } from "@/lib/client";
 
-const ROLE: Record<string, string> = { registered_learner: "Registered learner", organization_assessment_user: "Organisation assessment user", research_contributor: "Research contributor", reviewer: "Reviewer", administrator: "Administrator" };
+const ROLE: Record<string, string> = { registered_learner: "Registered learner", organization_assessment_user: "Private assessment user", research_contributor: "Research contributor", reviewer: "Reviewer", administrator: "Administrator" };
 
 export function Account() {
   const { me, setMe, logout } = useApp();
@@ -31,17 +31,17 @@ export function Account() {
       <div className="grid max-w-3xl gap-5">
         <Card>
           <h2 className="text-base font-semibold">Signed in</h2>
-          <div className="mt-3"><DefinitionList items={[["E-mail", me.email], ["Display name", me.display_name || "Not set"], ["Role", <Badge key="r" tone="accent">{ROLE[me.role] ?? me.role}</Badge>]]} /></div>
+          <div className="mt-3"><DefinitionList items={[["Email", me.email], ["Display name", me.display_name || "Not set"], ["Role", <Badge key="r" tone="accent">{ROLE[me.role] ?? me.role}</Badge>]]} /></div>
           <div className="mt-4 flex flex-wrap gap-2">
             <Link href="/assessment" className="rounded-md border border-line bg-surface px-3 py-1.5 text-sm font-medium hover:bg-surface-2">Self-assessment</Link>
             <Link href="/reports" className="rounded-md border border-line bg-surface px-3 py-1.5 text-sm font-medium hover:bg-surface-2">Reports and sharing</Link>
-            {staff && <Link href="/admin" className="rounded-md border border-line bg-surface px-3 py-1.5 text-sm font-medium hover:bg-surface-2">Administration</Link>}
+            {staff && <Link href="/admin/review" className="rounded-md border border-line bg-surface px-3 py-1.5 text-sm font-medium hover:bg-surface-2">Administration</Link>}
             <Button onClick={() => logout()}>Sign out</Button>
           </div>
         </Card>
         <Card>
           <h2 className="text-base font-semibold">Delete account</h2>
-          <p className="mt-1 text-sm text-muted">Permanently deletes your account, saved assessments, published collections and sessions. This cannot be undone.</p>
+          <p className="mt-1 text-sm text-muted">Permanently deletes your account, saved assessments, learning progress, published collections and sessions. This cannot be undone.</p>
           <div className="mt-3"><ConfirmButton variant="secondary" confirmLabel="Permanently delete my account" onConfirm={async () => { try { await apiSend("DELETE", "/me"); setMe({ authenticated: false, role: "public" }); } catch (e: any) { setError(e.message); } }}>Delete my account…</ConfirmButton></div>
           {error && <p role="alert" className="mt-2 text-sm text-danger">{error}</p>}
         </Card>
@@ -55,13 +55,13 @@ export function Account() {
           {(["login", "register"] as const).map((t) => <button key={t} type="button" role="tab" aria-selected={tab === t} onClick={() => { setTab(t); setError(null); }} className={cx("rounded-md px-3 py-1.5 text-sm font-medium", tab === t ? "bg-surface shadow-sm" : "text-muted")}>{t === "login" ? "Sign in" : "Create account"}</button>)}
         </div>
         <form onSubmit={submit} className="space-y-3">
-          <Field label="E-mail" htmlFor="email"><input id="email" className={inputClass} type="email" autoComplete="email" required value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} /></Field>
+          <Field label="Email" htmlFor="email"><input id="email" className={inputClass} type="email" autoComplete="email" required value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} /></Field>
           <Field label="Password" htmlFor="password" hint={tab === "register" ? "At least 10 characters. Stored only as a salted hash." : undefined}><input id="password" className={inputClass} type="password" autoComplete={tab === "login" ? "current-password" : "new-password"} required minLength={tab === "register" ? 10 : 1} maxLength={200} value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} /></Field>
           {tab === "register" && (
             <>
               <Field label="Display name (optional)" htmlFor="dn"><input id="dn" className={inputClass} maxLength={80} autoComplete="nickname" value={form.display_name} onChange={(e) => setForm({ ...form, display_name: e.target.value })} /></Field>
               <fieldset><legend className="mb-1 text-sm font-medium">I want to</legend>
-                {[["registered_learner", "Learn and share", "Publish collections of public pages."], ["organization_assessment_user", "Assess my organisation", "Also save private self-assessments."]].map(([v, l, h]) => (
+                {[["registered_learner", "Learn and share", "Save progress and publish collections of public pages."], ["organization_assessment_user", "Save private assessments", "Everything above, plus private self-assessments."]].map(([v, l, h]) => (
                   <label key={v} className={cx("mb-1.5 flex cursor-pointer items-start gap-2.5 rounded-md border px-3 py-2 text-sm", form.purpose === v ? "border-accent bg-accent-soft" : "border-line")}><input type="radio" className="mt-1" name="purpose" checked={form.purpose === v} onChange={() => setForm({ ...form, purpose: v })} /><span><span className="font-medium">{l}</span><span className="block text-xs text-muted">{h}</span></span></label>
                 ))}
               </fieldset>
@@ -72,15 +72,16 @@ export function Account() {
         </form>
       </Card>
       <div className="space-y-4">
-        <Callout title="You may not need an account">Reading, searching, courses, simulations, the assistant and a guest self-assessment all work without signing in.</Callout>
+        <Callout title="You may not need an account">Reading, search, courses, labs, the assistant and a guest self-assessment all work without signing in. This is not a government account.</Callout>
         <Card>
           <h2 className="text-base font-semibold">What an account stores</h2>
           <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-muted">
-            <li>Your e-mail, optional display name and a salted password hash</li>
-            <li>Assessments you choose to save — private to you, never shared, ranked or searchable</li>
-            <li>Collections you publish — public by design</li>
+            <li>Your email address, optional display name and a salted password hash</li>
+            <li>Assessments you choose to save: visible only to you, never ranked or searched</li>
+            <li>Learning progress, visible only to you</li>
+            <li>Collections you publish, which anyone with the link can read</li>
           </ul>
-          <p className="mt-2 text-sm"><Link className="link" href="/data#privacy">Privacy details</Link></p>
+          <p className="mt-2 text-sm"><Link className="link" href="/methodology#privacy">Privacy details</Link></p>
         </Card>
       </div>
     </div>

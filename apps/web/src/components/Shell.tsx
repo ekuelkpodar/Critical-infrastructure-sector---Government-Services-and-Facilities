@@ -4,13 +4,14 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Bookmark, ChevronDown, Menu, Moon, PanelLeftClose, PanelLeftOpen, Search, Sun, UserRound, X } from "lucide-react";
 import { cx } from "@atlas/ui";
-import { EXTRA_LINKS, NAV, findModule } from "@/lib/nav";
+import { NAV, SECTOR_BASE, findModule, localPath } from "@/lib/nav";
 import { CommandPalette } from "./CommandPalette";
-import { Icon } from "./Icon";
+import { Icon, Mark } from "./Icon";
 import { useApp } from "./Providers";
 
-export function Shell({ children }: { children: ReactNode }) {
-  const pathname = usePathname();
+export function Shell({ children, preview, origin = "" }: { children: ReactNode; preview?: string | null; origin?: string }) {
+  // Under the canonical sector entry the browser path has a prefix that the server does not see.
+  const pathname = localPath(usePathname());
   const app = useApp();
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
@@ -34,9 +35,9 @@ export function Shell({ children }: { children: ReactNode }) {
   const nav = (compact: boolean) => (
     <nav aria-label="Primary" className="flex h-full flex-col bg-nav text-nav-fg">
       <div className={cx("flex h-14 shrink-0 items-center gap-2 border-b border-white/10", compact ? "justify-center px-2" : "px-4")}>
-        <Link href="/" className="flex min-w-0 items-center gap-2.5 rounded" aria-label="Chemical Intelligence Atlas home">
-          <span aria-hidden className="grid h-8 w-8 shrink-0 place-items-center rounded-md bg-[#1c7c6c] text-sm font-bold text-white">Ci</span>
-          {!compact && <span className="min-w-0 leading-tight"><span className="block truncate text-sm font-semibold text-white">Chemical Intelligence Atlas</span><span className="block truncate text-[11px] text-nav-muted">Applied Insight · Sector 01 of 16</span></span>}
+        <Link href="/" className="flex min-w-0 items-center gap-2.5 rounded" aria-label={compact ? "Atlas home" : undefined}>
+          <Mark />
+          {!compact && <span className="min-w-0 leading-tight"><span className="block text-[13px] font-semibold leading-tight text-white">Government Services and Facilities Atlas</span><span className="block truncate text-[11px] text-nav-muted">Applied Insight, sector 11 of 16</span></span>}
         </Link>
       </div>
       <div className="flex-1 overflow-y-auto px-2 py-3">
@@ -56,7 +57,7 @@ export function Shell({ children }: { children: ReactNode }) {
                     <li key={m.href}>
                       <Link href={m.href} aria-current={on ? "page" : undefined} title={compact ? m.title : undefined}
                         className={cx("flex items-center gap-2.5 rounded-md text-sm", compact ? "justify-center p-2" : "px-2 py-1.5", on ? "bg-nav-2 font-medium text-white" : "text-nav-fg/85 hover:bg-white/5 hover:text-white")}>
-                        <Icon name={m.icon} className={cx("shrink-0", on ? "text-[#5fd3bd]" : "text-nav-muted")} />
+                        <Icon name={m.icon} className={cx("shrink-0", on ? "text-[#e5b95c]" : "text-nav-muted")} />
                         {compact ? <span className="sr-only">{m.title}</span> : <span className="truncate">{m.title}</span>}
                       </Link>
                     </li>
@@ -66,28 +67,15 @@ export function Shell({ children }: { children: ReactNode }) {
             )}
           </div>
         ))}
-        <div className="mt-3 border-t border-white/10 pt-3">
-          {!compact && <p className="px-2 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-nav-muted">Tools</p>}
-          <ul>
-            {EXTRA_LINKS.map((m) => {
-              const on = pathname === m.href || pathname.startsWith(m.href + "/");
-              return (
-                <li key={m.href}><Link href={m.href} aria-current={on ? "page" : undefined} title={compact ? m.title : undefined}
-                  className={cx("flex items-center gap-2.5 rounded-md text-sm", compact ? "justify-center p-2" : "px-2 py-1.5", on ? "bg-nav-2 font-medium text-white" : "text-nav-fg/85 hover:bg-white/5 hover:text-white")}>
-                  <Icon name={m.icon} className={cx("shrink-0", on ? "text-[#5fd3bd]" : "text-nav-muted")} />{compact ? <span className="sr-only">{m.title}</span> : <span className="truncate">{m.title}</span>}
-                </Link></li>
-              );
-            })}
-          </ul>
-        </div>
       </div>
-      {!compact && <p className="shrink-0 border-t border-white/10 px-4 py-3 text-[11px] leading-snug text-nav-muted">Educational and research use. Aggregated public data and generic examples only.</p>}
+      {!compact && <p className="shrink-0 border-t border-white/10 px-4 py-3 text-[11px] leading-snug text-nav-muted">Independent educational resource. Not a government website and not endorsed by any agency.</p>}
     </nav>
   );
 
   const iconBtn = "grid h-9 w-9 place-items-center rounded-md text-muted hover:bg-surface-2 hover:text-fg";
   return (
     <div className="flex min-h-screen">
+      <link rel="canonical" href={`${origin}${SECTOR_BASE}${pathname === "/" ? "" : pathname}`} />
       <a href="#main" className="skip-link">Skip to main content</a>
       <aside className={cx("no-print sticky top-0 hidden h-screen shrink-0 lg:block", rail ? "w-14" : "w-64")}>{nav(rail)}</aside>
       {drawer && (
@@ -101,8 +89,8 @@ export function Shell({ children }: { children: ReactNode }) {
         <header role="banner" className="no-print sticky top-0 z-30 flex h-14 items-center gap-2 border-b border-line bg-surface/95 px-3 backdrop-blur sm:px-5">
           <button type="button" className={cx(iconBtn, "lg:hidden")} aria-label="Open navigation" onClick={() => setDrawer(true)}><Menu size={18} aria-hidden /></button>
           <button type="button" className={cx(iconBtn, "hidden lg:grid")} aria-label={rail ? "Expand navigation" : "Collapse navigation"} aria-pressed={rail} onClick={toggleRail}>{rail ? <PanelLeftOpen size={18} aria-hidden /> : <PanelLeftClose size={18} aria-hidden />}</button>
-          <button type="button" onClick={() => setPalette(true)} className="flex h-9 min-w-0 flex-1 items-center gap-2 rounded-md border border-line bg-bg px-3 text-left text-sm text-muted hover:border-accent sm:max-w-md" aria-label="Search the Atlas" aria-keyshortcuts="Control+K Meta+K /">
-            <Search size={15} aria-hidden /><span className="truncate">Search the Atlas…</span><kbd className="ml-auto hidden rounded border border-line px-1.5 text-[10px] sm:block">Ctrl K</kbd>
+          <button type="button" onClick={() => setPalette(true)} className="flex h-9 min-w-0 flex-1 items-center gap-2 rounded-md border border-line bg-bg px-3 text-left text-sm text-muted hover:border-accent sm:max-w-md" aria-keyshortcuts="Control+K Meta+K /">
+            <Search size={15} aria-hidden /><span className="truncate">Search the Atlas</span><kbd className="ml-auto hidden rounded border border-line px-1.5 text-[10px] sm:block">Ctrl K</kbd>
           </button>
           <div className="ml-auto flex items-center gap-1">
             <Link href="/reports" className={iconBtn} aria-label="Bookmarks and reports" title="Bookmarks and reports"><Bookmark size={18} aria-hidden /></Link>
@@ -112,14 +100,18 @@ export function Shell({ children }: { children: ReactNode }) {
             </Link>
           </div>
         </header>
+        {preview && (
+          <p role="note" aria-label="Editorial status" className="border-b border-line bg-caution-soft px-4 py-1.5 text-center text-xs text-fg"><strong>Local preview, pending editorial review.</strong> {preview.replace(/^Local preview\.\s*/, "")} <Link href="/methodology#review" className="link">What this means</Link></p>
+        )}
         <main id="main" tabIndex={-1} className="mx-auto w-full max-w-[1400px] flex-1 px-3 py-5 outline-none sm:px-6 sm:py-6">{children}</main>
         <footer className="no-print border-t border-line px-4 py-4 text-xs text-muted sm:px-6">
           <div className="mx-auto flex max-w-[1400px] flex-wrap items-center gap-x-5 gap-y-1">
-            <span>© Applied Insight · Chemical Intelligence Atlas</span>
-            <Link className="hover:underline" href="/data">Data and methodology</Link>
-            <Link className="hover:underline" href="/data#disclosure">Disclosure policy</Link>
-            <Link className="hover:underline" href="/data#privacy">Privacy</Link>
-            <span className="ml-auto">Not legal, safety or compliance advice. Verify against the cited sources.</span>
+            <span>Applied Insight. Independent educational resource</span>
+            <Link className="hover:underline" href="/methodology">Methodology</Link>
+            <Link className="hover:underline" href="/methodology#disclosure">Disclosure policy</Link>
+            <Link className="hover:underline" href="/methodology#privacy">Privacy</Link>
+            <Link className="hover:underline" href="/coverage">What is missing</Link>
+            <span className="ml-auto">Not a government website. This site accepts no applications, requests or payments. Not legal advice.</span>
           </div>
         </footer>
       </div>

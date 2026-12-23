@@ -1,9 +1,11 @@
 import type { NextConfig } from "next";
 
 const API = process.env.ATLAS_API_URL ?? "http://127.0.0.1:8000";
+const SECTOR = "/sectors/government-services-and-facilities";
+const ALIASES = ["government-facilities", "government-facilities-sector", "government-services-facilities"];
 const dev = process.env.NODE_ENV !== "production";
 
-// 3Dmol evaluates generated code for some loaders and maplibre uses blob workers; both are allowed narrowly.
+// The map library starts a blob worker, which is allowed narrowly. Only the development server needs eval.
 const csp = [
   "default-src 'self'",
   `script-src 'self' 'unsafe-inline'${dev ? " 'unsafe-eval'" : ""}`,
@@ -23,7 +25,19 @@ const config: NextConfig = {
   transpilePackages: ["@atlas/ui", "@atlas/visualizations", "@atlas/types"],
   poweredByHeader: false,
   async rewrites() {
-    return [{ source: "/api/:path*", destination: `${API}/api/:path*` }];
+    return [
+      { source: "/api/:path*", destination: `${API}/api/:path*` },
+      // Canonical sector entry: the same pages, records and database as the site root.
+      { source: SECTOR, destination: "/" },
+      { source: `${SECTOR}/:path*`, destination: "/:path*" },
+    ];
+  },
+  async redirects() {
+    // Older names of the sector lead to the canonical entry. No records are duplicated.
+    return ALIASES.flatMap((a) => [
+      { source: `/sectors/${a}`, destination: SECTOR, permanent: true },
+      { source: `/sectors/${a}/:path*`, destination: `${SECTOR}/:path*`, permanent: true },
+    ]);
   },
   async headers() {
     return [
@@ -38,8 +52,10 @@ const config: NextConfig = {
         ],
       },
       // Private areas must never be indexed or cached by shared caches.
-      { source: "/(assessment|account|admin)/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }, { key: "Cache-Control", value: "no-store" }] },
-      { source: "/(assessment|account|admin)", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }, { key: "Cache-Control", value: "no-store" }] },
+      ...["", SECTOR].flatMap((base) => ["", "/:path*"].map((rest) => ({
+        source: `${base}/:area(assessment|account|admin)${rest}`,
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }, { key: "Cache-Control", value: "no-store" }],
+      }))),
     ];
   },
 };

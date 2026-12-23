@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { Command } from "cmdk";
 import { Search } from "lucide-react";
 import { apiGet } from "@/lib/client";
-import { EXTRA_LINKS, NAV } from "@/lib/nav";
+import { NAV } from "@/lib/nav";
 import { Icon } from "./Icon";
 
 type Hit = { key: string; type_label: string; title: string; summary: string; route: string };
@@ -43,7 +43,7 @@ export function CommandPalette({ open, onOpenChange }: { open: boolean; onOpenCh
       overlayClassName="fixed inset-0 z-40 bg-black/50">
       <div className="flex items-center gap-2 border-b border-line px-3">
         <Search size={16} className="text-muted" aria-hidden />
-        <Command.Input value={q} onValueChange={setQ} placeholder="Search chemicals, industries, controls, regulations, courses…" className="h-12 w-full bg-transparent text-sm text-fg outline-none placeholder:text-muted" />
+        <Command.Input value={q} onValueChange={setQ} placeholder="Search services, places, controls, laws, courses…" className="h-12 w-full bg-transparent text-sm text-fg outline-none placeholder:text-muted" />
         <kbd className="rounded border border-line px-1.5 text-[10px] text-muted">Esc</kbd>
       </div>
       <Command.List className="max-h-[56vh] overflow-y-auto p-2">
@@ -76,9 +76,6 @@ export function CommandPalette({ open, onOpenChange }: { open: boolean; onOpenCh
             </Command.Group>
           );
         })}
-        {EXTRA_LINKS.filter((m) => !q.trim() || m.title.toLowerCase().includes(q.trim().toLowerCase())).map((m) => (
-          <Command.Item key={m.href} value={m.href} onSelect={() => go(m.href)} className={item}><Icon name={m.icon} className="mt-0.5 shrink-0 text-muted" /><span className="font-medium">{m.title}</span></Command.Item>
-        ))}
       </Command.List>
     </Command.Dialog>
   );

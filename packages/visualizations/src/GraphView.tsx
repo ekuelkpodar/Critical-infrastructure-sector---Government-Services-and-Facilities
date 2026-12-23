@@ -3,16 +3,16 @@ import { useEffect, useRef, useState } from "react";
 import type { GraphEdge, GraphNode } from "@atlas/types";
 import { downloadBlob, useChartTheme } from "./theme";
 
-/** Entity types are grouped into eight families; each family has a fixed colour slot AND a shape, so identity never rests on colour alone. */
+/** Entity types are grouped into eight families; each has a fixed colour slot AND a shape, so identity never rests on colour alone. */
 export const GRAPH_FAMILIES: { key: string; label: string; slot: number; shape: string; types: string[] }[] = [
-  { key: "sector", label: "Sectors and industries", slot: 0, shape: "round-rectangle", types: ["CriticalInfrastructureSector", "Industry", "IndustrySubsector"] },
-  { key: "chemistry", label: "Chemicals and materials", slot: 2, shape: "ellipse", types: ["Chemical", "ChemicalFamily", "RawMaterial", "Product"] },
-  { key: "org", label: "Organizations and facility types", slot: 1, shape: "diamond", types: ["Organization", "FacilityType"] },
-  { key: "tech", label: "Technology", slot: 6, shape: "hexagon", types: ["Technology"] },
-  { key: "security", label: "Hazards and security controls", slot: 7, shape: "triangle", types: ["HazardCategory", "SecurityControl"] },
-  { key: "safety", label: "Safety and incidents", slot: 3, shape: "pentagon", types: ["SafetyControl", "Incident"] },
-  { key: "rules", label: "Regulations and standards", slot: 4, shape: "rectangle", types: ["Regulation", "Standard"] },
-  { key: "knowledge", label: "Learning, sources and datasets", slot: 5, shape: "barrel", types: ["LearningModule", "Source", "Dataset", "ResearchPublication"] },
+  { key: "government", label: "Governments and roles", slot: 0, shape: "round-rectangle", types: ["Sector", "GovernmentUnit", "Jurisdiction", "AgencyRole", "WorkforceRole"] },
+  { key: "service", label: "Services and programs", slot: 2, shape: "ellipse", types: ["Service", "Program", "DeliveryChannel"] },
+  { key: "place", label: "Places", slot: 1, shape: "diamond", types: ["FacilityArchetype"] },
+  { key: "tech", label: "Technology and records", slot: 6, shape: "hexagon", types: ["TechnologyClass", "RecordClass"] },
+  { key: "money", label: "Accounts and awards", slot: 3, shape: "pentagon", types: ["BudgetAccount", "AwardCategory"] },
+  { key: "control", label: "Controls and case studies", slot: 7, shape: "triangle", types: ["Control", "CaseStudy"] },
+  { key: "rules", label: "Laws and guidance", slot: 4, shape: "rectangle", types: ["Statute", "Guidance"] },
+  { key: "knowledge", label: "Topics, lessons and evidence", slot: 5, shape: "barrel", types: ["Topic", "Lesson", "Scenario", "Dataset", "Observation", "Source"] },
 ];
 export function familyOf(type: string) { return GRAPH_FAMILIES.find((f) => f.types.includes(type)) ?? GRAPH_FAMILIES[7]; }
 

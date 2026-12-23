@@ -27,7 +27,8 @@ class Settings(BaseSettings):
     session_ttl_hours: int = 12
     cookie_secure: bool = False
     cors_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
-    rate_limit_per_minute: int = 240
+    rate_limit_per_minute: int = 1200   # all visitors arriving through the web server share one address unless trusted_proxies is set
+    trusted_proxies: str = ""   # comma-separated addresses whose last X-Forwarded-For entry is believed
     auth_rate_limit_per_minute: int = 10
     # First account registered with this e-mail becomes administrator (bootstrap only).
     bootstrap_admin_email: str = ""

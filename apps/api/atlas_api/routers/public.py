@@ -58,6 +58,7 @@ def _list_item(ct, rec) -> dict:
     if ct.table == "security_controls":
         d["csf_function"] = details.get("csf_function")
         d["owner_role"] = details.get("owner_role")
+        d["details"] = {k: details.get(k) for k in ("csf_function", "owner_role", "review_frequency", "implementation_checklist")}
     elif ct.table == "learning_courses":
         d.update(lessons=len(rec.modules), questions=len(rec.quizzes), reading_time=details.get("reading_time"))
     elif ct.table in ("glossary_terms", "concepts"):

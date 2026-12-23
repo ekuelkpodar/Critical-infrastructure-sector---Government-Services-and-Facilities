@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import { PageHeader } from "@/components/PageHeader";
+import { PageHeader, crumbsFor } from "@/components/PageHeader";
 import { Assistant } from "./Assistant";
 
-export const metadata: Metadata = { title: "Chemical Intelligence Assistant", description: "Ask questions about the chemical sector and get answers grounded in, and cited to, published Atlas content." };
+export const metadata: Metadata = { title: "Cited assistant", description: "Ask about public services and get passages from the Atlas with their sources." };
 export default function Page() {
   return (
     <div>
-      <PageHeader title="Chemical Intelligence Assistant" crumbs={[{ href: "/", label: "Home" }, { label: "Assistant" }]} actions={false}
-        description="Ask a question in plain language. Answers come only from published Atlas content and show the passages and sources they rely on." />
+      <PageHeader title="Cited assistant" crumbs={crumbsFor("/assistant")} actions={false}
+        description="Ask a question in plain language. Answers come only from public Atlas records and show the passages and sources used. If the evidence is not there, the assistant says so." />
       <Assistant />
     </div>
   );
