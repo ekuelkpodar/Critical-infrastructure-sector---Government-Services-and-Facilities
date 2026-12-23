@@ -31,7 +31,7 @@ export function RequestJourney() {
   }, [play, step, n]);
   if (cur.error) return <ErrorState message={cur.error} onRetry={cur.reload} />;
   if (!cur.data) return <Loading label="Loading the example" />;
-  const d = cur.data, e = d.events[step], admin = s.view === "administrator";
+  const d = cur.data, e = d.events[step], before = d.events[step - 1]?.counters ?? {}, admin = s.view === "administrator";
   const changed = a !== 2 || b !== 4 || c !== 3 || review !== 2 || correction;
   const slider = (key: "a" | "b" | "c" | "review", label: string, v: number, min = 1) => (
     <label className="block text-sm"><span className="flex justify-between"><span>{label}</span><span className="num font-medium">{v} {v === 1 ? "day" : "days"}</span></span><input type="range" className="mt-1 w-full accent-[var(--accent)]" min={min} max={10} value={v} onChange={(x) => set({ [key]: x.target.value, step: "0" })} /></label>);
@@ -57,7 +57,7 @@ export function RequestJourney() {
           {admin && <details className="mt-3 text-xs text-muted"><summary className="cursor-pointer font-medium text-accent">Event log entry</summary><dl className="mt-2 space-y-0.5 break-all">{([["Event ID", e.event_id], ["Task", e.parent_task], ["Status", e.status], ["Happened", `${e.effective_time} (${e.timezone})`], ["Recorded", e.recorded_time], ["Corrects", e.correction_of], ["References", e.document_refs.join(", ")], ["Evidence", e.evidence_version]] as const).filter(([, v]) => v).map(([k, v]) => <div key={k}><dt className="inline">{k}: </dt><dd className="inline font-mono">{v}</dd></div>)}</dl></details>}
         </Card>
         <Card><CardTitle sub="What each step adds. A request, a task, a document and a response are different things.">Running counts</CardTitle>
-          <dl className="grid grid-cols-2 gap-2 sm:grid-cols-3">{COUNT.map(([k, l]) => <div key={k} className={cx("rounded-md border p-2.5", e.changed[k] ? "border-accent bg-accent-soft" : "border-line")}><dt className="text-xs text-muted">{l}</dt><dd className="num text-xl font-semibold">{e.counters[k] ?? 0}{e.changed[k] ? <span className="ml-1 text-sm text-accent">+{e.changed[k]}</span> : null}</dd></div>)}</dl></Card>
+          <dl className="grid grid-cols-2 gap-2 sm:grid-cols-3">{COUNT.map(([k, l]) => { const added = (e.counters[k] ?? 0) - (before[k] ?? 0); return <div key={k} className={cx("rounded-md border p-2.5", added ? "border-accent bg-accent-soft" : "border-line")}><dt className="text-xs text-muted">{l}</dt><dd className="num text-xl font-semibold">{e.counters[k] ?? 0}{added ? <span className="ml-1 text-sm text-accent">+{added}</span> : null}</dd></div>; })}</dl></Card>
       </div>
       <Card><CardTitle sub={`Shaded bars are searches. The line shows day ${e.day}.`}>Three searches at once</CardTitle><Timeline j={d} day={e.day} /></Card>
       <div className="grid gap-5 lg:grid-cols-2">

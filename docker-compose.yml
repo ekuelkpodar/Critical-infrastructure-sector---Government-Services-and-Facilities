@@ -1,6 +1,6 @@
 # Local stack: PostgreSQL + API + web. NOT a production deployment (no TLS, default development credentials).
 #   docker compose up --build        then open http://localhost:3000
-# Status: written but not exercised in the authoring environment (no Docker daemon available) - see IMPLEMENTATION_PLAN.md.
+# IMPLEMENTATION_PLAN.md records when this stack was last built and started.
 services:
   db:
     image: postgres:17
@@ -23,7 +23,10 @@ services:
       ATLAS_SESSION_SECRET: ${ATLAS_SESSION_SECRET:-dev-only-change-me}
       ATLAS_BOOTSTRAP_ADMIN_EMAIL: ${ATLAS_BOOTSTRAP_ADMIN_EMAIL:-}
       ATLAS_ANTHROPIC_API_KEY: ${ATLAS_ANTHROPIC_API_KEY:-}
-      ATLAS_CENSUS_API_KEY: ${ATLAS_CENSUS_API_KEY:-}
+      # The web container forwards each visitor's address; Docker networks use this private range.
+      ATLAS_TRUSTED_PROXIES: 172.16.0.0/12,192.168.0.0/16
+      # Shows records that no person has reviewed yet, behind a banner. Set to false for a public site.
+      ATLAS_EDITORIAL_PREVIEW: ${ATLAS_EDITORIAL_PREVIEW:-true}
     depends_on: { db: { condition: service_healthy } }
     # Migrate, load the committed seeds and snapshots (idempotent), then serve.
     command: sh -c "atlas migrate && atlas seed --quiet && atlas serve --host 0.0.0.0 --port 8000"
@@ -41,6 +44,11 @@ services:
       ATLAS_PUBLIC_URL: http://localhost:3000
     depends_on: { api: { condition: service_healthy } }
     ports: ["3000:3000"]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
 
 volumes:
   atlas-db:

@@ -1,0 +1,14 @@
+.git
+**/node_modules
+**/.next
+**/.next-e2e
+**/__pycache__
+.venv
+.env
+.env.local
+data/atlas.db*
+data/raw
+data/staging
+test-results
+playwright-report
+docs

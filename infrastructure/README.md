@@ -1,7 +1,10 @@
 # Infrastructure
 
-- `docker/api.Dockerfile`, `docker/web.Dockerfile` and the root `docker-compose.yml` define a local three-container stack (PostgreSQL, API, web).
-- They have **not** been built or run in the authoring environment (no Docker daemon was available). The same code paths were verified without containers:
-  migrations + seed + the full API test suite against PostgreSQL 14, and `next build` with the API unreachable.
-- Nothing here deploys to a cloud provider. For a real deployment you additionally need TLS termination, `ATLAS_COOKIE_SECURE=true`, a strong `ATLAS_SESSION_SECRET`,
-  managed PostgreSQL with backups, a shared rate-limit store if you run more than one API process (the built-in limiter is per-process), and log shipping.
+`docker/api.Dockerfile`, `docker/web.Dockerfile` and the root `docker-compose.yml` run PostgreSQL, the API and the web app on one machine.
+
+Last built and started on 2026-12-23 with PostgreSQL 17: all three containers healthy, 14,811 values loaded, pages, records and a 404 checked. That machine's network
+needed an extra certificate in the base images, so an unmodified `docker compose up --build` has not been run.
+
+The web image stores the API address at build time. Pass `--build-arg ATLAS_API_URL=...` if yours is not `http://api:8000`.
+
+This is not a production deployment. See "Before going public" in [SECURITY.md](../SECURITY.md).

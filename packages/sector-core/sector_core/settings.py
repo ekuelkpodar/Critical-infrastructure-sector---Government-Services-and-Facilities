@@ -4,6 +4,7 @@ from __future__ import annotations
 from functools import lru_cache
 from pathlib import Path
 
+from pydantic import model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
@@ -42,6 +43,12 @@ class Settings(BaseSettings):
 
     # Disclosure control: minimum number of reporting units behind any published aggregate cell.
     min_cell_size: int = 3
+
+    @model_validator(mode="after")
+    def production_needs_its_own_secret(self) -> Settings:
+        if self.environment == "production" and (self.session_secret == "dev-only-change-me" or len(self.session_secret) < 32):
+            raise ValueError("ATLAS_SESSION_SECRET must be a private random value of at least 32 characters in production")
+        return self
 
     @property
     def preview(self) -> bool:

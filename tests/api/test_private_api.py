@@ -221,3 +221,11 @@ def test_a_forged_forwarded_address_is_ignored_unless_the_proxy_is_trusted(monke
     finally:
         monkeypatch.undo()
         get_settings.cache_clear()
+
+
+def test_production_refuses_a_default_or_short_session_secret():
+    from sector_core.settings import Settings
+    for secret in ("dev-only-change-me", "short"):
+        with pytest.raises(ValueError, match="ATLAS_SESSION_SECRET"):
+            Settings(environment="production", session_secret=secret)
+    assert Settings(environment="production", session_secret="x" * 40).preview is False

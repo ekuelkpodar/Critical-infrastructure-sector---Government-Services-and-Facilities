@@ -1,7 +1,7 @@
 [project]
 name = "atlas-api"
 version = "0.1.0"
-description = "Chemical Intelligence Atlas API"
+description = "Government Services and Facilities Intelligence Atlas API"
 requires-python = ">=3.11"
 dependencies = [
     "sector-core",

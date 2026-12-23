@@ -14,6 +14,9 @@ test.describe("records journey", () => {
     await page.getByRole("button", { name: "Play" }).click();
     await expect(page.getByText("step 3 of 15")).toBeVisible();
     await page.getByRole("button", { name: "Pause" }).click();
+    await page.getByRole("slider", { name: "Step" }).fill("8");
+    await expect(page.locator("dl").getByText("+1", { exact: true })).toBeVisible();   // one search finished
+    await expect(page.locator("dl").getByText("+2", { exact: true })).toHaveCount(2);   // two references, two new documents
     await page.getByRole("slider", { name: "Step" }).fill("14");
     await expect(page.getByText("step 15 of 15")).toBeVisible();
     await expect(row(page, "Unique documents")).toContainText("7");
