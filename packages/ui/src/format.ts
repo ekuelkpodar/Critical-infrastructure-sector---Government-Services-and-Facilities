@@ -6,7 +6,7 @@ const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "
 
 export function formatCompact(v: number): string {
   const a = Math.abs(v);
-  if (a >= 1e12) return `${nf1.format(v / 1e12)} trillion`;
+  if (a >= 1e12) return `${(v / 1e12).toFixed(2)} trillion`;
   if (a >= 1e9) return `${nf1.format(v / 1e9)} billion`;
   if (a >= 1e6) return `${nf1.format(v / 1e6)} million`;
   return nf0.format(v);

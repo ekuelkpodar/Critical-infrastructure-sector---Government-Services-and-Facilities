@@ -115,7 +115,7 @@ export function GraphExplorer() {
                   <li key={r.id} className="rounded-md border border-line p-2">
                     <p><span className="text-xs text-muted">{r.direction === "out" ? REL_LABEL(r.rel) : `${REL_LABEL(r.rel)} (incoming)`} </span>
                       <button type="button" className="link text-left" onClick={() => set({ node: r.other.key })}>{r.other.label}</button></p>
-                    <details className="mt-1 text-xs text-muted"><summary className="cursor-pointer">Evidence, confidence {r.confidence}</summary>
+                    <details className="mt-1 text-xs text-muted"><summary className="cursor-pointer py-1.5">Evidence, confidence {r.confidence}</summary>
                       <dl className="mt-1 space-y-0.5">
                         {r.evidence && <div><dt className="inline font-medium">Evidence: </dt><dd className="inline">{r.evidence}</dd></div>}
                         {r.source_identifier && <div><dt className="inline font-medium">Source: </dt><dd className="inline">{r.citation_url ? <a className="link" href={r.citation_url} target="_blank" rel="noreferrer noopener">{r.source_identifier}</a> : r.source_identifier}</dd></div>}

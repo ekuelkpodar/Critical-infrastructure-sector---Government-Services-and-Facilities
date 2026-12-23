@@ -78,15 +78,24 @@ export function RequestJourney() {
 }
 
 function Timeline({ j, day }: { j: J; day: number }) {
-  const end = Math.max(j.summary.delivery_day, ...j.events.map((e) => e.day)); const W = 720, L = 130, x = (d: number) => L + ((W - L - 20) * d) / end;
-  const rs = Math.max(...j.lanes.map((l) => l.end)); const every = end > 14 ? 2 : 1;
+  return <><div className="hidden sm:block"><TimelineSvg j={j} day={day} /></div><div className="sm:hidden"><TimelineSvg j={j} day={day} narrow /></div></>;
+}
+
+/** The narrow drawing puts each office name above its bar, so a phone shows every day without scrolling. */
+function TimelineSvg({ j, day, narrow }: { j: J; day: number; narrow?: boolean }) {
+  const end = Math.max(j.summary.delivery_day, ...j.events.map((e) => e.day));
+  const W = narrow ? 320 : 720, L = narrow ? 8 : 130, R = narrow ? 10 : 20, step = narrow ? 44 : 34, top = narrow ? 24 : 15;
+  const x = (d: number) => L + ((W - L - R) * d) / end;
+  const rs = Math.max(...j.lanes.map((l) => l.end)), every = end > 14 ? 2 : 1;
+  const row = (i: number) => top + i * step, base = row(j.lanes.length) + 33;
+  const name = (i: number, t: string) => <text x={narrow ? L : 0} y={narrow ? row(i) - 6 : row(i) + 15} fontSize="12" fill="var(--fg)" stroke={narrow ? "var(--surface)" : undefined} strokeWidth={narrow ? 4 : undefined} paintOrder="stroke">{t}</text>;
   return (
-    <div className="overflow-x-auto"><svg viewBox={`0 0 ${W} 178`} className="w-full min-w-[540px]" role="img" aria-label={`${j.lanes.map((l) => `${l.office}: day ${l.start} to ${l.end}${l.critical ? ", sets the pace" : `, ${l.slack} days to spare`}`).join(". ")}. Review: day ${rs} to ${j.summary.delivery_day}. Delivery on day ${j.summary.delivery_day}.`}>
-      {Array.from({ length: end + 1 }, (_, d) => d).filter((d) => d % every === 0).map((d) => <g key={d}><line x1={x(d)} x2={x(d)} y1="8" y2="150" stroke="var(--line)" /><text x={x(d)} y="168" textAnchor="middle" fontSize="11" fill="var(--muted)">{d}</text></g>)}
-      <text x="0" y="168" fontSize="11" fill="var(--muted)">Day</text>
-      {j.lanes.map((l, i) => <g key={l.id}><text x="0" y={30 + i * 34} fontSize="12" fill="var(--fg)">{l.office}</text><rect x={x(l.start)} y={15 + i * 34} width={x(l.end) - x(l.start)} height="22" rx="4" fill={l.critical ? "var(--accent)" : "var(--surface-2)"} stroke="var(--accent)" /><text x={x(l.start) + 7} y={30 + i * 34} fontSize="11" fill={l.critical ? "var(--accent-fg)" : "var(--fg)"}>{l.critical ? "Sets the pace" : `${l.slack} to spare`}</text></g>)}
-      <text x="0" y="132" fontSize="12" fill="var(--fg)">Review</text><rect x={x(rs)} y="117" width={Math.max(2, x(j.summary.delivery_day) - x(rs))} height="22" rx="4" fill="var(--caution-soft)" stroke="var(--caution)" />
-      <line x1={x(day)} x2={x(day)} y1="4" y2="152" stroke="var(--fg)" strokeWidth="2" />
-    </svg></div>
+    <svg viewBox={`0 0 ${W} ${base + 30}`} className="w-full" role="img" aria-label={`${j.lanes.map((l) => `${l.office}: day ${l.start} to ${l.end}${l.critical ? ", sets the pace" : `, ${l.slack} days to spare`}`).join(". ")}. Review: day ${rs} to ${j.summary.delivery_day}. Delivery on day ${j.summary.delivery_day}.`}>
+      {Array.from({ length: end + 1 }, (_, d) => d).filter((d) => d % every === 0).map((d) => <g key={d}><line x1={x(d)} x2={x(d)} y1="8" y2={base} stroke="var(--line)" /><text x={x(d)} y={base + 18} textAnchor="middle" fontSize="11" fill="var(--muted)">{d}</text></g>)}
+      {!narrow && <text x="0" y={base + 18} fontSize="11" fill="var(--muted)">Day</text>}
+      <line x1={x(day)} x2={x(day)} y1="4" y2={base + 2} stroke="var(--fg)" strokeWidth="2" />
+      {j.lanes.map((l, i) => <g key={l.id}>{name(i, l.office)}<rect x={x(l.start)} y={row(i)} width={x(l.end) - x(l.start)} height="22" rx="4" fill={l.critical ? "var(--accent)" : "var(--surface-2)"} stroke="var(--accent)" />{x(l.end) - x(l.start) > 70 && <text x={x(l.start) + 7} y={row(i) + 15} fontSize="11" fill={l.critical ? "var(--accent-fg)" : "var(--fg)"}>{l.critical ? "Sets the pace" : `${l.slack} to spare`}</text>}</g>)}
+      {name(j.lanes.length, "Review")}<rect x={x(rs)} y={row(j.lanes.length)} width={Math.max(2, x(j.summary.delivery_day) - x(rs))} height="22" rx="4" fill="var(--caution-soft)" stroke="var(--caution)" />
+    </svg>
   );
 }

@@ -41,8 +41,8 @@ export function AtlasExplorer({ compact = false }: { compact?: boolean }) {
   function exportCsv() {
     if (!data.data) return;
     const d = data.data;
-    downloadBlob(`atlas-${metric}-${d.period.replace("/", "-")}.csv`, new Blob([toCsv(["code", "place", "value", "unit", "missing_status", "source_flag", "period", "category", "edition", "source"],
-      d.rows.map((r) => [r.code, r.name, r.value, unit, r.suppression_status, r.quality_flag, d.period, d.entity.label, d.provenance?.version?.label, d.provenance?.source?.name]))], { type: "text/csv" }));
+    downloadBlob(`atlas-${metric}-${d.period.replace("/", "-")}.csv`, new Blob([toCsv(["code", "place", "value", "unit", "missing_status", "source_flag", "period", "category", "edition", "source", "publisher", "source_url", "retrieved", "reviewed_by_person_on"],
+      d.rows.map((r) => [r.code, r.name, r.value, unit, r.suppression_status, r.quality_flag, d.period, d.entity.label, d.provenance?.version?.label, d.provenance?.source?.name, d.provenance?.source?.publisher, d.provenance?.source?.url, d.provenance?.version?.retrieved_at, d.provenance?.version?.last_verified ?? "not yet"]))], { type: "text/csv" }));
   }
 
   return (

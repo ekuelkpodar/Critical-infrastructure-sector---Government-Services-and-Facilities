@@ -1,6 +1,7 @@
 """Public API: provenance, missing values, disclosure, content counts, graph, contract, search, assistant."""
 import csv
 import io
+from pathlib import Path
 
 import pytest
 from sqlalchemy import select
@@ -215,3 +216,19 @@ def test_no_reference_domain_content_remains(client):
     text = " ".join(client.get(V + p).text.lower() for p in ("/overview", "/content/topics", "/content/services", "/simulations", "/graph?limit=400", "/data/registry"))
     for word in ("ammonia", "chlorine", "chemical intelligence atlas", "naics:325", "cfats", "molecul"):
         assert word not in text, word
+
+
+def test_control_lists_carry_the_fields_the_planner_needs(client):
+    items = client.get("/api/v1/content/security_controls").json()["items"]
+    assert len(items) >= 40
+    for c in items:
+        assert c["details"]["csf_function"] and c["details"]["owner_role"] and c["details"]["implementation_checklist"], c["slug"]
+
+
+def test_every_figure_key_used_by_the_web_app_exists(client):
+    import re
+    root = Path(__file__).resolve().parents[2] / "apps/web/src"
+    keys = {e["key"] for x in client.get("/api/v1/metrics").json()["metrics"] for e in x["entities"]}
+    prefixes = {k.split(":")[0] for k in keys} | {"state-and-local"}
+    used = {k for f in root.rglob("*.ts*") for k in re.findall(r'"([a-z]+(?:-[a-z]+)*:[a-z0-9-]+)"', f.read_text()) if k.split(":")[0] in prefixes}
+    assert len(used) > 20 and used <= keys, sorted(used - keys)

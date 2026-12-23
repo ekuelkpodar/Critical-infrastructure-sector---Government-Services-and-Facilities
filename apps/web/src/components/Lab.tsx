@@ -68,7 +68,7 @@ function Runner({ model, names, embedded }: { model: SimulationModel; names: [st
   return (
     <div className="space-y-5">
       <Card className="no-print">
-        <form onSubmit={(e) => { e.preventDefault(); if (valid) go(); }}>
+        <form onSubmit={(e) => { e.preventDefault(); if (!valid) return; go(); if (!embedded) window.history.replaceState(null, "", link()); }}>
           <div className="grid gap-6 lg:grid-cols-2"><ParamInputs model={model} value={a} onChange={setA} idPrefix="a" title={names[0]} /><ParamInputs model={model} value={b} onChange={setB} idPrefix="b" title={names[1]} /></div>
           <div className="mt-4 flex flex-wrap items-end gap-2">
             <label className="text-xs font-medium text-muted">Random seed<input className={`${inputClass} mt-1 w-28 font-normal`} type="number" min={1} max={999999} value={seed} onChange={(e) => setSeed(Number(e.target.value))} /></label>

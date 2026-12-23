@@ -104,8 +104,8 @@ describe("shared briefs", () => {
     expect(b.figures).toEqual([2]);
   });
   it("round-trips a link and holds only well-formed metric keys", () => {
-    const q = QUESTIONS[1]; const u = new URL(briefPath(q.id, "OH", [1, 3], q.metrics.length), "http://x");
-    expect(readBrief(Object.fromEntries(u.searchParams))).toEqual({ question: q, place: "OH", figures: [1, 3] });
+    const q = QUESTIONS[1]; const u = new URL(briefPath(q.id, "39", [1, 3], q.metrics.length), "http://x");
+    expect(readBrief(Object.fromEntries(u.searchParams))).toEqual({ question: q, place: "39", figures: [1, 3] });
     for (const m of QUESTIONS.flatMap((x) => x.metrics)) expect(parseKey(m), m).not.toBeNull();
     expect(parseKey("a~b~2024;drop")).toBeNull();
   });

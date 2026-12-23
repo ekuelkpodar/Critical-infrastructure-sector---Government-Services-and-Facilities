@@ -13,7 +13,7 @@ type Obs = { count: number; truncated: boolean; rows: ObservationRow[]; provenan
 const MAX = 6;
 /** First categories shown for measures with long category lists. */
 const FIRST: Record<string, string[]> = {
-  "public-employment-fte": ["state-and-local:total", "state:total", "local:total"], "public-employment-headcount": ["state-and-local:total", "state:total", "local:total"], "public-payroll-march": ["state-and-local:total", "state:total", "local:total"],
+  "public-employment-fte": ["state-local:total", "state:total", "local:total"], "public-employment-headcount": ["state-local:total", "state:total", "local:total"], "public-payroll-march": ["state-local:total", "state:total", "local:total"],
   "federal-outlays": ["federal:health", "federal:education-training-employment-and-social-services", "federal:transportation", "federal:general-government"],
   "federal-receipts": ["federal:individual-income-taxes", "federal:corporation-income-taxes", "federal:customs-duties"],
   "government-units": ["government:county", "government:municipal", "government:township", "government:school-district", "government:special-district"],
@@ -24,7 +24,7 @@ const FIRST: Record<string, string[]> = {
 function firstKeys(metric: string, keys: string[]): string[] {
   const want = FIRST[metric];
   if (!want) return keys.slice(0, 4);
-  const combined = keys.some((k) => k.startsWith("state-and-local:")) ? "state-and-local:" : keys.some((k) => k.startsWith("state-local:")) ? "state-local:" : "local:";
+  const combined = keys.some((k) => k.startsWith("state-local:")) ? "state-local:" : keys.some((k) => k.startsWith("state-local:")) ? "state-local:" : "local:";
   const out = want.map((w) => (w.includes(":") ? w : combined + w)).filter((k) => keys.includes(k));
   return out.length ? out : keys.slice(0, 4);
 }
@@ -71,7 +71,8 @@ export function StatExplorer({ domains, metrics: only, defaultMetric }: { domain
     const a = own[0], b = own[own.length - 1];
     if (a === b || !a.value) return `${label(k)}: ${formatValue(b.value, metric.unit)} in ${b.period}.`;
     const pct = (100 * (b.value! - a.value)) / a.value;
-    return `${label(k)} went from ${formatValue(a.value, metric.unit)} in ${a.period} to ${formatValue(b.value, metric.unit)} in ${b.period} (${formatValue(pct, "percent", { signed: true })}).`;
+    const same = formatValue(a.value, metric.unit) === formatValue(b.value, metric.unit); const f = (v: number | null) => formatValue(v, metric.unit, { compact: !same });
+    return `${label(k)} went from ${f(a.value)} in ${a.period} to ${f(b.value)} in ${b.period} (${formatValue(pct, "percent", { signed: true })}).`;
   })();
   const partial = metric.slug.startsWith("federal-") && latest && Number(latest) >= new Date().getUTCFullYear();
 

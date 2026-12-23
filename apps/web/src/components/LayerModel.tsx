@@ -32,14 +32,14 @@ export function LayerModel({ name, layers, channels = [] }: { name: string; laye
         <label className="flex cursor-pointer items-center gap-2 rounded-md border border-line px-3 py-1.5 text-sm font-medium"><input type="checkbox" checked={moved} onChange={(e) => setMoved(e.target.checked)} />Move the office</label>
       </div>
       <div className="grid gap-5 md:grid-cols-[minmax(0,300px)_minmax(0,1fr)]">
-        <svg viewBox="0 0 300 270" className="mx-auto w-full max-w-[300px]" role="img" aria-label={`Six stacked layers of ${name}. ${cur.label} is selected.`}>
+        <svg viewBox="0 0 300 296" className="mx-auto w-full max-w-[300px]" role="img" aria-label={`Six stacked layers of ${name}. ${cur.label} is selected.`}>
           {[...shown].reverse().map((l, r) => {
-            const i = shown.length - 1 - r; const y = 14 + i * 36; const sel = l.key === cur.key; const m = MOVE[l.key].change;
+            const i = shown.length - 1 - r; const y = 10 + i * 42; const sel = l.key === cur.key; const m = MOVE[l.key].change;
             const dx = moved && l.key === "building" ? 26 : 0;
             return (
               <g key={l.key} transform={`translate(${dx} ${y})`} onClick={() => setOn(l.key)} style={{ cursor: "pointer", transition: "transform .3s" }}>
                 <path d="M130 0L250 34 130 68 10 34z" fill={sel ? "var(--accent)" : "var(--surface-2)"} stroke={moved && m !== "Unchanged" ? "var(--caution)" : sel ? "var(--accent)" : "var(--muted)"} strokeWidth={moved && m === "Changed" ? 3 : 1.5} strokeDasharray={moved && m === "Adjusted" ? "5 4" : undefined} />
-                <text x="130" y="38" textAnchor="middle" fontSize="12" fontWeight="600" fill={sel ? "var(--accent-fg)" : "var(--fg)"}>{l.label}</text>
+                <text x="130" y="51" textAnchor="middle" fontSize="12" fontWeight="600" fill={sel ? "var(--accent-fg)" : "var(--fg)"}>{l.label}</text>
               </g>
             );
           })}

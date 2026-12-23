@@ -97,7 +97,7 @@ export function GraphView({ nodes, edges, highlight = [], selected, onSelect, la
 }
 
 function layoutOptions(name: string, n: number): any {
-  if (name === "cose") return { name: "cose", animate: false, nodeRepulsion: () => 9000, idealEdgeLength: () => 70, gravity: 0.6, numIter: n > 250 ? 500 : 1000, padding: 24, nodeDimensionsIncludeLabels: false };
+  if (name === "cose") return { name: "cose", animate: false, nodeRepulsion: () => (n > 80 ? 9000 : 60000), idealEdgeLength: () => (n > 80 ? 70 : 130), gravity: n > 80 ? 0.6 : 0.35, numIter: n > 250 ? 500 : 1000, padding: 24, nodeDimensionsIncludeLabels: n <= 80 };
   if (name === "concentric") return { name: "concentric", animate: false, padding: 24, minNodeSpacing: 18, concentric: (node: any) => node.data("deg"), levelWidth: (ns: any) => Math.max(1, ns.maxDegree() / 5) };
   if (name === "breadthfirst") return { name: "breadthfirst", animate: false, padding: 24, spacingFactor: 0.9, directed: false };
   return { name: "circle", animate: false, padding: 24 };

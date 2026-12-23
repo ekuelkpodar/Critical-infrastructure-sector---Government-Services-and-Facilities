@@ -6,7 +6,7 @@ import { useUrlState } from "@/lib/urlstate";
 
 type Metric = { slug: string; name: string; unit: string; periods: string[]; levels: string[]; observations: number; entities: { key: string; label: string }[] };
 type Res = { a: Observation; b: Observation; allowed: boolean; reasons: string[]; difference: number | null; percent_change: number | null };
-const START = { a: "public-employment-fte", ae: "state-and-local:total", ap: "2022", b: "public-employment-fte", be: "state-and-local:total", bp: "2023", place: "US" };
+const START = { a: "public-employment-fte", ae: "state-local:total", ap: "2022", b: "public-employment-fte", be: "state-local:total", bp: "2023", place: "US" };
 const PRESETS: [string, Partial<typeof START>][] = [
   ["Public jobs, 2022 and 2023", {}],
   ["Jobs and people employed", { b: "public-employment-headcount" }],

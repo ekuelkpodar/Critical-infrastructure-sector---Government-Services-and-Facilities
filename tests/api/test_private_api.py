@@ -5,6 +5,7 @@ from sqlalchemy import select
 
 from sector_core import models as m
 from sector_core.db import session_scope
+from sector_core.settings import get_settings
 
 V = "/api/v1"
 
@@ -198,3 +199,25 @@ def test_an_expired_session_is_signed_out(app):
             row.expires_at = row.expires_at.replace(year=2000)
     assert c.get(V + "/assessments").status_code == 401
     assert c.post(V + "/assessments", headers=h, json={"title": "x", "responses": []}).status_code == 401
+
+
+def test_a_forged_forwarded_address_is_ignored_unless_the_proxy_is_trusted(monkeypatch):
+    from types import SimpleNamespace
+
+    from atlas_api.deps import client_ip
+
+    def req(peer, forwarded):
+        return SimpleNamespace(client=SimpleNamespace(host=peer), headers={"x-forwarded-for": forwarded} if forwarded else {})
+
+    try:
+        get_settings.cache_clear()
+        assert client_ip(req("203.0.113.9", "198.51.100.1")) == "203.0.113.9"
+        monkeypatch.setenv("ATLAS_TRUSTED_PROXIES", "127.0.0.1, 172.16.0.0/12")
+        get_settings.cache_clear()
+        assert client_ip(req("172.18.0.4", "198.51.100.1, 198.51.100.7")) == "198.51.100.7"
+        assert client_ip(req("203.0.113.9", "198.51.100.1")) == "203.0.113.9"
+        assert client_ip(req("127.0.0.1", "")) == "127.0.0.1"
+        assert client_ip(req("testclient", "198.51.100.1")) == "testclient"
+    finally:
+        monkeypatch.undo()
+        get_settings.cache_clear()

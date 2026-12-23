@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Suspense, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import "./globals.css";
 import { Providers } from "@/components/Providers";
 import { Shell } from "@/components/Shell";
@@ -27,7 +27,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
     <html lang="en" suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{ __html: themeInit }} /></head>
       <body>
-        <Providers><Suspense><Shell origin={SITE.url} preview={status?.editorial_preview ? status.message : null}>{children}</Shell></Suspense></Providers>
+        <Providers><Shell origin={SITE.url} preview={status?.editorial_preview ? status.message : null}>{children}</Shell></Providers>
       </body>
     </html>
   );

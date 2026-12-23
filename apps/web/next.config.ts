@@ -22,6 +22,7 @@ const csp = [
 ].join("; ");
 
 const config: NextConfig = {
+  distDir: process.env.ATLAS_DIST_DIR ?? ".next",
   transpilePackages: ["@atlas/ui", "@atlas/visualizations", "@atlas/types"],
   poweredByHeader: false,
   async rewrites() {

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import hmac
+import ipaddress
 import secrets
 import time
 from collections import defaultdict, deque
@@ -133,14 +134,23 @@ limiter = SlidingWindow()
 def client_ip(request: Request) -> str:
     """Peer address. X-Forwarded-For is ignored unless the peer is a configured proxy, because a visitor can forge it."""
     peer = request.client.host if request.client else "unknown"
-    trusted = {x.strip() for x in get_settings().trusted_proxies.split(",") if x.strip()}
     forwarded = request.headers.get("x-forwarded-for", "")
-    return forwarded.split(",")[-1].strip() if peer in trusted and forwarded else peer
+    return forwarded.split(",")[-1].strip() if forwarded and _is_trusted(peer) else peer
+
+
+def _is_trusted(peer: str) -> bool:
+    try:
+        address = ipaddress.ip_address(peer)
+    except ValueError:
+        return False
+    return any(address in ipaddress.ip_network(x.strip(), strict=False)
+               for x in get_settings().trusted_proxies.split(",") if x.strip())
 
 
 def strict_limit(bucket: str, per_minute: int | None = None):
     def dep(request: Request) -> None:
-        n = per_minute or get_settings().auth_rate_limit_per_minute
+        s = get_settings()
+        n = (per_minute or s.auth_rate_limit_per_minute) * s.rate_limit_multiplier
         if not limiter.allow(f"{bucket}:{client_ip(request)}", n):
             raise HTTPException(429, "Too many requests; please wait a minute and try again")
     return dep
